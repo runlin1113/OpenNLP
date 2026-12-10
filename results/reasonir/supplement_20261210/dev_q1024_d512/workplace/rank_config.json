@@ -1,0 +1,31 @@
+{
+  "cache_identity": {
+    "domain": "workplace",
+    "document_sha256": "257128b495412b0fa89a2d9e3ce31741aae96f1f05d5a3dafc3858123eed1ec4",
+    "embedding_sha256": "d8340a2dd003b3e5ed9b98b7596d3b1fef6d7411ba635231de3da648c9f765f9",
+    "ids_sha256": "5264e16bfef5c743d747324dba4c0a252812d438383f20ca236bf1e1f81c0e10",
+    "metadata_sha256": "1518797d9641a77e48a78e9ef12d2b370e9ab4b129e4258b8062d9be5c418919",
+    "model_identity": "34fef36f0e75d4c18ba24ca56d6900bef34ca95fd64f133682793ee9a85b1a74",
+    "code_sha256": "1a5e575ab9be04d9784fd845254467ebf9a9c6dcb9dd73e574aa15897ba0051d",
+    "document_max_length": 512
+  },
+  "split": "dev",
+  "query_length": 1024,
+  "query_sha256": "6f6a1212cddb2a4a9b13b5bc2ad2fbbc0eff417feefa74c8934cd42f80ece0b5",
+  "qrels_sha256": "ff91d72ed22d6132c20c874b188fbd2ab5c061970d35cb13184ff76f4226572c",
+  "selected_query_ids": [
+    "200148_1194",
+    "194500_1197",
+    "191906_1200",
+    "190938_1203",
+    "183145_1209",
+    "181803_1211",
+    "181712_1212",
+    "179162_1214",
+    "171543_1222",
+    "169903_1225",
+    "168198_1227"
+  ],
+  "top_k": 100,
+  "method": "original_query_only"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "finished": "2026-12-10T05:00:31.677423+00:00",
+  "new_queries": 2768,
+  "elapsed_seconds": 680.857684710063,
+  "command": [
+    "scripts/retrieve_resumable.py",
+    "--run-id",
+    "reasonir_full_20261210_124907"
+  ]
+}

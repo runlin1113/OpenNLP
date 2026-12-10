@@ -1,0 +1,6 @@
+Image=sha256:e1d733fef5e388e41e0733e87ce8172d763807014bb9786afa5186bf296bd480
+Command=["python","-u","scripts/retrieve_all_domains.py","--batch-size","4","--max-length","512","--chunk-size","1024","--top-k","100"]
+StartedAt=2026-12-03T15:13:39.893915969Z
+FinishedAt=2026-12-03T15:14:52.206992836Z
+ExitCode=137
+OOMKilled=false

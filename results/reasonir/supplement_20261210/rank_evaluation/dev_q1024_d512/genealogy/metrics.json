@@ -1,0 +1,10 @@
+{
+  "domain": "genealogy",
+  "ranked_queries": 35,
+  "judged_queries": 35,
+  "ranking_sha256": "c1d7b5ebfa9455cab624d720562cccbb31eeb6276c91f7c2221129de1344bde9",
+  "recall_10": 0.30714285714285716,
+  "recall_100": 0.5871428571428572,
+  "recip_rank": 0.3560993224215936,
+  "ndcg_cut_10": 0.27550670521501125
+}

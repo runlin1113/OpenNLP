@@ -1,0 +1,10 @@
+{
+  "Domain": "iota",
+  "Documents": 9680,
+  "Queries": 3,
+  "Recall@10": 0.8333333333333334,
+  "Recall@100": 1.0,
+  "MRR": 0.8333333333333334,
+  "NDCG@10": 0.7781880558920925,
+  "Elapsed_seconds": 1.04
+}

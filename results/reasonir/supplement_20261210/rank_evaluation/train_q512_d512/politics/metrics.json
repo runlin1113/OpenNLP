@@ -1,0 +1,10 @@
+{
+  "domain": "politics",
+  "ranked_queries": 105,
+  "judged_queries": 105,
+  "ranking_sha256": "8c4f9f86ec9dc498271b76266edcbf7d15c7b97d1f08fec28e4495d70c0b406e",
+  "recall_10": 0.4436507936507937,
+  "recall_100": 0.7825396825396825,
+  "recip_rank": 0.3558855284626445,
+  "ndcg_cut_10": 0.32203983563789346
+}

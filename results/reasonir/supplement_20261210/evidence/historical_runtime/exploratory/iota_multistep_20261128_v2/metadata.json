@@ -1,0 +1,23 @@
+{
+  "method": "ReasonIR-8B Multi-Step Retrieval V2 (Query + Step)",
+  "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+  "domain": "iota",
+  "document_embeddings": "/workspace/results/iota_full_20261127_160353/document_embeddings.npy",
+  "aggregation": "max_similarity",
+  "batch_size": 4,
+  "max_length": 512,
+  "top_k": 100,
+  "normalize_embeddings": true,
+  "similarity": "cosine",
+  "splits": {
+    "train": {
+      "queries": 7,
+      "steps": 16
+    },
+    "dev": {
+      "queries": 3,
+      "steps": 8
+    }
+  },
+  "elapsed_seconds": 116.0
+}

@@ -1,0 +1,10 @@
+{
+  "domain": "workplace",
+  "ranked_queries": 11,
+  "judged_queries": 11,
+  "ranking_sha256": "dec608918596a49e30884ea1b4b86d00f991d9bb547356bfbe44f91c7ff88173",
+  "recall_10": 0.25757575757575757,
+  "recall_100": 0.8272727272727273,
+  "recip_rank": 0.27485008901706015,
+  "ndcg_cut_10": 0.21399743468365864
+}

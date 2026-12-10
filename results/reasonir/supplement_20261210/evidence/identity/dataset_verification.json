@@ -1,0 +1,603 @@
+{
+  "repository": "DataScience-UIBK/RETECO-SemEval2027",
+  "revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
+  "files": [
+    {
+      "file": "bitcoin/documents.jsonl",
+      "remote_path": "track1_tempo/bitcoin/documents.jsonl",
+      "status": "matched",
+      "algorithm": "sha256",
+      "expected": "8e04403571083f1fbb92a27ca42641cff5d343782b9c1b40be86e92591952795",
+      "actual": "8e04403571083f1fbb92a27ca42641cff5d343782b9c1b40be86e92591952795",
+      "sha256": "8e04403571083f1fbb92a27ca42641cff5d343782b9c1b40be86e92591952795",
+      "size": 158677766
+    },
+    {
+      "file": "bitcoin/examples_train.jsonl",
+      "remote_path": "track1_tempo/bitcoin/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "c9e7f215a3d487d7f4a3e28a050719106491f6ae",
+      "actual": "c9e7f215a3d487d7f4a3e28a050719106491f6ae",
+      "sha256": "4add7f8749da03f85a1ff9f4a4147272fab11c5172ba4bb6816c083672fe4940",
+      "size": 185669
+    },
+    {
+      "file": "bitcoin/examples_dev.jsonl",
+      "remote_path": "track1_tempo/bitcoin/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "dd083c781a35e260528536ecfc3bd2ec7b9e49ca",
+      "actual": "dd083c781a35e260528536ecfc3bd2ec7b9e49ca",
+      "sha256": "e803d0f57f504105cb5f423f0ab2a840672fc4c444fc779e23dd8dad42e14589",
+      "size": 64840
+    },
+    {
+      "file": "bitcoin/qrels_train.txt",
+      "remote_path": "track1_tempo/bitcoin/qrels_train.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "690167cd9842ac96dd705370187d62141fe2da6f",
+      "actual": "690167cd9842ac96dd705370187d62141fe2da6f",
+      "sha256": "b80a22b36d1be87c93a90bf404a4d4b5b27d3854de507c30d946a9f3486c09ef",
+      "size": 9236
+    },
+    {
+      "file": "bitcoin/qrels_dev.txt",
+      "remote_path": "track1_tempo/bitcoin/qrels_dev.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "3b2eb1c7cf9daaa5a3d2e4c1a547dda400a0cfd3",
+      "actual": "3b2eb1c7cf9daaa5a3d2e4c1a547dda400a0cfd3",
+      "sha256": "618d5ac5b0a0f2e31bce59551a2c2f4d4ff72cf63b2bfd2fc6db5478a594f1ca",
+      "size": 3792
+    },
+    {
+      "file": "cardano/documents.jsonl",
+      "remote_path": "track1_tempo/cardano/documents.jsonl",
+      "status": "matched",
+      "algorithm": "sha256",
+      "expected": "2f4e2cf2716a5ddd25944e205b0c4b225ba019fb009ad5cccc0bcc608022c3b6",
+      "actual": "2f4e2cf2716a5ddd25944e205b0c4b225ba019fb009ad5cccc0bcc608022c3b6",
+      "sha256": "2f4e2cf2716a5ddd25944e205b0c4b225ba019fb009ad5cccc0bcc608022c3b6",
+      "size": 89143788
+    },
+    {
+      "file": "cardano/examples_train.jsonl",
+      "remote_path": "track1_tempo/cardano/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "6fc6053f83d3c1029b58f2fd25041d1491df34b0",
+      "actual": "6fc6053f83d3c1029b58f2fd25041d1491df34b0",
+      "sha256": "de82f722761d9ade3e8b5f94e422b34f59d979dcf1c42ce0370617ce72129989",
+      "size": 53879
+    },
+    {
+      "file": "cardano/examples_dev.jsonl",
+      "remote_path": "track1_tempo/cardano/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "0aa8a5d9e0fa191dbae8dab6f50058910eaceeea",
+      "actual": "0aa8a5d9e0fa191dbae8dab6f50058910eaceeea",
+      "sha256": "f0622cf6b7dd9882f4373c90bec7bcc0f565c9a7205443deb625c83e0185f0e5",
+      "size": 24657
+    },
+    {
+      "file": "cardano/qrels_train.txt",
+      "remote_path": "track1_tempo/cardano/qrels_train.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "0eaf0f479aba3ab325108e5e100c0e47059872e8",
+      "actual": "0eaf0f479aba3ab325108e5e100c0e47059872e8",
+      "sha256": "fc518d681792084500e242ac72a26da50fdfe2f94b83c2114fbe5835cf655e97",
+      "size": 3106
+    },
+    {
+      "file": "cardano/qrels_dev.txt",
+      "remote_path": "track1_tempo/cardano/qrels_dev.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "1afbb1612fa91332ffab2fd680a3cff49cd09c92",
+      "actual": "1afbb1612fa91332ffab2fd680a3cff49cd09c92",
+      "sha256": "236681428dcbb75ed7b6893355b1cbad4d0d3086e12dd0eef32f585d38f16047",
+      "size": 1674
+    },
+    {
+      "file": "economics/documents.jsonl",
+      "status": "unresolved"
+    },
+    {
+      "file": "economics/examples_train.jsonl",
+      "remote_path": "track1_tempo/economics/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "0b1faeb1ec374b0cbf2b1315e7bfba6057e3a0bc",
+      "actual": "0b1faeb1ec374b0cbf2b1315e7bfba6057e3a0bc",
+      "sha256": "73cccaac50411c5336423bf9971d932a7bb8da79ccd2db635ddd5a1a47437ea7",
+      "size": 209151
+    },
+    {
+      "file": "economics/examples_dev.jsonl",
+      "remote_path": "track1_tempo/economics/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "b82b4d7cfbc3c5d77224e7e1f178bc9c973ce460",
+      "actual": "b82b4d7cfbc3c5d77224e7e1f178bc9c973ce460",
+      "sha256": "e1f8c5830a98a7e6217d537181bc9595af16d3ae1d96d4e65acbba8093bc1890",
+      "size": 81252
+    },
+    {
+      "file": "economics/qrels_train.txt",
+      "status": "unresolved"
+    },
+    {
+      "file": "economics/qrels_dev.txt",
+      "status": "unresolved"
+    },
+    {
+      "file": "genealogy/documents.jsonl",
+      "remote_path": "track1_tempo/genealogy/documents.jsonl",
+      "status": "matched",
+      "algorithm": "sha256",
+      "expected": "3710ec69141b6bdc7c9d85b1b669e02b24d59f6ee72236509c62c1c8106974aa",
+      "actual": "3710ec69141b6bdc7c9d85b1b669e02b24d59f6ee72236509c62c1c8106974aa",
+      "sha256": "3710ec69141b6bdc7c9d85b1b669e02b24d59f6ee72236509c62c1c8106974aa",
+      "size": 304675096
+    },
+    {
+      "file": "genealogy/examples_train.jsonl",
+      "remote_path": "track1_tempo/genealogy/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "4f53ef63e4c1173dd99c84754aacd2d919a1984a",
+      "actual": "4f53ef63e4c1173dd99c84754aacd2d919a1984a",
+      "sha256": "76ad007496c8df37039692bca8fd75a998705cb85c7f83e3a30f4b21f4e83271",
+      "size": 277442
+    },
+    {
+      "file": "genealogy/examples_dev.jsonl",
+      "remote_path": "track1_tempo/genealogy/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "89e7243e35b0be8aaf6ef48417a4bd4fdb4d6e16",
+      "actual": "89e7243e35b0be8aaf6ef48417a4bd4fdb4d6e16",
+      "sha256": "0a762522784fb21f6116a8a1b8302682b3848d22745bcf3089356ea024fa388f",
+      "size": 120457
+    },
+    {
+      "file": "genealogy/qrels_train.txt",
+      "remote_path": "track1_tempo/genealogy/qrels_train.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "caa454cb90acc2a71dc37c842be5d52e4b59e4b0",
+      "actual": "caa454cb90acc2a71dc37c842be5d52e4b59e4b0",
+      "sha256": "c75d5d94996a9ee0861a6b83d7138e7f6a1c081c2b9746130c6881a0c235aa7a",
+      "size": 9677
+    },
+    {
+      "file": "genealogy/qrels_dev.txt",
+      "remote_path": "track1_tempo/genealogy/qrels_dev.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "bfcac9ca9f9e7aa1b6d9d3bee11e2e9ea7fcbbdc",
+      "actual": "bfcac9ca9f9e7aa1b6d9d3bee11e2e9ea7fcbbdc",
+      "sha256": "4efec30dbe57da2be0b8c1681efa8dda3ead4656a2cad31f73e9a287cddc1a23",
+      "size": 3942
+    },
+    {
+      "file": "history/documents.jsonl",
+      "remote_path": "track1_tempo/history/documents.jsonl",
+      "status": "matched",
+      "algorithm": "sha256",
+      "expected": "86b00e0b47e71398dd7f0a01dfe6bf356e5cb5b624dad8ac11612e8f1df0b416",
+      "actual": "86b00e0b47e71398dd7f0a01dfe6bf356e5cb5b624dad8ac11612e8f1df0b416",
+      "sha256": "86b00e0b47e71398dd7f0a01dfe6bf356e5cb5b624dad8ac11612e8f1df0b416",
+      "size": 777071252
+    },
+    {
+      "file": "history/examples_train.jsonl",
+      "remote_path": "track1_tempo/history/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "b7fcdf73b4da1b874c6b65790cafc93eb10202d6",
+      "actual": "b7fcdf73b4da1b874c6b65790cafc93eb10202d6",
+      "sha256": "7fe2ab04a20df8e27296f17178f559b0b5ea4729c650b7a7fe79de80bf7b6648",
+      "size": 3217908
+    },
+    {
+      "file": "history/examples_dev.jsonl",
+      "remote_path": "track1_tempo/history/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "dad822c99ea9c239ff676f588695a04564f5605c",
+      "actual": "dad822c99ea9c239ff676f588695a04564f5605c",
+      "sha256": "271c67d31b5a56bc97936e2406cde5d5f3bbe6bf1d01e4329d7506767fb9764c",
+      "size": 1468198
+    },
+    {
+      "file": "history/qrels_train.txt",
+      "remote_path": "track1_tempo/history/qrels_train.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "7f6984af8cc162854ea7bacc51a0ce01d12619b9",
+      "actual": "7f6984af8cc162854ea7bacc51a0ce01d12619b9",
+      "sha256": "a00fba44cba8f940a12c3fd59619384922ee59c7010a0a974e19997edde15549",
+      "size": 103601
+    },
+    {
+      "file": "history/qrels_dev.txt",
+      "remote_path": "track1_tempo/history/qrels_dev.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "d81ffb7a44ac60132afe57ab42c8756f57e08724",
+      "actual": "d81ffb7a44ac60132afe57ab42c8756f57e08724",
+      "sha256": "13710bb01f7a91dd8d8f85b2501da17a4c3432485c476759a5cccee811d05b45",
+      "size": 41156
+    },
+    {
+      "file": "hsm/documents.jsonl",
+      "remote_path": "track1_tempo/hsm/documents.jsonl",
+      "status": "matched",
+      "algorithm": "sha256",
+      "expected": "bf2df4fd504a91dea1e638c784cdb47fbbfc653416e05f6171ffeae92d1150b1",
+      "actual": "bf2df4fd504a91dea1e638c784cdb47fbbfc653416e05f6171ffeae92d1150b1",
+      "sha256": "bf2df4fd504a91dea1e638c784cdb47fbbfc653416e05f6171ffeae92d1150b1",
+      "size": 426062235
+    },
+    {
+      "file": "hsm/examples_train.jsonl",
+      "remote_path": "track1_tempo/hsm/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "01c087c8fba875597d14d463a6ab60d57ac231cd",
+      "actual": "01c087c8fba875597d14d463a6ab60d57ac231cd",
+      "sha256": "a5b11f816652474a2bdf7936b7c1b280a6d1b6736aba276801465c909a896d57",
+      "size": 407070
+    },
+    {
+      "file": "hsm/examples_dev.jsonl",
+      "remote_path": "track1_tempo/hsm/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "6bf2b4e9ed54bdff9f0abbfbe170d29a90ce6a20",
+      "actual": "6bf2b4e9ed54bdff9f0abbfbe170d29a90ce6a20",
+      "sha256": "bcc0b34c91319b4da994a4f16f2c6271169b24b3cd02e190d3cf4a590e523045",
+      "size": 169427
+    },
+    {
+      "file": "hsm/qrels_train.txt",
+      "remote_path": "track1_tempo/hsm/qrels_train.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "83fc0bcd8ba26610b828066451a79327e80280b5",
+      "actual": "83fc0bcd8ba26610b828066451a79327e80280b5",
+      "sha256": "1f0b91f360fc10c466cbbf50051d2fca341926294c0398cef348f5c4f232beb6",
+      "size": 9094
+    },
+    {
+      "file": "hsm/qrels_dev.txt",
+      "remote_path": "track1_tempo/hsm/qrels_dev.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "9f32fdc68b972747077e4f6ce0e16fcb625a7565",
+      "actual": "9f32fdc68b972747077e4f6ce0e16fcb625a7565",
+      "sha256": "c3904f85a6d4463b6d7e1b0c93bbd9e142df25eaba9962ae466bda8aacff946b",
+      "size": 4151
+    },
+    {
+      "file": "iota/documents.jsonl",
+      "remote_path": "track1_tempo/iota/documents.jsonl",
+      "status": "matched",
+      "algorithm": "sha256",
+      "expected": "967062da495b2690df4518f8a444c3b7e6175ab83674c104904b4ec3041ce57f",
+      "actual": "967062da495b2690df4518f8a444c3b7e6175ab83674c104904b4ec3041ce57f",
+      "sha256": "967062da495b2690df4518f8a444c3b7e6175ab83674c104904b4ec3041ce57f",
+      "size": 29264469
+    },
+    {
+      "file": "iota/examples_train.jsonl",
+      "remote_path": "track1_tempo/iota/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "826e5ef38b536cb408601a4e0ebd3430cbd15c83",
+      "actual": "826e5ef38b536cb408601a4e0ebd3430cbd15c83",
+      "sha256": "73801f2434f005aed88b6e6bb91e109ce1d884dbf2ece3df2d8e9226156bbc9e",
+      "size": 16875
+    },
+    {
+      "file": "iota/examples_dev.jsonl",
+      "remote_path": "track1_tempo/iota/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "c98d23acf978331d89fbb008b88ffd0a6633ef76",
+      "actual": "c98d23acf978331d89fbb008b88ffd0a6633ef76",
+      "sha256": "03da1c343fb2e01427d0e35cae7f27af4c98fe947b73123076ad58194384f476",
+      "size": 3723
+    },
+    {
+      "file": "iota/qrels_train.txt",
+      "remote_path": "track1_tempo/iota/qrels_train.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "37c27cd6759209d1783b5f28f948086355a4aa80",
+      "actual": "37c27cd6759209d1783b5f28f948086355a4aa80",
+      "sha256": "140520306501b3dad9eafeeaf975e3221c830e3719d8cf518f336577357e4635",
+      "size": 1033
+    },
+    {
+      "file": "iota/qrels_dev.txt",
+      "remote_path": "track1_tempo/iota/qrels_dev.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "a1e4c61af24361484875a3b54ef67cc8f24f8f6d",
+      "actual": "a1e4c61af24361484875a3b54ef67cc8f24f8f6d",
+      "sha256": "3dd070a0ca8cd20b79cb75eeb15e1c13ec196b62f57a2d26a5d877222cb345f1",
+      "size": 322
+    },
+    {
+      "file": "law/documents.jsonl",
+      "status": "unresolved"
+    },
+    {
+      "file": "law/examples_train.jsonl",
+      "remote_path": "track1_tempo/law/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "8cd69e36a8b170b3bc82bd165b34c660dffd00a1",
+      "actual": "8cd69e36a8b170b3bc82bd165b34c660dffd00a1",
+      "sha256": "6e685d55f54782a2958f5f75fa01cecdaac68a373cd4aff03f989ed05e27c9b2",
+      "size": 75504
+    },
+    {
+      "file": "law/examples_dev.jsonl",
+      "remote_path": "track1_tempo/law/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "8b5dba14c028e32c66f7df46121d453a41b4c16e",
+      "actual": "8b5dba14c028e32c66f7df46121d453a41b4c16e",
+      "sha256": "cba956cfb6e0c49d45b4f12e85dbe4be655b6a9bec960117c043e30e73440f88",
+      "size": 40170
+    },
+    {
+      "file": "law/qrels_train.txt",
+      "status": "unresolved"
+    },
+    {
+      "file": "law/qrels_dev.txt",
+      "status": "unresolved"
+    },
+    {
+      "file": "monero/documents.jsonl",
+      "remote_path": "track1_tempo/monero/documents.jsonl",
+      "status": "matched",
+      "algorithm": "sha256",
+      "expected": "d7a5ddf0d8362ae60ce64ba9cee4f8541724d4cf80549ff798938cedfc49ec82",
+      "actual": "d7a5ddf0d8362ae60ce64ba9cee4f8541724d4cf80549ff798938cedfc49ec82",
+      "sha256": "d7a5ddf0d8362ae60ce64ba9cee4f8541724d4cf80549ff798938cedfc49ec82",
+      "size": 120657766
+    },
+    {
+      "file": "monero/examples_train.jsonl",
+      "remote_path": "track1_tempo/monero/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "2d294d199526bb7be9ed7360f23b86ba4856c98c",
+      "actual": "2d294d199526bb7be9ed7360f23b86ba4856c98c",
+      "sha256": "86ba44fb0b3131839aca995c9bdaba809c066cc676b192e78892f27f40a0592b",
+      "size": 79658
+    },
+    {
+      "file": "monero/examples_dev.jsonl",
+      "remote_path": "track1_tempo/monero/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "994a25763b5cdc5e0dfb400c09fd96b03edd5c6f",
+      "actual": "994a25763b5cdc5e0dfb400c09fd96b03edd5c6f",
+      "sha256": "c5ddabe4983b5a5a02d6387f1d3bf836cf5fbf75dd7b68bb80ef7a77da16273f",
+      "size": 32804
+    },
+    {
+      "file": "monero/qrels_train.txt",
+      "remote_path": "track1_tempo/monero/qrels_train.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "5f719762a1aa089416e6701020054a7a374440ec",
+      "actual": "5f719762a1aa089416e6701020054a7a374440ec",
+      "sha256": "5f9868d316ea993a0ab59ae5466b136a62ee8ebac8fe03c6bab86a74baf91196",
+      "size": 4697
+    },
+    {
+      "file": "monero/qrels_dev.txt",
+      "remote_path": "track1_tempo/monero/qrels_dev.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "e1c1106b3b4b4fbaa03f98c208b5a7633857154d",
+      "actual": "e1c1106b3b4b4fbaa03f98c208b5a7633857154d",
+      "sha256": "911cda223e4a8aa392e710bfb5e042c02f048197cb6e74df435ccbbd82f13000",
+      "size": 1819
+    },
+    {
+      "file": "politics/documents.jsonl",
+      "status": "unresolved"
+    },
+    {
+      "file": "politics/examples_train.jsonl",
+      "remote_path": "track1_tempo/politics/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "c195dc7abb4abaa68b4fad7d2893dcaaed8aa643",
+      "actual": "c195dc7abb4abaa68b4fad7d2893dcaaed8aa643",
+      "sha256": "46838a142d8f9a5287b60b2839e340aadfc9792f7435218a8ec09531542e9042",
+      "size": 502817
+    },
+    {
+      "file": "politics/examples_dev.jsonl",
+      "remote_path": "track1_tempo/politics/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "be682ac1c4c8ec6715f9de01b3a14397290cf367",
+      "actual": "be682ac1c4c8ec6715f9de01b3a14397290cf367",
+      "sha256": "a7dd0105f03849dc8a321220ed948a5a1b1f5018dc58aa63bf93c4ce293cd675",
+      "size": 190957
+    },
+    {
+      "file": "politics/qrels_train.txt",
+      "status": "unresolved"
+    },
+    {
+      "file": "politics/qrels_dev.txt",
+      "status": "unresolved"
+    },
+    {
+      "file": "quant/documents.jsonl",
+      "remote_path": "track1_tempo/quant/documents.jsonl",
+      "status": "matched",
+      "algorithm": "sha256",
+      "expected": "5a5738f73d62af6d69c81ce1626f475b11d78884c72d37b3930ddd2796f3fe59",
+      "actual": "5a5738f73d62af6d69c81ce1626f475b11d78884c72d37b3930ddd2796f3fe59",
+      "sha256": "5a5738f73d62af6d69c81ce1626f475b11d78884c72d37b3930ddd2796f3fe59",
+      "size": 51346661
+    },
+    {
+      "file": "quant/examples_train.jsonl",
+      "remote_path": "track1_tempo/quant/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "557b2dfe185da8c47f3c27dd568185c5bdfaec13",
+      "actual": "557b2dfe185da8c47f3c27dd568185c5bdfaec13",
+      "sha256": "065ef4625bb92017e3a3805f91aafd3bbfecdd4c72069f3eda252e3bb099d1dc",
+      "size": 76266
+    },
+    {
+      "file": "quant/examples_dev.jsonl",
+      "remote_path": "track1_tempo/quant/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "3840c785a9baa6f105c3af4415dfa7a95e34d5ce",
+      "actual": "3840c785a9baa6f105c3af4415dfa7a95e34d5ce",
+      "sha256": "7be4b25bbb685bbda91c604097bd309fb4df2c5e894f4266917dffc740634eff",
+      "size": 41197
+    },
+    {
+      "file": "quant/qrels_train.txt",
+      "remote_path": "track1_tempo/quant/qrels_train.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "d4f50ba74bb6ad0096a8f067a44bcd2187cebca7",
+      "actual": "d4f50ba74bb6ad0096a8f067a44bcd2187cebca7",
+      "sha256": "c80472c80e8eb6b969fc0d4083a4b4d59b52367a50c67b13fb86748fec345655",
+      "size": 2301
+    },
+    {
+      "file": "quant/qrels_dev.txt",
+      "remote_path": "track1_tempo/quant/qrels_dev.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "f9b979e7cab1c081e924b18b74fd1ac6bd7c8941",
+      "actual": "f9b979e7cab1c081e924b18b74fd1ac6bd7c8941",
+      "sha256": "7fb485962cf8d2e7b5dc6ab553f16960c6cd0ecd6867032546d53ea990eb97e7",
+      "size": 819
+    },
+    {
+      "file": "travel/documents.jsonl",
+      "remote_path": "track1_tempo/travel/documents.jsonl",
+      "status": "matched",
+      "algorithm": "sha256",
+      "expected": "33c3bb945cf768aeeb52acd837fe62d4c9e2f9a8960b23e23fb9fc1adcda36e8",
+      "actual": "33c3bb945cf768aeeb52acd837fe62d4c9e2f9a8960b23e23fb9fc1adcda36e8",
+      "sha256": "33c3bb945cf768aeeb52acd837fe62d4c9e2f9a8960b23e23fb9fc1adcda36e8",
+      "size": 257384470
+    },
+    {
+      "file": "travel/examples_train.jsonl",
+      "remote_path": "track1_tempo/travel/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "242f1e7bc4faa7463d3c045dd7ede16b08adab6f",
+      "actual": "242f1e7bc4faa7463d3c045dd7ede16b08adab6f",
+      "sha256": "9ba14f12745e9a37d8856dc08586aae5dc853257721a8461e76f7e3126ddd88b",
+      "size": 185045
+    },
+    {
+      "file": "travel/examples_dev.jsonl",
+      "remote_path": "track1_tempo/travel/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "6f9eedda59337dbde1cd252022e4345b26683498",
+      "actual": "6f9eedda59337dbde1cd252022e4345b26683498",
+      "sha256": "17862a2015854a535330a1e316c912462c91dd87fb1e3f76a88f03cf14095b22",
+      "size": 74613
+    },
+    {
+      "file": "travel/qrels_train.txt",
+      "remote_path": "track1_tempo/travel/qrels_train.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "14fc4aedbcd55ed2dedd6605d97bcc541f34045f",
+      "actual": "14fc4aedbcd55ed2dedd6605d97bcc541f34045f",
+      "sha256": "01104e3ad490ab0638680f2b554ce420756867968c327111b2c28f21779f4ee3",
+      "size": 7614
+    },
+    {
+      "file": "travel/qrels_dev.txt",
+      "remote_path": "track1_tempo/travel/qrels_dev.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "5465dc7dbeec161a4572ad3baf2a556f6e655fd9",
+      "actual": "5465dc7dbeec161a4572ad3baf2a556f6e655fd9",
+      "sha256": "b93a25897045cfad4f2f0f1ee8a289191b2a031f0cb26c50671d6c9d08a220b5",
+      "size": 3040
+    },
+    {
+      "file": "workplace/documents.jsonl",
+      "remote_path": "track1_tempo/workplace/documents.jsonl",
+      "status": "matched",
+      "algorithm": "sha256",
+      "expected": "257128b495412b0fa89a2d9e3ce31741aae96f1f05d5a3dafc3858123eed1ec4",
+      "actual": "257128b495412b0fa89a2d9e3ce31741aae96f1f05d5a3dafc3858123eed1ec4",
+      "sha256": "257128b495412b0fa89a2d9e3ce31741aae96f1f05d5a3dafc3858123eed1ec4",
+      "size": 81565694
+    },
+    {
+      "file": "workplace/examples_train.jsonl",
+      "remote_path": "track1_tempo/workplace/examples_train.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "872b328ec7ad6c1665b5611a544162733c814789",
+      "actual": "872b328ec7ad6c1665b5611a544162733c814789",
+      "sha256": "f8d10ca117d37f06a8fe75d6ff7792df2bd55f095b1553669852ae16009c41da",
+      "size": 66148
+    },
+    {
+      "file": "workplace/examples_dev.jsonl",
+      "remote_path": "track1_tempo/workplace/examples_dev.jsonl",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "4ecdc76d939dfd55518f8511b737e11e0789fb2d",
+      "actual": "4ecdc76d939dfd55518f8511b737e11e0789fb2d",
+      "sha256": "6f6a1212cddb2a4a9b13b5bc2ad2fbbc0eff417feefa74c8934cd42f80ece0b5",
+      "size": 27029
+    },
+    {
+      "file": "workplace/qrels_train.txt",
+      "remote_path": "track1_tempo/workplace/qrels_train.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "14f4b002efe5b244d674671aa6591f2ad577253b",
+      "actual": "14f4b002efe5b244d674671aa6591f2ad577253b",
+      "sha256": "e25e3aa0a7b11ad6f511b67eb91d8ef6231b88d69f0f7f8f763cecacc15c6c04",
+      "size": 3217
+    },
+    {
+      "file": "workplace/qrels_dev.txt",
+      "remote_path": "track1_tempo/workplace/qrels_dev.txt",
+      "status": "matched",
+      "algorithm": "git_blob_sha1",
+      "expected": "7b816650c04bbc55c0693a9ac57cb01d284eecbc",
+      "actual": "7b816650c04bbc55c0693a9ac57cb01d284eecbc",
+      "sha256": "ff91d72ed22d6132c20c874b188fbd2ab5c061970d35cb13184ff76f4226572c",
+      "size": 1286
+    }
+  ],
+  "verified": false
+}

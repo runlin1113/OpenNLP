@@ -1,0 +1,19 @@
+{
+  "group": "dev_q256_d512",
+  "split": "dev",
+  "domains": 13,
+  "queries": 519,
+  "protocol": "local pytrec_eval file-rank scoring",
+  "domain_macro": {
+    "recall_10": 0.3843378593120273,
+    "recall_100": 0.7360786479891549,
+    "recip_rank": 0.33837605609146054,
+    "ndcg_cut_10": 0.29232882546394584
+  },
+  "query_macro": {
+    "recall_10": 0.3761650421247497,
+    "recall_100": 0.7273878939171357,
+    "recip_rank": 0.3369642692983314,
+    "ndcg_cut_10": 0.2784438887794292
+  }
+}

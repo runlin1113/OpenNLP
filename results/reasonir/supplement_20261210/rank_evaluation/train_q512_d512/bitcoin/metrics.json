@@ -1,0 +1,10 @@
+{
+  "domain": "bitcoin",
+  "ranked_queries": 70,
+  "judged_queries": 70,
+  "ranking_sha256": "c1f83dbfa3ddfa175e150edd5439c49cc8166c9fa5fdb317ee4453d26abcfc1b",
+  "recall_10": 0.2167857142857143,
+  "recall_100": 0.6038095238095238,
+  "recip_rank": 0.22231243978846493,
+  "ndcg_cut_10": 0.16368380710328798
+}

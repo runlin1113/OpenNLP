@@ -1,0 +1,10 @@
+{
+  "domain": "law",
+  "ranked_queries": 11,
+  "judged_queries": 11,
+  "ranking_sha256": "cdf5e9216f7da45887f17b79bf35814eb68eef81f6578cf6cc6ccad4e38ec745",
+  "recall_10": 0.5787878787878789,
+  "recall_100": 0.8863636363636364,
+  "recip_rank": 0.4914779664779665,
+  "ndcg_cut_10": 0.44818259334463556
+}

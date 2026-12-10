@@ -1,0 +1,225 @@
+[
+  {
+    "domain": "bitcoin",
+    "source": "results/all_domains_full_len512/bitcoin/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "bitcoin",
+        "documents": 76706,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 158677766,
+        "source_mtime": 1795361068000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 76706
+    }
+  },
+  {
+    "domain": "cardano",
+    "source": "results/all_domains_full_len512/cardano/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "cardano",
+        "documents": 47509,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 89143788,
+        "source_mtime": 1795361070000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 47509
+    }
+  },
+  {
+    "domain": "economics",
+    "source": "results/all_domains_full_len512/economics/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "economics",
+        "documents": 74692,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 168938397,
+        "source_mtime": 1795360953000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 74692
+    }
+  },
+  {
+    "domain": "genealogy",
+    "source": "results/all_domains_full_len512/genealogy/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "genealogy",
+        "documents": 136101,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 304675096,
+        "source_mtime": 1795361203000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 136101
+    }
+  },
+  {
+    "domain": "history",
+    "source": "results/all_domains_full_len512/history/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "history",
+        "documents": 200252,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 777071252,
+        "source_mtime": 1795361411000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 200252
+    }
+  },
+  {
+    "domain": "hsm",
+    "source": "results/all_domains_full_len512/hsm/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "hsm",
+        "documents": 169552,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 426062235,
+        "source_mtime": 1795361892000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 169552
+    }
+  },
+  {
+    "domain": "iota",
+    "source": "results/iota_full_20261127_160353/metadata.json",
+    "metadata": {
+      "method": "ReasonIR-8B",
+      "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+      "domain": "iota",
+      "documents": 9680,
+      "full_corpus": true,
+      "batch_size": 4,
+      "max_length": 512,
+      "top_k": 100,
+      "dtype": "torch.bfloat16",
+      "normalize_embeddings": true,
+      "similarity": "cosine",
+      "tie_break": "docid ascending",
+      "elapsed_seconds": 850.16
+    }
+  },
+  {
+    "domain": "law",
+    "source": "results/all_domains_full_len512/law/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "law",
+        "documents": 36110,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 83934018,
+        "source_mtime": 1795361202000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 36110
+    }
+  },
+  {
+    "domain": "monero",
+    "source": "results/all_domains_full_len512/monero/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "monero",
+        "documents": 53955,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 120657766,
+        "source_mtime": 1795361487000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 53955
+    }
+  },
+  {
+    "domain": "politics",
+    "source": "results/all_domains_full_len512/politics/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "politics",
+        "documents": 135207,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 313596161,
+        "source_mtime": 1795362728000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 135207
+    }
+  },
+  {
+    "domain": "quant",
+    "source": "results/all_domains_full_len512/quant/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "quant",
+        "documents": 25040,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 51346661,
+        "source_mtime": 1795361453000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 25040
+    }
+  },
+  {
+    "domain": "travel",
+    "source": "results/all_domains_full_len512/travel/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "travel",
+        "documents": 158771,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 257384470,
+        "source_mtime": 1795363397000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 158771
+    }
+  },
+  {
+    "domain": "workplace",
+    "source": "results/all_domains_full_len512/workplace/progress.json",
+    "metadata": {
+      "config": {
+        "domain": "workplace",
+        "documents": 43584,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 81565694,
+        "source_mtime": 1795361886000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 43584
+    }
+  }
+]

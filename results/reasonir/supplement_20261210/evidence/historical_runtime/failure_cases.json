@@ -1,0 +1,773 @@
+[
+  {
+    "domain": "bitcoin",
+    "qid": "112021_76",
+    "category": "recall_failure",
+    "recip_rank": 0.0,
+    "recall_10": 0.0,
+    "recall_100": 0.0,
+    "ndcg_cut_10": 0.0,
+    "top10": [
+      {
+        "rank": 1,
+        "docid": "bitcoin/bcf1ff24_144967.txt",
+        "relevance": 0,
+        "score": 0.6494369507
+      },
+      {
+        "rank": 2,
+        "docid": "bitcoin/9603ca50_150303.txt",
+        "relevance": 0,
+        "score": 0.6461019516
+      },
+      {
+        "rank": 3,
+        "docid": "bitcoin/cc9b4ac9_19027.txt",
+        "relevance": 0,
+        "score": 0.6381590962
+      },
+      {
+        "rank": 4,
+        "docid": "bitcoin/f62c19c2_150286.txt",
+        "relevance": 0,
+        "score": 0.6355189681
+      },
+      {
+        "rank": 5,
+        "docid": "bitcoin/fe090eac_143134.txt",
+        "relevance": 0,
+        "score": 0.6327897906
+      },
+      {
+        "rank": 6,
+        "docid": "bitcoin/d50014b2_144968.txt",
+        "relevance": 0,
+        "score": 0.6270223856
+      },
+      {
+        "rank": 7,
+        "docid": "bitcoin/fd55f52a_11526.txt",
+        "relevance": 0,
+        "score": 0.6250126362
+      },
+      {
+        "rank": 8,
+        "docid": "bitcoin/29cfda0b_143129.txt",
+        "relevance": 0,
+        "score": 0.6239395142
+      },
+      {
+        "rank": 9,
+        "docid": "bitcoin/38709775_145102.txt",
+        "relevance": 0,
+        "score": 0.6232527494
+      },
+      {
+        "rank": 10,
+        "docid": "bitcoin/27728c60_152337.txt",
+        "relevance": 0,
+        "score": 0.6220431328
+      }
+    ],
+    "retrieved_relevant": [],
+    "gold_relevant_count": 5
+  },
+  {
+    "domain": "bitcoin",
+    "qid": "124510_9",
+    "category": "recall_failure",
+    "recip_rank": 0.0,
+    "recall_10": 0.0,
+    "recall_100": 0.0,
+    "ndcg_cut_10": 0.0,
+    "top10": [
+      {
+        "rank": 1,
+        "docid": "bitcoin/bcf1ff24_144967.txt",
+        "relevance": 0,
+        "score": 0.6902720928
+      },
+      {
+        "rank": 2,
+        "docid": "bitcoin/5c75b330_144969.txt",
+        "relevance": 0,
+        "score": 0.6565862894
+      },
+      {
+        "rank": 3,
+        "docid": "bitcoin/508b0d39_146778.txt",
+        "relevance": 0,
+        "score": 0.6557675004
+      },
+      {
+        "rank": 4,
+        "docid": "bitcoin/e42b39d2_7845.txt",
+        "relevance": 0,
+        "score": 0.6553303003
+      },
+      {
+        "rank": 5,
+        "docid": "bitcoin/33888b73_144978.txt",
+        "relevance": 0,
+        "score": 0.6526010036
+      },
+      {
+        "rank": 6,
+        "docid": "bitcoin/e4413deb_7479.txt",
+        "relevance": 0,
+        "score": 0.6508768797
+      },
+      {
+        "rank": 7,
+        "docid": "bitcoin/d50014b2_144968.txt",
+        "relevance": 0,
+        "score": 0.648900032
+      },
+      {
+        "rank": 8,
+        "docid": "bitcoin/112144_2d5cb65e441ae320_9.txt",
+        "relevance": 0,
+        "score": 0.646848917
+      },
+      {
+        "rank": 9,
+        "docid": "bitcoin/a7854a35_15118.txt",
+        "relevance": 0,
+        "score": 0.646029532
+      },
+      {
+        "rank": 10,
+        "docid": "bitcoin/0e43dba9_8298.txt",
+        "relevance": 0,
+        "score": 0.6451017261
+      }
+    ],
+    "retrieved_relevant": [],
+    "gold_relevant_count": 2
+  },
+  {
+    "domain": "cardano",
+    "qid": "560_141",
+    "category": "recall_failure",
+    "recip_rank": 0.0,
+    "recall_10": 0.0,
+    "recall_100": 0.0,
+    "ndcg_cut_10": 0.0,
+    "top10": [
+      {
+        "rank": 1,
+        "docid": "cardano/9257f254_11403.txt",
+        "relevance": 0,
+        "score": 0.5944049358
+      },
+      {
+        "rank": 2,
+        "docid": "cardano/558a7abc_4469.txt",
+        "relevance": 0,
+        "score": 0.590688467
+      },
+      {
+        "rank": 3,
+        "docid": "cardano/cfef627d_2616.txt",
+        "relevance": 0,
+        "score": 0.5810451508
+      },
+      {
+        "rank": 4,
+        "docid": "cardano/c2b66db8_85911.txt",
+        "relevance": 0,
+        "score": 0.5762001276
+      },
+      {
+        "rank": 5,
+        "docid": "cardano/ea6661c3_2615.txt",
+        "relevance": 0,
+        "score": 0.5710200071
+      },
+      {
+        "rank": 6,
+        "docid": "cardano/1e8d4d8e_85919.txt",
+        "relevance": 0,
+        "score": 0.5689725876
+      },
+      {
+        "rank": 7,
+        "docid": "cardano/caa7864d_2701.txt",
+        "relevance": 0,
+        "score": 0.5664835572
+      },
+      {
+        "rank": 8,
+        "docid": "cardano/7d05a42b_86785.txt",
+        "relevance": 0,
+        "score": 0.566136539
+      },
+      {
+        "rank": 9,
+        "docid": "cardano/cdc090f9_86016.txt",
+        "relevance": 0,
+        "score": 0.5660430789
+      },
+      {
+        "rank": 10,
+        "docid": "cardano/17433958_86791.txt",
+        "relevance": 0,
+        "score": 0.5587556362
+      }
+    ],
+    "retrieved_relevant": [],
+    "gold_relevant_count": 2
+  },
+  {
+    "domain": "bitcoin",
+    "qid": "112359_73",
+    "category": "ranking_failure",
+    "recip_rank": 0.05,
+    "recall_10": 0.0,
+    "recall_100": 1.0,
+    "ndcg_cut_10": 0.0,
+    "top10": [
+      {
+        "rank": 1,
+        "docid": "bitcoin/e48af34a_149838.txt",
+        "relevance": 0,
+        "score": 0.611238718
+      },
+      {
+        "rank": 2,
+        "docid": "bitcoin/531ea30c_149810.txt",
+        "relevance": 0,
+        "score": 0.5992946625
+      },
+      {
+        "rank": 3,
+        "docid": "bitcoin/e5e6b658_149779.txt",
+        "relevance": 0,
+        "score": 0.5947461128
+      },
+      {
+        "rank": 4,
+        "docid": "bitcoin/af6d820e_149783.txt",
+        "relevance": 0,
+        "score": 0.5828377008
+      },
+      {
+        "rank": 5,
+        "docid": "bitcoin/0276f724_149776.txt",
+        "relevance": 0,
+        "score": 0.5661481023
+      },
+      {
+        "rank": 6,
+        "docid": "bitcoin/e5efba99_149812.txt",
+        "relevance": 0,
+        "score": 0.5513726473
+      },
+      {
+        "rank": 7,
+        "docid": "bitcoin/1fe0adbd_149780.txt",
+        "relevance": 0,
+        "score": 0.5470013618
+      },
+      {
+        "rank": 8,
+        "docid": "bitcoin/4661f766_149801.txt",
+        "relevance": 0,
+        "score": 0.5454169512
+      },
+      {
+        "rank": 9,
+        "docid": "bitcoin/d083c263_144196.txt",
+        "relevance": 0,
+        "score": 0.5422091484
+      },
+      {
+        "rank": 10,
+        "docid": "bitcoin/1d5db80e_149817.txt",
+        "relevance": 0,
+        "score": 0.5388806462
+      }
+    ],
+    "retrieved_relevant": [
+      {
+        "rank": 20,
+        "docid": "bitcoin/67232df8_14908.txt",
+        "relevance": 1,
+        "score": 0.5175226927
+      }
+    ],
+    "gold_relevant_count": 1
+  },
+  {
+    "domain": "bitcoin",
+    "qid": "112979_68",
+    "category": "ranking_failure",
+    "recip_rank": 0.03571428571428571,
+    "recall_10": 0.0,
+    "recall_100": 0.2,
+    "ndcg_cut_10": 0.0,
+    "top10": [
+      {
+        "rank": 1,
+        "docid": "bitcoin/112979_05944d456706142a_1.txt",
+        "relevance": 0,
+        "score": 0.6788631678
+      },
+      {
+        "rank": 2,
+        "docid": "bitcoin/8e7aa6ce_152956.txt",
+        "relevance": 0,
+        "score": 0.6716855764
+      },
+      {
+        "rank": 3,
+        "docid": "bitcoin/24198c5c_152436.txt",
+        "relevance": 0,
+        "score": 0.6715208888
+      },
+      {
+        "rank": 4,
+        "docid": "bitcoin/0073d50f_152965.txt",
+        "relevance": 0,
+        "score": 0.6628216505
+      },
+      {
+        "rank": 5,
+        "docid": "bitcoin/d979b504_153257.txt",
+        "relevance": 0,
+        "score": 0.6587389112
+      },
+      {
+        "rank": 6,
+        "docid": "bitcoin/92a87aa2_149324.txt",
+        "relevance": 0,
+        "score": 0.6580920219
+      },
+      {
+        "rank": 7,
+        "docid": "bitcoin/620e2981_151473.txt",
+        "relevance": 0,
+        "score": 0.6570088863
+      },
+      {
+        "rank": 8,
+        "docid": "bitcoin/d57d29ab_153194.txt",
+        "relevance": 0,
+        "score": 0.6569522023
+      },
+      {
+        "rank": 9,
+        "docid": "bitcoin/c7d1bcfe_6553.txt",
+        "relevance": 0,
+        "score": 0.6546738148
+      },
+      {
+        "rank": 10,
+        "docid": "bitcoin/2760739f_149250.txt",
+        "relevance": 0,
+        "score": 0.6542438269
+      }
+    ],
+    "retrieved_relevant": [
+      {
+        "rank": 28,
+        "docid": "bitcoin/08cb3ff5_13869.txt",
+        "relevance": 1,
+        "score": 0.639819622
+      }
+    ],
+    "gold_relevant_count": 5
+  },
+  {
+    "domain": "bitcoin",
+    "qid": "113938_64",
+    "category": "ranking_failure",
+    "recip_rank": 0.01639344262295082,
+    "recall_10": 0.0,
+    "recall_100": 1.0,
+    "ndcg_cut_10": 0.0,
+    "top10": [
+      {
+        "rank": 1,
+        "docid": "bitcoin/66f84d9c_14043.txt",
+        "relevance": 0,
+        "score": 0.6787462831
+      },
+      {
+        "rank": 2,
+        "docid": "bitcoin/69f9f168_145525.txt",
+        "relevance": 0,
+        "score": 0.6676373482
+      },
+      {
+        "rank": 3,
+        "docid": "bitcoin/be6833ba_147617.txt",
+        "relevance": 0,
+        "score": 0.6522015333
+      },
+      {
+        "rank": 4,
+        "docid": "bitcoin/01e470ce_9267.txt",
+        "relevance": 0,
+        "score": 0.6488986611
+      },
+      {
+        "rank": 5,
+        "docid": "bitcoin/b226a713_145533.txt",
+        "relevance": 0,
+        "score": 0.6411038637
+      },
+      {
+        "rank": 6,
+        "docid": "bitcoin/2c1cdc5d_144265.txt",
+        "relevance": 0,
+        "score": 0.6363340616
+      },
+      {
+        "rank": 7,
+        "docid": "bitcoin/c2bec425_144280.txt",
+        "relevance": 0,
+        "score": 0.6361299753
+      },
+      {
+        "rank": 8,
+        "docid": "bitcoin/dd2b45e9_144244.txt",
+        "relevance": 0,
+        "score": 0.6340087652
+      },
+      {
+        "rank": 9,
+        "docid": "bitcoin/d85f8a15_145532.txt",
+        "relevance": 0,
+        "score": 0.6302566528
+      },
+      {
+        "rank": 10,
+        "docid": "bitcoin/29528ee7_145528.txt",
+        "relevance": 0,
+        "score": 0.6296682358
+      }
+    ],
+    "retrieved_relevant": [
+      {
+        "rank": 61,
+        "docid": "bitcoin/a80efe50_12447.txt",
+        "relevance": 1,
+        "score": 0.5639247894
+      },
+      {
+        "rank": 66,
+        "docid": "bitcoin/1d335c70_12448.txt",
+        "relevance": 1,
+        "score": 0.557798028
+      }
+    ],
+    "gold_relevant_count": 2
+  },
+  {
+    "domain": "history",
+    "qid": "63862_552",
+    "category": "low_ndcg",
+    "recip_rank": 0.1111111111111111,
+    "recall_10": 0.1,
+    "recall_100": 0.4,
+    "ndcg_cut_10": 0.06625422345438903,
+    "top10": [
+      {
+        "rank": 1,
+        "docid": "history/f319d044_280798.txt",
+        "relevance": 0,
+        "score": 0.5855913162
+      },
+      {
+        "rank": 2,
+        "docid": "history/243853c1_93263.txt",
+        "relevance": 0,
+        "score": 0.5789885521
+      },
+      {
+        "rank": 3,
+        "docid": "history/1e69e3ca_281257.txt",
+        "relevance": 0,
+        "score": 0.5785323977
+      },
+      {
+        "rank": 4,
+        "docid": "history/01430cc7_281229.txt",
+        "relevance": 0,
+        "score": 0.576521039
+      },
+      {
+        "rank": 5,
+        "docid": "history/73c07171_280790.txt",
+        "relevance": 0,
+        "score": 0.5757525563
+      },
+      {
+        "rank": 6,
+        "docid": "history/bc8ecab6_280759.txt",
+        "relevance": 0,
+        "score": 0.5721443295
+      },
+      {
+        "rank": 7,
+        "docid": "history/f0bd1f64_64526.txt",
+        "relevance": 0,
+        "score": 0.56997931
+      },
+      {
+        "rank": 8,
+        "docid": "history/3b38d95d_280767.txt",
+        "relevance": 0,
+        "score": 0.5698274374
+      },
+      {
+        "rank": 9,
+        "docid": "history/c671093d_76598.txt",
+        "relevance": 1,
+        "score": 0.5567526817
+      },
+      {
+        "rank": 10,
+        "docid": "history/25738e21_93274.txt",
+        "relevance": 0,
+        "score": 0.5498759747
+      }
+    ],
+    "retrieved_relevant": [
+      {
+        "rank": 9,
+        "docid": "history/c671093d_76598.txt",
+        "relevance": 1,
+        "score": 0.5567526817
+      },
+      {
+        "rank": 13,
+        "docid": "history/944d600c_76594.txt",
+        "relevance": 1,
+        "score": 0.5477236509
+      },
+      {
+        "rank": 41,
+        "docid": "history/3428784b_76589.txt",
+        "relevance": 1,
+        "score": 0.5261300802
+      },
+      {
+        "rank": 50,
+        "docid": "history/0c0e986a_76591.txt",
+        "relevance": 1,
+        "score": 0.521469593
+      }
+    ],
+    "gold_relevant_count": 10
+  },
+  {
+    "domain": "history",
+    "qid": "72552_154",
+    "category": "low_ndcg",
+    "recip_rank": 0.125,
+    "recall_10": 0.047619047619047616,
+    "recall_100": 0.23809523809523808,
+    "ndcg_cut_10": 0.06943122193677727,
+    "top10": [
+      {
+        "rank": 1,
+        "docid": "history/7d276247_190096.txt",
+        "relevance": 0,
+        "score": 0.5617704391
+      },
+      {
+        "rank": 2,
+        "docid": "history/20d03139_190273.txt",
+        "relevance": 0,
+        "score": 0.5607554913
+      },
+      {
+        "rank": 3,
+        "docid": "history/d151bb0e_190095.txt",
+        "relevance": 0,
+        "score": 0.5527518392
+      },
+      {
+        "rank": 4,
+        "docid": "history/8689ec5e_102674.txt",
+        "relevance": 0,
+        "score": 0.5177276134
+      },
+      {
+        "rank": 5,
+        "docid": "history/b086c75e_20931.txt",
+        "relevance": 0,
+        "score": 0.5138502121
+      },
+      {
+        "rank": 6,
+        "docid": "history/b2f1ef99_194893.txt",
+        "relevance": 0,
+        "score": 0.5130907297
+      },
+      {
+        "rank": 7,
+        "docid": "history/c946440e_46739.txt",
+        "relevance": 0,
+        "score": 0.5125296712
+      },
+      {
+        "rank": 8,
+        "docid": "history/5fef650a_20671.txt",
+        "relevance": 1,
+        "score": 0.5082865357
+      },
+      {
+        "rank": 9,
+        "docid": "history/bbad9add_276829.txt",
+        "relevance": 0,
+        "score": 0.5053263903
+      },
+      {
+        "rank": 10,
+        "docid": "history/25faf001_21049.txt",
+        "relevance": 0,
+        "score": 0.5049813986
+      }
+    ],
+    "retrieved_relevant": [
+      {
+        "rank": 8,
+        "docid": "history/5fef650a_20671.txt",
+        "relevance": 1,
+        "score": 0.5082865357
+      },
+      {
+        "rank": 23,
+        "docid": "history/f5d84816_20680.txt",
+        "relevance": 1,
+        "score": 0.4823852181
+      },
+      {
+        "rank": 24,
+        "docid": "history/71974fe0_20672.txt",
+        "relevance": 1,
+        "score": 0.4817481339
+      },
+      {
+        "rank": 30,
+        "docid": "history/8ebe7a8e_20688.txt",
+        "relevance": 1,
+        "score": 0.4782394171
+      },
+      {
+        "rank": 47,
+        "docid": "history/aeb38752_20673.txt",
+        "relevance": 1,
+        "score": 0.4699228704
+      }
+    ],
+    "gold_relevant_count": 21
+  },
+  {
+    "domain": "history",
+    "qid": "74058_133",
+    "category": "low_ndcg",
+    "recip_rank": 0.125,
+    "recall_10": 0.07142857142857142,
+    "recall_100": 0.35714285714285715,
+    "ndcg_cut_10": 0.06943122193677727,
+    "top10": [
+      {
+        "rank": 1,
+        "docid": "history/e5ec0f19_327986.txt",
+        "relevance": 0,
+        "score": 0.4754682183
+      },
+      {
+        "rank": 2,
+        "docid": "history/4017ecd1_16322.txt",
+        "relevance": 0,
+        "score": 0.4703581333
+      },
+      {
+        "rank": 3,
+        "docid": "history/3d9d29ac_177942.txt",
+        "relevance": 0,
+        "score": 0.4690239429
+      },
+      {
+        "rank": 4,
+        "docid": "history/72583009_177660.txt",
+        "relevance": 0,
+        "score": 0.4679370224
+      },
+      {
+        "rank": 5,
+        "docid": "history/ecaffa38_16329.txt",
+        "relevance": 0,
+        "score": 0.4678606391
+      },
+      {
+        "rank": 6,
+        "docid": "history/bf38a3a0_209033.txt",
+        "relevance": 0,
+        "score": 0.465454787
+      },
+      {
+        "rank": 7,
+        "docid": "history/a5de9fb6_209043.txt",
+        "relevance": 0,
+        "score": 0.4634126425
+      },
+      {
+        "rank": 8,
+        "docid": "history/c03db93f_18093.txt",
+        "relevance": 1,
+        "score": 0.4632749259
+      },
+      {
+        "rank": 9,
+        "docid": "history/3ea8242c_177695.txt",
+        "relevance": 0,
+        "score": 0.4613735378
+      },
+      {
+        "rank": 10,
+        "docid": "history/14e31982_0596.txt",
+        "relevance": 0,
+        "score": 0.459428072
+      }
+    ],
+    "retrieved_relevant": [
+      {
+        "rank": 8,
+        "docid": "history/c03db93f_18093.txt",
+        "relevance": 1,
+        "score": 0.4632749259
+      },
+      {
+        "rank": 27,
+        "docid": "history/e3ba497e_18097.txt",
+        "relevance": 1,
+        "score": 0.4281315207
+      },
+      {
+        "rank": 50,
+        "docid": "history/35e37d24_18087.txt",
+        "relevance": 1,
+        "score": 0.4189538062
+      },
+      {
+        "rank": 90,
+        "docid": "history/e2e138e5_18095.txt",
+        "relevance": 1,
+        "score": 0.4019129574
+      },
+      {
+        "rank": 98,
+        "docid": "history/e530ddb7_18098.txt",
+        "relevance": 1,
+        "score": 0.4007797837
+      }
+    ],
+    "gold_relevant_count": 14
+  }
+]

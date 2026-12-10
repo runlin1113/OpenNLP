@@ -1,0 +1,29 @@
+{
+  "model": "ReasonIR-8B",
+  "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+  "dataset": "ReTECo v1.1",
+  "track": "1a-tempo",
+  "split": "dev",
+  "domains": 13,
+  "documents": 1167159,
+  "queries": 519,
+  "device": "NVIDIA DGX Spark",
+  "architecture": "aarch64",
+  "docker_image": "nvcr.io/nvidia/vllm:26.02-py3",
+  "precision": "bfloat16",
+  "embedding_dimension": 4096,
+  "max_length": 512,
+  "batch_size": 4,
+  "chunk_size": 1024,
+  "top_k": 100,
+  "normalize_embeddings": true,
+  "similarity": "cosine",
+  "random_seed": null,
+  "random_seed_note": "No explicit seed was set. Evaluation mode, no sampling and no training.",
+  "tie_break": "docid ascending",
+  "evaluation": {
+    "primary_metric": "ndcg_cut_10",
+    "aggregation": "domain_macro",
+    "library": "pytrec_eval"
+  }
+}

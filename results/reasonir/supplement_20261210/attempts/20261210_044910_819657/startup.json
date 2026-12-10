@@ -1,0 +1,10 @@
+{
+  "identity_seconds": 7.953300570952706,
+  "model_loading": {
+    "seconds": 95.06940806400962,
+    "peak_cuda_allocated_mib": 14314.52392578125,
+    "peak_cuda_reserved_mib": 14444.0,
+    "process_lifetime_peak_rss_mib": 5819.140625
+  },
+  "gpu": "NVIDIA GB10"
+}

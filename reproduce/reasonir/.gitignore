@@ -1,0 +1,15 @@
+models/
+data/
+hf_cache/
+logs/
+.venv/
+.venv_eval/
+__pycache__/
+*.pyc
+*.npy
+*.npz
+*.safetensors
+*.bin
+*.tar
+*.tar.gz
+results/all_domains_full_len512/

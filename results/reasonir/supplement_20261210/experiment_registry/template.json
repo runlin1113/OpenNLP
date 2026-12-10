@@ -1,0 +1,31 @@
+{
+  "template_only": true,
+  "instructions": "登记模板，不是可执行配置；复制到独立run目录，填写实际值并将template_only改为false。",
+  "run_id": null,
+  "owner": null,
+  "method": null,
+  "reproduction_scope_and_changes": null,
+  "paper_or_course_reference": null,
+  "dataset": {
+    "repo_id": "DataScience-UIBK/RETECO-SemEval2027",
+    "revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
+    "version": "1.1",
+    "track": "1a",
+    "domains": [],
+    "splits": [],
+    "input_sha256": {}
+  },
+  "retrieval": {
+    "full_corpus_or_fixed_candidates": null,
+    "inference_inputs_and_preprocessing": null,
+    "candidate_source_depth_sha256": null,
+    "parameters": {},
+    "tie_break_rule": null
+  },
+  "model": {"checkpoint_revision": null, "dtype_quantization": null, "length_batch_pooling_normalization": null, "prompt_and_sha256": null},
+  "training_and_selection": {"supervision": null, "train_internal_validation": null, "search_budget": null, "dev_usage": null, "deterministic": null, "seed_if_random": null},
+  "provenance": {"upstream_commit": null, "local_commit_and_changes": null, "source_sha256": {}, "environment_lock": null, "hardware": null},
+  "execution": {"run_command": null, "public_scoring_command": null, "wall_seconds_and_scope": null, "peak_ram_vram_and_measurement": null, "api_usage_and_cost": null},
+  "outputs": {"trec_directory": null, "score_directory": null, "logs_directory": null, "output_sha256": {}, "ablation_parent_run": null},
+  "comparison": {"primary_metric": "macro.macro_ndcg@10", "protocol": "file_rank_then_strict_decreasing_scores; equal_mean_of_domain_query_means", "full_domain_baseline_train": 0.10753829133663956, "full_domain_baseline_dev": 0.11467358125694496}
+}

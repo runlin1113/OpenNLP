@@ -1,0 +1,23 @@
+{
+  "cache_identity": {
+    "domain": "iota",
+    "document_sha256": "967062da495b2690df4518f8a444c3b7e6175ab83674c104904b4ec3041ce57f",
+    "embedding_sha256": "4a2b72f43aa156e18100078c878c30e57bafdae7bded407b2c1dbe62aadfb136",
+    "ids_sha256": "c16b577482a886dee153d62171971cd392d050ff201e000928f65315bc4da7e7",
+    "metadata_sha256": "453faa9b671cd59eb50d24c650d38f9c35f2c8d6c9ad4513a39cf022dd3742cd",
+    "model_identity": "34fef36f0e75d4c18ba24ca56d6900bef34ca95fd64f133682793ee9a85b1a74",
+    "code_sha256": "1a5e575ab9be04d9784fd845254467ebf9a9c6dcb9dd73e574aa15897ba0051d",
+    "document_max_length": 512
+  },
+  "split": "dev",
+  "query_length": 256,
+  "query_sha256": "03da1c343fb2e01427d0e35cae7f27af4c98fe947b73123076ad58194384f476",
+  "qrels_sha256": "3dd070a0ca8cd20b79cb75eeb15e1c13ec196b62f57a2d26a5d877222cb345f1",
+  "selected_query_ids": [
+    "2714_798",
+    "2194_800",
+    "314_806"
+  ],
+  "top_k": 100,
+  "method": "original_query_only"
+}

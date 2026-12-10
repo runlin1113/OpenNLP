@@ -1,0 +1,110 @@
+[
+  {
+    "source": "results/all_domains_full_len512/bitcoin/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 5621.92
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/cardano/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 3002.63
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/economics/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 5384.51
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/genealogy/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 11722.31
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/history/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 2607.27
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/hsm/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 13947.63
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/iota/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 1.04
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/law/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 2488.59
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/monero/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 3757.93
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/politics/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 9838.89
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/quant/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 1796.07
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/travel/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 11444.09
+    }
+  },
+  {
+    "source": "results/all_domains_full_len512/workplace/metrics.json",
+    "timing_fields": {
+      "Elapsed_seconds": 2884.54
+    }
+  },
+  {
+    "source": "results/iota_chunked_20261127_113834/metadata.json",
+    "timing_fields": {
+      "elapsed_seconds": 1427.63
+    }
+  },
+  {
+    "source": "results/iota_full_20261127_160353/metadata.json",
+    "timing_fields": {
+      "elapsed_seconds": 850.16
+    }
+  },
+  {
+    "source": "results/iota_multistep_20261127_v1/metadata.json",
+    "timing_fields": {
+      "elapsed_seconds": 117.3
+    }
+  },
+  {
+    "source": "results/iota_multistep_20261128_v2/metadata.json",
+    "timing_fields": {
+      "elapsed_seconds": 116.0
+    }
+  },
+  {
+    "source": "results/iota_test_20261127_155956/metadata.json",
+    "timing_fields": {
+      "elapsed_seconds": 125.44
+    }
+  }
+]

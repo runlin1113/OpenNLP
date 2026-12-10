@@ -1,0 +1,30 @@
+{
+  "cache_identity": {
+    "domain": "quant",
+    "document_sha256": "5a5738f73d62af6d69c81ce1626f475b11d78884c72d37b3930ddd2796f3fe59",
+    "embedding_sha256": "1c1f4aaca2be751be838ab7987bee8cd3d2721d5c63c54edd84a96a1ae0b02be",
+    "ids_sha256": "ce28b9b4a71c7f81f9631055c1c74f51d8bf2d3c3587a6c6cabff2640c88f636",
+    "metadata_sha256": "2459f8eafa75c529091c2253ab8e68d44facf813552fb91510f8fbd2b66b17db",
+    "model_identity": "34fef36f0e75d4c18ba24ca56d6900bef34ca95fd64f133682793ee9a85b1a74",
+    "code_sha256": "1a5e575ab9be04d9784fd845254467ebf9a9c6dcb9dd73e574aa15897ba0051d",
+    "document_max_length": 512
+  },
+  "split": "dev",
+  "query_length": 1024,
+  "query_sha256": "7be4b25bbb685bbda91c604097bd309fb4df2c5e894f4266917dffc740634eff",
+  "qrels_sha256": "7fb485962cf8d2e7b5dc6ab553f16960c6cd0ecd6867032546d53ea990eb97e7",
+  "selected_query_ids": [
+    "83939_1059",
+    "79564_1066",
+    "78710_1068",
+    "77873_1071",
+    "75646_1077",
+    "74929_1079",
+    "73356_1084",
+    "70819_1086",
+    "70097_1088",
+    "69707_1089"
+  ],
+  "top_k": 100,
+  "method": "original_query_only"
+}

@@ -1,0 +1,35 @@
+{
+  "cache_identity": {
+    "domain": "cardano",
+    "document_sha256": "2f4e2cf2716a5ddd25944e205b0c4b225ba019fb009ad5cccc0bcc608022c3b6",
+    "embedding_sha256": "120abb149c65b8dafd21fc7b73bd3c53c49c79a1d400f7d3d75794e9da198359",
+    "ids_sha256": "ef56077aa684e5f07c0352b8e3fab6542f9b8bb8e1db959a2e38dd9733b5b9cb",
+    "metadata_sha256": "23dcef889c7ef0da11c130b93ad099aeae2ca060fe0266e4a0521bc7bf0c9eff",
+    "model_identity": "34fef36f0e75d4c18ba24ca56d6900bef34ca95fd64f133682793ee9a85b1a74",
+    "code_sha256": "1a5e575ab9be04d9784fd845254467ebf9a9c6dcb9dd73e574aa15897ba0051d",
+    "document_max_length": 512
+  },
+  "split": "dev",
+  "query_length": 1024,
+  "query_sha256": "f0622cf6b7dd9882f4373c90bec7bcc0f565c9a7205443deb625c83e0185f0e5",
+  "qrels_sha256": "236681428dcbb75ed7b6893355b1cbad4d0d3086e12dd0eef32f585d38f16047",
+  "selected_query_ids": [
+    "11106_102",
+    "9250_104",
+    "7564_114",
+    "7539_115",
+    "7235_117",
+    "6918_119",
+    "6888_120",
+    "4775_121",
+    "4225_128",
+    "2221_131",
+    "2164_133",
+    "2057_135",
+    "840_139",
+    "560_141",
+    "80_150"
+  ],
+  "top_k": 100,
+  "method": "original_query_only"
+}

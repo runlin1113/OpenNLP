@@ -1,0 +1,10 @@
+{
+  "domain": "economics",
+  "ranked_queries": 58,
+  "judged_queries": 58,
+  "ranking_sha256": "e693749dfdcd585107e06b76dc39c835b310ba090630f6b271b50166ab82b42a",
+  "recall_10": 0.2259646962233169,
+  "recall_100": 0.617816091954023,
+  "recip_rank": 0.19739227527702974,
+  "ndcg_cut_10": 0.15505440040697718
+}

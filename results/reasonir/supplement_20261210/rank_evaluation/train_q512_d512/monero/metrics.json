@@ -1,0 +1,10 @@
+{
+  "domain": "monero",
+  "ranked_queries": 46,
+  "judged_queries": 46,
+  "ranking_sha256": "d59890c065354e04038068601aa08ec0591bfd23e3d3a830b66804fe35ec0d66",
+  "recall_10": 0.2554347826086957,
+  "recall_100": 0.5423913043478261,
+  "recip_rank": 0.2739058968369427,
+  "ndcg_cut_10": 0.1916090473765181
+}
