@@ -1,0 +1,11 @@
+{
+  "queries": 519,
+  "categories": {
+    "other": 266,
+    "low_ndcg": 69,
+    "recall_failure": 45,
+    "ranking_failure": 139
+  },
+  "selected_cases": 9,
+  "protocol": "Observed rank and qrels analysis"
+}

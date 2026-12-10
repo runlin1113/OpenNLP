@@ -5,7 +5,7 @@
   "owner": "ReasonIR reproduction group member",
   "method": "ReasonIR-8B",
   "reproduction_scope_and_changes": "Migration to RETECO Track 1a TEMPO; full-corpus dense retrieval; reused verified document embeddings; no additional training.",
-  "paper_or_course_reference": "ReasonIR: Training Retrievers for Reasoning Tasks",
+  "paper_or_course_reference": "Shao et al. (2025). ReasonIR: Training Retrievers for Reasoning Tasks. COLM 2025. https://arxiv.org/abs/2504.20595",
   "dataset": {
     "repo_id": "DataScience-UIBK/RETECO-SemEval2027",
     "revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
@@ -30,11 +30,71 @@
       "dev"
     ],
     "input_sha256": {
-      "evidence/identity/model_verification.json": "0269a52826823b38222b50b91d61f57f86dd0d6932d5a67734935e9ef0ba5a01",
-      "evidence/identity/dataset_verification.json": "e9d8a492c0f5019537e95b56c56d3020779ce7d8a4262738de45fbe2fc66b975",
-      "evidence/identity/model_verification_v2.json": "17c10829ac02dae095655644fb16d8c52d7938325381e5c55ef15bf51ebb84d7",
-      "evidence/identity/dataset_verification_v2.json": "fbd7dc8833f6dfe297287ade14f8816c92fdf54d0639675875db20f73ed49f0c",
-      "evidence/identity/cache_audit.json": "46f86d02fa533f44e3635ad5ddf23c8c2137cb5c677ffbf4afd23c09ea255472"
+      "bitcoin/documents.jsonl": "8e04403571083f1fbb92a27ca42641cff5d343782b9c1b40be86e92591952795",
+      "bitcoin/examples_train.jsonl": "4add7f8749da03f85a1ff9f4a4147272fab11c5172ba4bb6816c083672fe4940",
+      "bitcoin/examples_dev.jsonl": "e803d0f57f504105cb5f423f0ab2a840672fc4c444fc779e23dd8dad42e14589",
+      "bitcoin/qrels_train.txt": "b80a22b36d1be87c93a90bf404a4d4b5b27d3854de507c30d946a9f3486c09ef",
+      "bitcoin/qrels_dev.txt": "618d5ac5b0a0f2e31bce59551a2c2f4d4ff72cf63b2bfd2fc6db5478a594f1ca",
+      "cardano/documents.jsonl": "2f4e2cf2716a5ddd25944e205b0c4b225ba019fb009ad5cccc0bcc608022c3b6",
+      "cardano/examples_train.jsonl": "de82f722761d9ade3e8b5f94e422b34f59d979dcf1c42ce0370617ce72129989",
+      "cardano/examples_dev.jsonl": "f0622cf6b7dd9882f4373c90bec7bcc0f565c9a7205443deb625c83e0185f0e5",
+      "cardano/qrels_train.txt": "fc518d681792084500e242ac72a26da50fdfe2f94b83c2114fbe5835cf655e97",
+      "cardano/qrels_dev.txt": "236681428dcbb75ed7b6893355b1cbad4d0d3086e12dd0eef32f585d38f16047",
+      "economics/documents.jsonl": "8c419b3de6ee54897b46f747f66e6291f308592acb14df410ca5008011cb8391",
+      "economics/examples_train.jsonl": "73cccaac50411c5336423bf9971d932a7bb8da79ccd2db635ddd5a1a47437ea7",
+      "economics/examples_dev.jsonl": "e1f8c5830a98a7e6217d537181bc9595af16d3ae1d96d4e65acbba8093bc1890",
+      "economics/qrels_train.txt": "2e4e5b805e96301bbff00bcbce2c3956e5c4d68b71b31c830903057cfb9b506f",
+      "economics/qrels_dev.txt": "c1c4497c9cf67eb24a0db515f5014c2f42d9c53b94030a36aa0f7b7a800b9dd3",
+      "genealogy/documents.jsonl": "3710ec69141b6bdc7c9d85b1b669e02b24d59f6ee72236509c62c1c8106974aa",
+      "genealogy/examples_train.jsonl": "76ad007496c8df37039692bca8fd75a998705cb85c7f83e3a30f4b21f4e83271",
+      "genealogy/examples_dev.jsonl": "0a762522784fb21f6116a8a1b8302682b3848d22745bcf3089356ea024fa388f",
+      "genealogy/qrels_train.txt": "c75d5d94996a9ee0861a6b83d7138e7f6a1c081c2b9746130c6881a0c235aa7a",
+      "genealogy/qrels_dev.txt": "4efec30dbe57da2be0b8c1681efa8dda3ead4656a2cad31f73e9a287cddc1a23",
+      "history/documents.jsonl": "86b00e0b47e71398dd7f0a01dfe6bf356e5cb5b624dad8ac11612e8f1df0b416",
+      "history/examples_train.jsonl": "7fe2ab04a20df8e27296f17178f559b0b5ea4729c650b7a7fe79de80bf7b6648",
+      "history/examples_dev.jsonl": "271c67d31b5a56bc97936e2406cde5d5f3bbe6bf1d01e4329d7506767fb9764c",
+      "history/qrels_train.txt": "a00fba44cba8f940a12c3fd59619384922ee59c7010a0a974e19997edde15549",
+      "history/qrels_dev.txt": "13710bb01f7a91dd8d8f85b2501da17a4c3432485c476759a5cccee811d05b45",
+      "hsm/documents.jsonl": "bf2df4fd504a91dea1e638c784cdb47fbbfc653416e05f6171ffeae92d1150b1",
+      "hsm/examples_train.jsonl": "a5b11f816652474a2bdf7936b7c1b280a6d1b6736aba276801465c909a896d57",
+      "hsm/examples_dev.jsonl": "bcc0b34c91319b4da994a4f16f2c6271169b24b3cd02e190d3cf4a590e523045",
+      "hsm/qrels_train.txt": "1f0b91f360fc10c466cbbf50051d2fca341926294c0398cef348f5c4f232beb6",
+      "hsm/qrels_dev.txt": "c3904f85a6d4463b6d7e1b0c93bbd9e142df25eaba9962ae466bda8aacff946b",
+      "iota/documents.jsonl": "967062da495b2690df4518f8a444c3b7e6175ab83674c104904b4ec3041ce57f",
+      "iota/examples_train.jsonl": "73801f2434f005aed88b6e6bb91e109ce1d884dbf2ece3df2d8e9226156bbc9e",
+      "iota/examples_dev.jsonl": "03da1c343fb2e01427d0e35cae7f27af4c98fe947b73123076ad58194384f476",
+      "iota/qrels_train.txt": "140520306501b3dad9eafeeaf975e3221c830e3719d8cf518f336577357e4635",
+      "iota/qrels_dev.txt": "3dd070a0ca8cd20b79cb75eeb15e1c13ec196b62f57a2d26a5d877222cb345f1",
+      "law/documents.jsonl": "be28b0505b87dc219ca88f4af520e59f2a74f98274e71f62795067a56a833a35",
+      "law/examples_train.jsonl": "6e685d55f54782a2958f5f75fa01cecdaac68a373cd4aff03f989ed05e27c9b2",
+      "law/examples_dev.jsonl": "cba956cfb6e0c49d45b4f12e85dbe4be655b6a9bec960117c043e30e73440f88",
+      "law/qrels_train.txt": "c0893d200c5718e956cab75b1fde08c9bdfebcb753a768d23621b46e82ec7814",
+      "law/qrels_dev.txt": "d90ab3ac213d85804d331815c21a8b7f28e82296acf7e496798b4d4687c51c27",
+      "monero/documents.jsonl": "d7a5ddf0d8362ae60ce64ba9cee4f8541724d4cf80549ff798938cedfc49ec82",
+      "monero/examples_train.jsonl": "86ba44fb0b3131839aca995c9bdaba809c066cc676b192e78892f27f40a0592b",
+      "monero/examples_dev.jsonl": "c5ddabe4983b5a5a02d6387f1d3bf836cf5fbf75dd7b68bb80ef7a77da16273f",
+      "monero/qrels_train.txt": "5f9868d316ea993a0ab59ae5466b136a62ee8ebac8fe03c6bab86a74baf91196",
+      "monero/qrels_dev.txt": "911cda223e4a8aa392e710bfb5e042c02f048197cb6e74df435ccbbd82f13000",
+      "politics/documents.jsonl": "775f2e9f02d87261fe53fb39ed233df8ed9ce8c3841a374099b7b448fcaba225",
+      "politics/examples_train.jsonl": "46838a142d8f9a5287b60b2839e340aadfc9792f7435218a8ec09531542e9042",
+      "politics/examples_dev.jsonl": "a7dd0105f03849dc8a321220ed948a5a1b1f5018dc58aa63bf93c4ce293cd675",
+      "politics/qrels_train.txt": "2a5c4b6e272906da16fc96f26ecd1face4aca36b52eb8f5c357151bbc113dc3e",
+      "politics/qrels_dev.txt": "b016766c82513eba64daa2cbed8e183d2e6b492a3d6cf2d391034617863ff07a",
+      "quant/documents.jsonl": "5a5738f73d62af6d69c81ce1626f475b11d78884c72d37b3930ddd2796f3fe59",
+      "quant/examples_train.jsonl": "065ef4625bb92017e3a3805f91aafd3bbfecdd4c72069f3eda252e3bb099d1dc",
+      "quant/examples_dev.jsonl": "7be4b25bbb685bbda91c604097bd309fb4df2c5e894f4266917dffc740634eff",
+      "quant/qrels_train.txt": "c80472c80e8eb6b969fc0d4083a4b4d59b52367a50c67b13fb86748fec345655",
+      "quant/qrels_dev.txt": "7fb485962cf8d2e7b5dc6ab553f16960c6cd0ecd6867032546d53ea990eb97e7",
+      "travel/documents.jsonl": "33c3bb945cf768aeeb52acd837fe62d4c9e2f9a8960b23e23fb9fc1adcda36e8",
+      "travel/examples_train.jsonl": "9ba14f12745e9a37d8856dc08586aae5dc853257721a8461e76f7e3126ddd88b",
+      "travel/examples_dev.jsonl": "17862a2015854a535330a1e316c912462c91dd87fb1e3f76a88f03cf14095b22",
+      "travel/qrels_train.txt": "01104e3ad490ab0638680f2b554ce420756867968c327111b2c28f21779f4ee3",
+      "travel/qrels_dev.txt": "b93a25897045cfad4f2f0f1ee8a289191b2a031f0cb26c50671d6c9d08a220b5",
+      "workplace/documents.jsonl": "257128b495412b0fa89a2d9e3ce31741aae96f1f05d5a3dafc3858123eed1ec4",
+      "workplace/examples_train.jsonl": "f8d10ca117d37f06a8fe75d6ff7792df2bd55f095b1553669852ae16009c41da",
+      "workplace/examples_dev.jsonl": "6f6a1212cddb2a4a9b13b5bc2ad2fbbc0eff417feefa74c8934cd42f80ece0b5",
+      "workplace/qrels_train.txt": "e25e3aa0a7b11ad6f511b67eb91d8ef6231b88d69f0f7f8f763cecacc15c6c04",
+      "workplace/qrels_dev.txt": "ff91d72ed22d6132c20c874b188fbd2ab5c061970d35cb13184ff76f4226572c"
     }
   },
   "retrieval": {
@@ -61,7 +121,25 @@
       "pooling": "mean",
       "normalize": true
     },
-    "prompt_and_sha256": "Raw query; no additional prompt"
+    "prompt_and_sha256": "Raw query; no additional prompt",
+    "input_sha256": {
+      ".gitattributes": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+      "1_Pooling/config.json": "e67b6fce4749590dcfa7c34b6ecf82f82fb9437c637124cd0386aa7063a38b17",
+      "README.md": "972f71102fb2b603322fafbd470863fb4880da3f173f843454c3987a6940b596",
+      "config.json": "b0f55e28ce36d77c3d01469171fc4f3d47e770de1fe6df9d977ad41dc0105ca9",
+      "config_sentence_transformers.json": "ccc49b64176f097caf94ee0441fa141985add3b806cccee2ba52e1b4dad5dcba",
+      "model-00001-of-00004.safetensors": "88423f543709672c3fb67b1f1e0a2bd9ad974668620ebb79c03748a51e37941c",
+      "model-00002-of-00004.safetensors": "2df5a07920cb43273f20f3944eeb0d1dcfae94b57e124f8a88715563895b25df",
+      "model-00003-of-00004.safetensors": "a5c538338fe73649a6b2d2e1872b271513a2f2f307b3d88067cac1ef0aa692a6",
+      "model-00004-of-00004.safetensors": "fb23fe24cd4ac97ceb0627051f990bd935ee79b0c5fd183b852840d3d55af731",
+      "model.safetensors.index.json": "c46becf7b0b10e2effaeef5c1ba82acb7e48270d6667fd5018f72743511ebae8",
+      "modeling_reasonir_8b.py": "45eaa9add6f9c202151d8811c96ab0748ccce722256f7f40f3b9e14a7b880c9f",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "sentence_bert_config.json": "edd097645ed1ba6452a1224df6b8d0fa648d0db7d9865e716906e20db36d3ae7",
+      "special_tokens_map.json": "849070cae53bd45439e64ce5b1ddd650a66081b1bd47895c5a58939a05055579",
+      "tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+      "tokenizer_config.json": "9253ef2e31b5fbdf0856a7185aee92e368ef0083137750b00527e68112a6f226"
+    }
   },
   "training_and_selection": {
     "supervision": "No additional training",
@@ -74,7 +152,7 @@
     }
   },
   "provenance": {
-    "upstream_commit": null,
+    "upstream_commit": "Historical author repository commit not recorded; local implementation and model revision are recorded separately.",
     "local_commit_and_changes": "Supplementary resumable retrieval and rank evaluation scripts",
     "source_sha256": {
       "reproduce/reasonir/scripts/score_supplement.py": "f3fe4dd589eb89e81b326d093ad61dacb5a74dca8c67af13a95086b98d2989e9",
@@ -98,7 +176,12 @@
       "reproduce/reasonir/scripts/evaluate_compare.py": "9e10c93ae3adb7279ded33a49968df6a76c5df7e512765b12b6215dbfbb61c50"
     },
     "environment_lock": "evidence/environment/",
-    "hardware": "NVIDIA DGX Spark, GB10"
+    "hardware": "NVIDIA DGX Spark, GB10",
+    "upstream_repository": "https://github.com/facebookresearch/ReasonIR",
+    "verification_evidence_sha256": {
+      "dataset_verification_v2.json": "fbd7dc8833f6dfe297287ade14f8816c92fdf54d0639675875db20f73ed49f0c",
+      "model_verification_v2.json": "17c10829ac02dae095655644fb16d8c52d7938325381e5c55ef15bf51ebb84d7"
+    }
   },
   "execution": {
     "run_command": "bash experiment.sh start",
@@ -115,7 +198,8 @@
       "process_lifetime_peak_rss_mib": 5819.14
     },
     "api_usage_and_cost": "No external inference API",
-    "local_scoring_command": ".venv_eval/bin/python scripts/score_supplement.py"
+    "local_scoring_command": ".venv_eval/bin/python scripts/score_supplement.py",
+    "historical_runtime_evidence": "evidence/historical_runtime/historical_runtime_summary.md"
   },
   "outputs": {
     "trec_directory": "dev_q256_d512",
@@ -136,7 +220,8 @@
       "dev_q256_d512/genealogy/run_1a_dev.trec": "1ec45039868c63bab501de5a7a68b986e84bc81560eb839147cb28cf313a7f37",
       "dev_q256_d512/workplace/run_1a_dev.trec": "a2744b33d9ff67222d3605c5add58d5d60dc9f2ebb506a2dd84afdf9bf9cf66f"
     },
-    "ablation_parent_run": "reasonir_full_20261210_124907_dev_q512_d512"
+    "ablation_parent_run": "reasonir_full_20261210_124907_dev_q512_d512",
+    "historical_evidence": "evidence/historical_runtime/"
   },
   "comparison": {
     "primary_metric": "macro.macro_ndcg@10",

@@ -1,0 +1,18 @@
+{
+  "domains": 13,
+  "queries": 519,
+  "query_macro": {
+    "top1_equal": 0.9922928709055877,
+    "top10_order_equal": 0.7032755298651252,
+    "top100_order_equal": 0.10597302504816955,
+    "top10_overlap": 0.9938342967244701,
+    "top100_overlap": 0.9947591522157996
+  },
+  "domain_macro": {
+    "top1_equal": 0.9860737946264262,
+    "top10_order_equal": 0.6059239882924093,
+    "top100_order_equal": 0.04178266178266178,
+    "top10_overlap": 0.9914971841024472,
+    "top100_overlap": 0.9943642559195192
+  }
+}

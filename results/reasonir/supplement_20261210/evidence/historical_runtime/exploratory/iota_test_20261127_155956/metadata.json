@@ -1,0 +1,15 @@
+{
+  "method": "ReasonIR-8B",
+  "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+  "domain": "iota",
+  "documents": 100,
+  "full_corpus": false,
+  "batch_size": 4,
+  "max_length": 512,
+  "top_k": 100,
+  "dtype": "torch.bfloat16",
+  "normalize_embeddings": true,
+  "similarity": "cosine",
+  "tie_break": "docid ascending",
+  "elapsed_seconds": 125.44
+}
