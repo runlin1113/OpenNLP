@@ -1,0 +1,10 @@
+{
+  "domain": "travel",
+  "ranked_queries": 70,
+  "judged_queries": 70,
+  "ranking_sha256": "c77b082486393ddb2079662e4e42b419a659f17697a7e41b8aab9d7426afdd12",
+  "recall_10": 0.23833333333333334,
+  "recall_100": 0.6233333333333333,
+  "recip_rank": 0.17127565205624704,
+  "ndcg_cut_10": 0.15553155491913198
+}

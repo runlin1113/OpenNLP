@@ -1,0 +1,70 @@
+
+==========
+== vLLM ==
+==========
+
+NVIDIA Release 26.02 (build 270699521)
+vLLM Version 0.15.1+befbc472
+Container image Copyright (c) 2025, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+NOTE: The SHMEM allocation limit is set to the default of 64MB.  This may be
+   insufficient for vLLM.  NVIDIA recommends the use of the following flags:
+   docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 ...
+
+
+===== TRAIN =====
+bitcoin      queries=  70 mean= 187.2 max= 631 >64=  63 >128=  43 >256=  16 >512=   1
+cardano      queries=  36 mean= 131.8 max= 497 >64=  24 >128=  12 >256=   3 >512=   0
+economics    queries=  58 mean= 252.7 max=1982 >64=  57 >128=  42 >256=  14 >512=   5
+genealogy    queries=  80 mean= 334.4 max=1371 >64=  77 >128=  57 >256=  31 >512=  19
+history      queries= 561 mean= 325.4 max=2609 >64= 546 >128= 469 >256= 278 >512=  78
+hsm          queries= 105 mean= 269.9 max=1209 >64=  98 >128=  80 >256=  39 >512=  11
+iota         queries=   7 mean= 130.0 max= 267 >64=   6 >128=   3 >256=   1 >512=   0
+law          queries=  24 mean= 207.1 max= 602 >64=  20 >128=  15 >256=   8 >512=   1
+monero       queries=  46 mean= 139.2 max= 653 >64=  33 >128=  14 >256=   4 >512=   2
+politics     queries= 105 mean= 312.5 max=1207 >64= 103 >128=  90 >256=  61 >512=  17
+quant        queries=  24 mean= 412.8 max=1234 >64=  22 >128=  20 >256=  14 >512=   8
+travel       queries=  70 mean= 255.4 max=1052 >64=  65 >128=  51 >256=  23 >512=   6
+workplace    queries=  25 mean= 301.3 max= 922 >64=  25 >128=  21 >256=  11 >512=   4
+Total queries: 1211
+Mean tokens: 289.5004128819158
+Max tokens: 2609
+Over 32: 1205/1211 (99.50%)
+Over 64: 1139/1211 (94.05%)
+Over 128: 917/1211 (75.72%)
+Over 256: 503/1211 (41.54%)
+Over 512: 152/1211 (12.55%)
+
+===== DEV =====
+bitcoin      queries=  30 mean= 225.7 max= 924 >64=  28 >128=  18 >256=   8 >512=   3
+cardano      queries=  15 mean= 165.9 max= 744 >64=  11 >128=   5 >256=   3 >512=   1
+economics    queries=  25 mean= 250.8 max= 911 >64=  25 >128=  17 >256=   6 >512=   2
+genealogy    queries=  35 mean= 329.7 max=1082 >64=  35 >128=  29 >256=  18 >512=   7
+history      queries= 240 mean= 357.5 max=2628 >64= 237 >128= 209 >256= 135 >512=  43
+hsm          queries=  45 mean= 275.4 max=2861 >64=  40 >128=  26 >256=  10 >512=   4
+iota         queries=   3 mean= 139.0 max= 215 >64=   3 >128=   2 >256=   0 >512=   0
+law          queries=  11 mean= 311.5 max=1321 >64=  11 >128=   5 >256=   3 >512=   2
+monero       queries=  19 mean= 202.7 max=1088 >64=  17 >128=   7 >256=   6 >512=   1
+politics     queries=  45 mean= 298.8 max= 756 >64=  44 >128=  36 >256=  24 >512=   7
+quant        queries=  10 mean= 273.2 max= 494 >64=  10 >128=   7 >256=   5 >512=   0
+travel       queries=  30 mean= 202.7 max= 712 >64=  28 >128=  19 >256=   6 >512=   2
+workplace    queries=  11 mean= 214.3 max= 332 >64=  11 >128=  11 >256=   2 >512=   0
+Total queries: 519
+Mean tokens: 303.62813102119463
+Max tokens: 2861
+Over 32: 519/519 (100.00%)
+Over 64: 500/519 (96.34%)
+Over 128: 391/519 (75.34%)
+Over 256: 226/519 (43.55%)
+Over 512: 72/519 (13.87%)

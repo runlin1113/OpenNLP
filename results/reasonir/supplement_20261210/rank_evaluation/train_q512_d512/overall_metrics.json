@@ -1,0 +1,19 @@
+{
+  "group": "train_q512_d512",
+  "split": "train",
+  "domains": 13,
+  "queries": 1211,
+  "protocol": "local pytrec_eval file-rank scoring",
+  "domain_macro": {
+    "recall_10": 0.307893953543065,
+    "recall_100": 0.6687166522873154,
+    "recip_rank": 0.2805860712240479,
+    "ndcg_cut_10": 0.2256924076800753
+  },
+  "query_macro": {
+    "recall_10": 0.3391588657620395,
+    "recall_100": 0.7166488180210678,
+    "recip_rank": 0.3067742237185219,
+    "ndcg_cut_10": 0.24817030907822996
+  }
+}

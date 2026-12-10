@@ -1,0 +1,10 @@
+{
+  "domain": "history",
+  "ranked_queries": 240,
+  "judged_queries": 240,
+  "ranking_sha256": "0252bca9a3252ce28ba33d84c0ac3c0d1f4e29741e2afcdb815af71c2758bde5",
+  "recall_10": 0.41334446973233735,
+  "recall_100": 0.7923273457280811,
+  "recip_rank": 0.36012479091119637,
+  "ndcg_cut_10": 0.2995033796789491
+}

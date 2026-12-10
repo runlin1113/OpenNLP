@@ -1,0 +1,10 @@
+{
+  "domain": "iota",
+  "ranked_queries": 3,
+  "judged_queries": 3,
+  "ranking_sha256": "9a92157f27cc565d787ce6cbbcd1b8b86b2a1894709c93f7c360e810f107c217",
+  "recall_10": 0.8333333333333334,
+  "recall_100": 1.0,
+  "recip_rank": 0.8333333333333334,
+  "ndcg_cut_10": 0.7781880558920925
+}

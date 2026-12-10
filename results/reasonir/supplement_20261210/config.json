@@ -1,0 +1,53 @@
+{
+  "dataset_revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
+  "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+  "document_max_length": 512,
+  "batch_size": 4,
+  "top_k": 100,
+  "precision": "bfloat16",
+  "vector_dtype": "float32",
+  "normalize": true,
+  "pooling": "mean",
+  "prompt": null,
+  "similarity": "cosine",
+  "tie_break": "docid ascending",
+  "domains": [
+    "iota",
+    "quant",
+    "law",
+    "workplace",
+    "cardano",
+    "monero",
+    "economics",
+    "bitcoin",
+    "politics",
+    "genealogy",
+    "travel",
+    "hsm",
+    "history"
+  ],
+  "groups": [
+    [
+      "train",
+      512
+    ],
+    [
+      "dev",
+      512
+    ],
+    [
+      "dev",
+      256
+    ],
+    [
+      "dev",
+      1024
+    ]
+  ],
+  "pilot": false,
+  "pilot_query_limit": null,
+  "code_sha256": "1a5e575ab9be04d9784fd845254467ebf9a9c6dcb9dd73e574aa15897ba0051d",
+  "torch": "2.11.0a0+eb65b36914.nv26.02",
+  "cuda": "13.1",
+  "numpy": "2.1.0"
+}

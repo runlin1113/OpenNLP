@@ -1,0 +1,10 @@
+{
+  "domain": "quant",
+  "ranked_queries": 24,
+  "judged_queries": 24,
+  "ranking_sha256": "73418e6da6978293277a7e71aa519e5ecd951349584abc11363af864a99f88d8",
+  "recall_10": 0.2076388888888889,
+  "recall_100": 0.6062500000000001,
+  "recip_rank": 0.2184726827423387,
+  "ndcg_cut_10": 0.18388771877876686
+}

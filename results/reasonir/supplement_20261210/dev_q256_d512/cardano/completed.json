@@ -1,0 +1,9 @@
+{
+  "queries": 15,
+  "ranking_sha256": "feb5b762a52e9438291ff3902340b7396e76cbc5e08eaa922e9086fff9da9054",
+  "rank_key": "42b33d8f5a2d659f7ba26ddcdcbb80d2fbf2b7dc98587870a406953d7abf5e37",
+  "query_seconds": 1.417634192854166,
+  "retrieval_seconds": 0.32087705575395375,
+  "peak_cuda_allocated_mib": 14383.77978515625,
+  "finished": "2026-12-10T04:51:36.256686+00:00"
+}

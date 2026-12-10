@@ -1,0 +1,10 @@
+{
+  "domain": "hsm",
+  "ranked_queries": 105,
+  "judged_queries": 105,
+  "ranking_sha256": "d6a5ed067c4e94794ec6b71f7fe3fe0d5e7e639b2d073f1bc99f2b4c48622453",
+  "recall_10": 0.3412698412698413,
+  "recall_100": 0.6777777777777778,
+  "recip_rank": 0.28513306809340727,
+  "ndcg_cut_10": 0.23194785299621082
+}

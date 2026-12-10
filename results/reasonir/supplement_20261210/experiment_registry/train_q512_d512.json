@@ -1,0 +1,167 @@
+{
+  "template_only": false,
+  "instructions": "Actual completed experiment",
+  "run_id": "reasonir_full_20261210_124907_train_q512_d512",
+  "owner": "ReasonIR reproduction group member",
+  "method": "ReasonIR-8B",
+  "reproduction_scope_and_changes": "Migration to RETECO Track 1a TEMPO; full-corpus dense retrieval; reused verified document embeddings; no additional training.",
+  "paper_or_course_reference": "ReasonIR: Training Retrievers for Reasoning Tasks",
+  "dataset": {
+    "repo_id": "DataScience-UIBK/RETECO-SemEval2027",
+    "revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
+    "version": "1.1",
+    "track": "1a",
+    "domains": [
+      "bitcoin",
+      "cardano",
+      "economics",
+      "genealogy",
+      "history",
+      "hsm",
+      "iota",
+      "law",
+      "monero",
+      "politics",
+      "quant",
+      "travel",
+      "workplace"
+    ],
+    "splits": [
+      "train"
+    ],
+    "input_sha256": {
+      "evidence/identity/model_verification.json": "0269a52826823b38222b50b91d61f57f86dd0d6932d5a67734935e9ef0ba5a01",
+      "evidence/identity/dataset_verification.json": "e9d8a492c0f5019537e95b56c56d3020779ce7d8a4262738de45fbe2fc66b975",
+      "evidence/identity/model_verification_v2.json": "17c10829ac02dae095655644fb16d8c52d7938325381e5c55ef15bf51ebb84d7",
+      "evidence/identity/dataset_verification_v2.json": "fbd7dc8833f6dfe297287ade14f8816c92fdf54d0639675875db20f73ed49f0c",
+      "evidence/identity/cache_audit.json": "46f86d02fa533f44e3635ad5ddf23c8c2137cb5c677ffbf4afd23c09ea255472"
+    }
+  },
+  "retrieval": {
+    "full_corpus_or_fixed_candidates": "Full domain corpus",
+    "inference_inputs_and_preprocessing": "Raw query and domain document text; tokenizer truncation",
+    "candidate_source_depth_sha256": "No BM25 candidate restriction; top-100",
+    "parameters": {
+      "query_max_length": 512,
+      "document_max_length": 512,
+      "embedding_dimension": 4096,
+      "top_k": 100,
+      "query_count": 1211
+    },
+    "tie_break_rule": "Descending similarity; document ID ascending for ties"
+  },
+  "model": {
+    "checkpoint_revision": "reasonir/ReasonIR-8B@c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+    "dtype_quantization": "BF16 model; FP32 cached document embeddings; no explicit quantization",
+    "length_batch_pooling_normalization": {
+      "query_length": 512,
+      "document_length": 512,
+      "query_encoding": "one query per call",
+      "document_batch_size": 4,
+      "pooling": "mean",
+      "normalize": true
+    },
+    "prompt_and_sha256": "Raw query; no additional prompt"
+  },
+  "training_and_selection": {
+    "supervision": "No additional training",
+    "train_internal_validation": "Not performed",
+    "search_budget": "Three query truncation settings",
+    "dev_usage": "Evaluation and exploratory query-length comparison; not used as retrieval input",
+    "deterministic": "Fixed retrieval tie-breaking; exact numerical reproducibility not guaranteed",
+    "seed_if_random": {
+      "cache_sampling": 42
+    }
+  },
+  "provenance": {
+    "upstream_commit": null,
+    "local_commit_and_changes": "Supplementary resumable retrieval and rank evaluation scripts",
+    "source_sha256": {
+      "reproduce/reasonir/scripts/score_supplement.py": "f3fe4dd589eb89e81b326d093ad61dacb5a74dca8c67af13a95086b98d2989e9",
+      "reproduce/reasonir/scripts/verify_remaining.py": "b1881c8ecd91ba0e390a7dcf54b9765ea84a99c169345b42c2d88063508211c6",
+      "reproduce/reasonir/scripts/audit_documents.py": "8b8c52016c7e4359d1b6db8f124c5ec1ab582c8243ed0057ace6191f891f41ac",
+      "reproduce/reasonir/scripts/verify_identity.py": "84657ed9a6507f2c2059b6d4ffef407b9684faa9747abde7f07d007fd98cdf01",
+      "reproduce/reasonir/scripts/inspect_bad_queries.py": "62695fe85d28ddeffef8092d8258b5121e480d91392fd139322bee672d76308c",
+      "reproduce/reasonir/scripts/retrieve_chunked.py": "8a58013454b6cff406a06eea853caa8cd7e6e6405bf1c56061f1bf0f11301ac0",
+      "reproduce/reasonir/scripts/evaluate_retrieval.py": "31454993fa96a3ce526b2a5a0ea50ad1e3e4852fb4be165ad328a6c6aa222609",
+      "reproduce/reasonir/scripts/evaluate_chunked.py": "e930d9c5c817338b3006d78ee09ac43aba9ee095ee96cceefdc554c87b4b7157",
+      "reproduce/reasonir/scripts/analyze_lengths.py": "7727cc2d1fb1bda8169a0abe2d0c02357493095028198027956fcbd1b67101a6",
+      "reproduce/reasonir/scripts/evaluate_all_domains.py": "1d675b04e44822a1a0d803c1e93b409b30af65053ec6143f1ae8bca15ad9c517",
+      "reproduce/reasonir/scripts/analyze_per_query.py": "731dfc375eed8988b944ed8d69ff988218053599cca5f519b296da7bec50c211",
+      "reproduce/reasonir/scripts/retrieve_multistep.py": "0069190727442a64e71a5361eaed265385263ccf8aeb72638861065bc6c27335",
+      "reproduce/reasonir/scripts/evaluate_multistep.py": "22c4ab3480bb54d3e075f9e851dd651f203e20dadc49ae4f8d06e078ee83363d",
+      "reproduce/reasonir/scripts/retrieve_resumable.py": "1a5e575ab9be04d9784fd845254467ebf9a9c6dcb9dd73e574aa15897ba0051d",
+      "reproduce/reasonir/scripts/inspect_long_docs.py": "105b1c1f8c3812ea340b9e4c61b802d1f186caa4c1559b2a42c56e09ed8dfb75",
+      "reproduce/reasonir/scripts/retrieve_all_domains.py": "7ad4315f27136731fd2236158a8934704d5b81cdda2c76e93b2472bc0378fae2",
+      "reproduce/reasonir/scripts/retrieve.py": "5714092bc66bd5afdd7466de66e77a5e31d3e4ff94ccec1311e3b257cac7bf3c",
+      "reproduce/reasonir/scripts/retrieve_multistep_v2.py": "ef1c960d268b4545956409841f43f618bdd8dd9972e9389fa0f8f97a915768df",
+      "reproduce/reasonir/scripts/evaluate_compare.py": "9e10c93ae3adb7279ded33a49968df6a76c5df7e512765b12b6215dbfbb61c50"
+    },
+    "environment_lock": "evidence/environment/",
+    "hardware": "NVIDIA DGX Spark, GB10"
+  },
+  "execution": {
+    "run_command": "bash experiment.sh start",
+    "public_scoring_command": "Pending team public scorer verification",
+    "wall_seconds_and_scope": {
+      "query_encoding_seconds": 135.25,
+      "retrieval_seconds": 84.63,
+      "group_measured_seconds": 219.88,
+      "whole_run_elapsed_seconds": 680.857684710063,
+      "document_encoding_included": false
+    },
+    "peak_ram_vram_and_measurement": {
+      "cuda_allocated_peak_mib": 14444.91,
+      "process_lifetime_peak_rss_mib": 5819.14
+    },
+    "api_usage_and_cost": "No external inference API",
+    "local_scoring_command": ".venv_eval/bin/python scripts/score_supplement.py"
+  },
+  "outputs": {
+    "trec_directory": "train_q512_d512",
+    "score_directory": "rank_evaluation/train_q512_d512",
+    "logs_directory": "attempts/",
+    "output_sha256": {
+      "train_q512_d512/cardano/run_1a_train.trec": "dbc2cc37144acfe576de58f5c53e0df4f08980fc7f1ca6dfe53176f9f2e0df78",
+      "train_q512_d512/iota/run_1a_train.trec": "2beb8924d33eacc7ec6390f1b0ed445a4dd9e4bc883d1ff823e4936931cfbd8d",
+      "train_q512_d512/hsm/run_1a_train.trec": "d6a5ed067c4e94794ec6b71f7fe3fe0d5e7e639b2d073f1bc99f2b4c48622453",
+      "train_q512_d512/history/run_1a_train.trec": "11079c595b841ef9d372f63b133ce346f6379a50b0c231cd8b5348ffa9aa5fb9",
+      "train_q512_d512/law/run_1a_train.trec": "885be964cf385e999ea08519b04a64c2ded962366952977c9eb89e8bcda50d9f",
+      "train_q512_d512/economics/run_1a_train.trec": "e693749dfdcd585107e06b76dc39c835b310ba090630f6b271b50166ab82b42a",
+      "train_q512_d512/monero/run_1a_train.trec": "d59890c065354e04038068601aa08ec0591bfd23e3d3a830b66804fe35ec0d66",
+      "train_q512_d512/bitcoin/run_1a_train.trec": "c1f83dbfa3ddfa175e150edd5439c49cc8166c9fa5fdb317ee4453d26abcfc1b",
+      "train_q512_d512/quant/run_1a_train.trec": "73418e6da6978293277a7e71aa519e5ecd951349584abc11363af864a99f88d8",
+      "train_q512_d512/politics/run_1a_train.trec": "8c4f9f86ec9dc498271b76266edcbf7d15c7b97d1f08fec28e4495d70c0b406e",
+      "train_q512_d512/travel/run_1a_train.trec": "c77b082486393ddb2079662e4e42b419a659f17697a7e41b8aab9d7426afdd12",
+      "train_q512_d512/genealogy/run_1a_train.trec": "dea3708a9d4112aba3ff1fb01234de302883f4227dae7b9195e3d9e700c9177d",
+      "train_q512_d512/workplace/run_1a_train.trec": "73decc70ccf3f5654cb3f65ae2fd00447e70193eb7fce16bba6e5fd51c589db1"
+    },
+    "ablation_parent_run": null
+  },
+  "comparison": {
+    "primary_metric": "macro.macro_ndcg@10",
+    "protocol": "file_rank_then_strict_decreasing_scores; equal_mean_of_domain_query_means",
+    "full_domain_baseline_train": 0.10753829133663956,
+    "full_domain_baseline_dev": 0.11467358125694496,
+    "local_results": {
+      "group": "train_q512_d512",
+      "split": "train",
+      "domains": 13,
+      "queries": 1211,
+      "protocol": "local pytrec_eval file-rank scoring",
+      "domain_macro": {
+        "recall_10": 0.307893953543065,
+        "recall_100": 0.6687166522873154,
+        "recip_rank": 0.2805860712240479,
+        "ndcg_cut_10": 0.2256924076800753
+      },
+      "query_macro": {
+        "recall_10": 0.3391588657620395,
+        "recall_100": 0.7166488180210678,
+        "recip_rank": 0.3067742237185219,
+        "ndcg_cut_10": 0.24817030907822996
+      }
+    },
+    "public_score_status": "pending"
+  }
+}

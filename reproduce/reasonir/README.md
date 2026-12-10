@@ -173,3 +173,40 @@ Run the submitted-result evaluation from the OpenNLP repository root.
 
 The independent evaluator has been validated using pytrec_eval.
 Integration with the shared baseline evaluation pipeline is pending.
+
+
+## 2026-12-10 补充实验
+
+完成13领域Train全量评测及Dev查询长度消融实验。
+
+| Configuration | Queries | Recall@10 | nDCG@10 |
+|---|---:|---:|---:|
+| Train 512 | 1211 | 0.307894 | 0.225692 |
+| Dev 256 | 519 | 0.384338 | 0.292329 |
+| Dev 512 | 519 | 0.394211 | 0.299612 |
+| Dev 1024 | 519 | 0.393137 | 0.299168 |
+
+以上为本地文件rank评分，待团队公共评分器复核。
+
+### 交付材料
+
+- [方法复现报告](方法复现报告.md)
+- [论文素材](论文素材.md)
+- [实验成果](../../results/reasonir/supplement_20261210/)
+- [实验登记](../../results/reasonir/supplement_20261210/experiment_registry/)
+- [评分汇总](../../results/reasonir/supplement_20261210/rank_evaluation/summary.csv)
+
+### 实验管理
+
+在已准备模型、数据、缓存及Docker环境的原ReasonIR目录执行：
+
+- `bash experiment.sh start`
+- `bash experiment.sh status`
+- `bash experiment.sh logs`
+- `bash experiment.sh stop`
+- `bash experiment.sh resume`
+
+主动暂停、断点恢复和配置不匹配检查已验证。
+强制停止容器后的恢复尚未单独验证。
+本次复用历史文档向量，不包含全库首次编码成本。
+模型权重、原始语料及大型向量文件不上传。

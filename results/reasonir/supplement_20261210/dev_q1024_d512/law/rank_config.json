@@ -1,0 +1,31 @@
+{
+  "cache_identity": {
+    "domain": "law",
+    "document_sha256": "be28b0505b87dc219ca88f4af520e59f2a74f98274e71f62795067a56a833a35",
+    "embedding_sha256": "056cd9494eb1be8a7571682ab0065f0da653a2679ff73171760d86cbff682983",
+    "ids_sha256": "da704b3cb14835ee5e157b321cb6bd197463f57bec8b1f8dd878a641237a37cd",
+    "metadata_sha256": "528f4979dc5ce9930bb6f6e7e418113f815edadb6e87f9811d0b55a22fc074c6",
+    "model_identity": "34fef36f0e75d4c18ba24ca56d6900bef34ca95fd64f133682793ee9a85b1a74",
+    "code_sha256": "1a5e575ab9be04d9784fd845254467ebf9a9c6dcb9dd73e574aa15897ba0051d",
+    "document_max_length": 512
+  },
+  "split": "dev",
+  "query_length": 1024,
+  "query_sha256": "cba956cfb6e0c49d45b4f12e85dbe4be655b6a9bec960117c043e30e73440f88",
+  "qrels_sha256": "d90ab3ac213d85804d331815c21a8b7f28e82296acf7e496798b4d4687c51c27",
+  "selected_query_ids": [
+    "106562_822",
+    "106440_824",
+    "104892_830",
+    "103790_832",
+    "103498_834",
+    "103373_837",
+    "103233_838",
+    "102997_839",
+    "102830_840",
+    "102419_841",
+    "101678_842"
+  ],
+  "top_k": 100,
+  "method": "original_query_only"
+}

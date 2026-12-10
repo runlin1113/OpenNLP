@@ -1,0 +1,10 @@
+{
+  "domain": "cardano",
+  "ranked_queries": 36,
+  "judged_queries": 36,
+  "ranking_sha256": "dbc2cc37144acfe576de58f5c53e0df4f08980fc7f1ca6dfe53176f9f2e0df78",
+  "recall_10": 0.2800925925925926,
+  "recall_100": 0.6986111111111111,
+  "recip_rank": 0.2154439774223916,
+  "ndcg_cut_10": 0.18281708880084177
+}

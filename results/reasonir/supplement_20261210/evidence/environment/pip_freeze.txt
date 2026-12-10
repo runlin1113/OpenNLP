@@ -1,0 +1,208 @@
+
+==========
+== vLLM ==
+==========
+
+NVIDIA Release 26.02 (build 270699521)
+vLLM Version 0.15.1+befbc472
+Container image Copyright (c) 2025, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+NOTE: The SHMEM allocation limit is set to the default of 64MB.  This may be
+   insufficient for vLLM.  NVIDIA recommends the use of the following flags:
+   docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 ...
+
+aiohappyeyeballs==2.6.1
+aiohttp==3.13.3
+aiohttp-cors==0.8.1
+aiosignal==1.4.0
+annotated-doc==0.0.4
+annotated-types==0.7.0
+anthropic==0.83.0
+anyio==4.12.1
+apache-tvm-ffi==0.1.7
+astor==0.8.1
+attrs==25.4.0
+blake3==1.0.8
+cachetools==7.0.1
+cbor2==5.8.0
+certifi==2026.1.4
+cffi==2.0.0
+change_wheel_version==0.6.0
+charset-normalizer==3.4.4
+click==8.3.1
+cloudpickle==3.1.2
+cmake==3.31.6
+colorful==0.5.8
+compressed-tensors==0.13.0
+cryptography==46.0.5
+cuda-bindings==13.1.1
+cuda-pathfinder==1.3.4
+cuda-python==13.1.1
+depyf==0.20.0
+dill==0.4.1
+diskcache==5.6.3
+distlib==0.4.0
+distro==1.9.0
+dnspython==2.8.0
+docstring_parser==0.17.0
+einops==0.8.2
+email-validator==2.3.0
+fastapi==0.129.0
+fastapi-cli==0.0.23
+fastapi-cloud-cli==0.13.0
+fastar==0.8.0
+filelock==3.24.3
+flash_attn @ file:///opt/transfer/flash_attn-2.7.4.post1%2Bnv26.2.44259020-cp312-cp312-linux_aarch64.whl#sha256=7c312773ac2715c1e64f5f9438e08b514bc7e0c65a43892fc6c1cae0cff76f3e
+flashinfer-cubin @ file:///opt/transfer/flashinfer_cubin-0.6.1%2B34de48ea.nv26.2.cu131.44266235-py3-none-any.whl#sha256=b96eb3b9735e48215270aed5da05d37548f9e8006ff67f3af1b8db1450ccf333
+flashinfer-python @ file:///opt/transfer/flashinfer_python-0.6.1%2B34de48ea.nv26.2.cu131.44266235-py3-none-any.whl#sha256=f82f3054fba3b1c65fc346fd5988c024a52101592f437d67d16dfff96095fb61
+frozenlist==1.8.0
+fsspec==2026.2.0
+gguf==0.17.1
+google-api-core==2.30.0
+google-auth==2.48.0
+googleapis-common-protos==1.72.0
+grpcio==1.78.1
+grpcio-reflection==1.78.1
+h11==0.16.0
+hf-xet==1.2.0
+httpcore==1.0.9
+httptools==0.7.1
+httpx==0.28.1
+httpx-sse==0.4.3
+huggingface_hub==0.36.2
+idna==3.11
+ijson==3.4.0.post0
+importlib_metadata==8.7.1
+installer==0.7.0
+interegular==0.3.3
+Jinja2==3.1.6
+jiter==0.13.0
+jmespath==1.1.0
+joblib==1.6.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+lark==1.2.2
+llguidance==1.3.0
+llvmlite==0.46.0
+lm-format-enforcer==0.11.3
+loguru==0.7.3
+markdown-it-py==4.0.0
+MarkupSafe==3.0.3
+mcp==1.26.0
+mdurl==0.1.2
+mistral_common==1.9.1
+model-hosting-container-standards==0.1.13
+mpmath==1.3.0
+msgpack==1.1.2
+msgspec==0.20.0
+multidict==6.7.1
+narwhals==2.29.0
+networkx==3.6.1
+ninja==1.13.0
+numba==0.64.0
+numpy==2.1.0
+nvidia-cudnn-frontend==1.18.0
+nvidia-cutlass-dsl==4.3.5
+nvidia-ml-py==13.590.48
+openai==2.21.0
+openai-harmony==0.0.8
+opencensus==0.11.4
+opencensus-context==0.1.3
+opencv-python-headless==4.13.0.92
+opentelemetry-api==1.39.1
+opentelemetry-exporter-prometheus==0.60b1
+opentelemetry-proto==1.39.1
+opentelemetry-sdk==1.39.1
+opentelemetry-semantic-conventions==0.60b1
+outlines_core==0.2.11
+packaging==26.0
+partial-json-parser==0.2.1.1.post7
+pillow==12.1.1
+platformdirs==4.9.2
+prometheus-fastapi-instrumentator==7.1.0
+prometheus_client==0.24.1
+propcache==0.4.1
+proto-plus==1.27.1
+protobuf==6.33.5
+psutil==7.2.2
+py-cpuinfo==9.0.0
+py-spy==0.4.1
+pyasn1==0.6.2
+pyasn1_modules==0.4.2
+pybase64==1.4.3
+pycountry==26.2.16
+pycparser==3.0
+pydantic==2.12.5
+pydantic-extra-types==2.11.0
+pydantic-settings==2.13.1
+pydantic_core==2.41.5
+Pygments==2.19.2
+PyJWT==2.11.0
+python-dotenv==1.2.1
+python-json-logger==4.0.0
+python-multipart==0.0.22
+PyYAML==6.0.3
+pyzmq==27.1.0
+ray==2.54.0
+referencing==0.37.0
+regex==2026.2.19
+requests==2.32.5
+rich==14.3.3
+rich-toolkit==0.19.4
+rignore==0.7.6
+rpds-py==0.30.0
+rsa==4.9.1
+safetensors==0.7.0
+scikit-learn==1.9.1
+scipy==1.18.1
+sentence-transformers==4.1.0
+sentencepiece==0.2.1
+sentry-sdk==2.53.0
+setproctitle==1.3.7
+setuptools==80.10.2
+setuptools-scm==9.2.2
+shellingham==1.5.4
+six==1.16.0
+smart_open==7.5.0
+sniffio==1.3.1
+sse-starlette==3.2.0
+starlette==0.52.1
+supervisor==4.3.0
+sympy==1.14.0
+tabulate==0.9.0
+threadpoolctl==3.8.0
+tiktoken==0.12.0
+tokenizers==0.22.2
+torch @ file:///opt/transfer/torch-2.11.0a0%2Beb65b36914.nv26.2-cp312-cp312-linux_aarch64.whl#sha256=9446a93107b3108abf8c0188b3ca0d2b3e32acf82735da782500a2bee595574b
+torchvision @ file:///opt/transfer/torchvision-0.25.0a0%2B1e53952f.nv26.2.44259020-cp312-cp312-manylinux_2_28_aarch64.whl#sha256=673c88f76d4a568b960629a25ac6418c00ea41a64a6d00308e671c6f68867501
+tqdm==4.67.3
+transformers==4.57.5
+triton @ file:///tmp/dist/pytorch_triton-3.6.0%2Bgit9844da95.nv26.2-cp312-cp312-linux_aarch64.whl#sha256=5087218079e0b1ed2bb2f8bc29c13a1810a7f18727155542c0315ab0365fcca4
+typer==0.24.0
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+urllib3==2.6.3
+uv==0.10.4
+uvicorn==0.41.0
+uvloop==0.22.1
+virtualenv==20.38.0
+vllm @ file:///opt/transfer/vllm-0.15.1%2Bnv26.2-44440029-cp38-abi3-linux_aarch64.whl#sha256=73804c06dfe4879c3f266f2373eccd1af5545a792abc2d5f820044c6e164ebcf
+watchfiles==1.1.1
+websockets==16.0
+wheel==0.46.3
+wrapt==2.1.1
+xformers @ file:///opt/transfer/xformers-0.0.33%2Bnv26.2-44440029-cp39-abi3-linux_aarch64.whl#sha256=108926c45220a03e184f999202771a95032613df110b106b89ff105abd5a64ca
+xgrammar==0.1.27
+yarl==1.22.0
+zipp==3.23.0

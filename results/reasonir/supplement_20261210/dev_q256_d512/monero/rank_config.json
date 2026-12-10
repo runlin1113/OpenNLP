@@ -1,0 +1,39 @@
+{
+  "cache_identity": {
+    "domain": "monero",
+    "document_sha256": "d7a5ddf0d8362ae60ce64ba9cee4f8541724d4cf80549ff798938cedfc49ec82",
+    "embedding_sha256": "6f163f2d7ff935d389ef826006fcb603e4a67415aea966565ba0745b46f23c77",
+    "ids_sha256": "6eee25c61abb66fce8636ad5591406a69eee95f632918f04f05793315a928e42",
+    "metadata_sha256": "1f290d9394d743b70251a28869ec9ef7abc5572da02df66e5a4f181724ca7e25",
+    "model_identity": "34fef36f0e75d4c18ba24ca56d6900bef34ca95fd64f133682793ee9a85b1a74",
+    "code_sha256": "1a5e575ab9be04d9784fd845254467ebf9a9c6dcb9dd73e574aa15897ba0051d",
+    "document_max_length": 512
+  },
+  "split": "dev",
+  "query_length": 256,
+  "query_sha256": "c5ddabe4983b5a5a02d6387f1d3bf836cf5fbf75dd7b68bb80ef7a77da16273f",
+  "qrels_sha256": "911cda223e4a8aa392e710bfb5e042c02f048197cb6e74df435ccbbd82f13000",
+  "selected_query_ids": [
+    "14078_844",
+    "13996_845",
+    "12479_853",
+    "11753_859",
+    "10071_871",
+    "10054_872",
+    "8008_875",
+    "7922_877",
+    "7854_878",
+    "7335_881",
+    "7072_882",
+    "6838_884",
+    "5677_892",
+    "4155_896",
+    "4083_898",
+    "4053_899",
+    "3554_903",
+    "3515_904",
+    "3262_907"
+  ],
+  "top_k": 100,
+  "method": "original_query_only"
+}

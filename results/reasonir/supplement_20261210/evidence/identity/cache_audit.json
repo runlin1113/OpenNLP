@@ -1,0 +1,378 @@
+[
+  {
+    "domain": "bitcoin",
+    "path": "/workspace/results/all_domains_full_len512/bitcoin",
+    "documents": 76706,
+    "ids_match": true,
+    "shape": [
+      76706,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "bitcoin",
+        "documents": 76706,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 158677766,
+        "source_mtime": 1795361068000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 76706
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "cardano",
+    "path": "/workspace/results/all_domains_full_len512/cardano",
+    "documents": 47509,
+    "ids_match": true,
+    "shape": [
+      47509,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "cardano",
+        "documents": 47509,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 89143788,
+        "source_mtime": 1795361070000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 47509
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "economics",
+    "path": "/workspace/results/all_domains_full_len512/economics",
+    "documents": 74692,
+    "ids_match": true,
+    "shape": [
+      74692,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "economics",
+        "documents": 74692,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 168938397,
+        "source_mtime": 1795360953000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 74692
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "genealogy",
+    "path": "/workspace/results/all_domains_full_len512/genealogy",
+    "documents": 136101,
+    "ids_match": true,
+    "shape": [
+      136101,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "genealogy",
+        "documents": 136101,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 304675096,
+        "source_mtime": 1795361203000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 136101
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "history",
+    "path": "/workspace/results/all_domains_full_len512/history",
+    "documents": 200252,
+    "ids_match": true,
+    "shape": [
+      200252,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "history",
+        "documents": 200252,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 777071252,
+        "source_mtime": 1795361411000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 200252
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "hsm",
+    "path": "/workspace/results/all_domains_full_len512/hsm",
+    "documents": 169552,
+    "ids_match": true,
+    "shape": [
+      169552,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "hsm",
+        "documents": 169552,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 426062235,
+        "source_mtime": 1795361892000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 169552
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "iota",
+    "path": "/workspace/results/iota_full_20261127_160353",
+    "documents": 9680,
+    "ids_match": true,
+    "shape": [
+      9680,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "method": "ReasonIR-8B",
+      "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+      "domain": "iota",
+      "documents": 9680,
+      "full_corpus": true,
+      "batch_size": 4,
+      "max_length": 512,
+      "top_k": 100,
+      "dtype": "torch.bfloat16",
+      "normalize_embeddings": true,
+      "similarity": "cosine",
+      "tie_break": "docid ascending",
+      "elapsed_seconds": 850.16
+    }
+  },
+  {
+    "domain": "law",
+    "path": "/workspace/results/all_domains_full_len512/law",
+    "documents": 36110,
+    "ids_match": true,
+    "shape": [
+      36110,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "law",
+        "documents": 36110,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 83934018,
+        "source_mtime": 1795361202000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 36110
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "monero",
+    "path": "/workspace/results/all_domains_full_len512/monero",
+    "documents": 53955,
+    "ids_match": true,
+    "shape": [
+      53955,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "monero",
+        "documents": 53955,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 120657766,
+        "source_mtime": 1795361487000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 53955
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "politics",
+    "path": "/workspace/results/all_domains_full_len512/politics",
+    "documents": 135207,
+    "ids_match": true,
+    "shape": [
+      135207,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "politics",
+        "documents": 135207,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 313596161,
+        "source_mtime": 1795362728000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 135207
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "quant",
+    "path": "/workspace/results/all_domains_full_len512/quant",
+    "documents": 25040,
+    "ids_match": true,
+    "shape": [
+      25040,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "quant",
+        "documents": 25040,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 51346661,
+        "source_mtime": 1795361453000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 25040
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "travel",
+    "path": "/workspace/results/all_domains_full_len512/travel",
+    "documents": 158771,
+    "ids_match": true,
+    "shape": [
+      158771,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "travel",
+        "documents": 158771,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 257384470,
+        "source_mtime": 1795363397000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 158771
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  },
+  {
+    "domain": "workplace",
+    "path": "/workspace/results/all_domains_full_len512/workplace",
+    "documents": 43584,
+    "ids_match": true,
+    "shape": [
+      43584,
+      4096
+    ],
+    "shape_match": true,
+    "dtype": "float32",
+    "finite": true,
+    "metadata": {
+      "config": {
+        "domain": "workplace",
+        "documents": 43584,
+        "dimension": 4096,
+        "max_length": 512,
+        "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+        "source_size": 81565694,
+        "source_mtime": 1795361886000000000,
+        "normalize_embeddings": true
+      },
+      "completed": 43584
+    },
+    "completed_match": true,
+    "source_size_match": true,
+    "source_mtime_match": true
+  }
+]
