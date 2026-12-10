@@ -363,10 +363,10 @@
   },
   "provenance": {
     "upstream_commit": "官方 RETECO starter kit commit 7ee8acfa711639290bed5ff5b5a5aad9480ba539；GloVe 词向量来源 https://hf-mirror.com/datasets/SLU-CSCI4750/glove.6B.100d.txt/resolve/main/glove.6B.100d.txt.gz（镜像 SHA 已校验）；基线组公共评分器/handoff 交接包未随 GitHub 发布（基线报告附录 A），本方法未使用",
-    "local_commit_and_changes": "个人分支 feat/inclass-shirako-glove；精确提交哈希见 results/20261210_shirako_glove_meanpool_PROVENANCE.md 与 PR 描述；产物由本分支新增文件构成，未修改他人目录",
+    "local_commit_and_changes": "个人分支 feat/inclass-shirako-bm25（课内方法组 A+B 同一交付单元，PR #2）；精确提交哈希见 results/20261210_shirako_glove_meanpool_PROVENANCE.md 与 PR 描述；产物由本分支新增文件构成，未修改他人目录",
     "source_sha256": {
       "20261210_shirako_GloVe实验分析.md": "c7f7b8b070e2ab7b08304ed63ab3542e5ab23081fe906589b4d0a2e16bdc68ab",
-      "build_deliverables_glove.py": "9153c6faea5e66126503dd8e0dd8b109304974704c0989db531b27a7be7156b8",
+      "build_deliverables_glove.py": "8f25545c0d153156d25256620bfc16a9619d39abb93de993695d478fe55d2609",
       "demo_glove.py": "b305c7495fd85b597e2f640f8c9ed196d80acb34f9b3a4486afd0f64c3e931fd",
       "download_corpus.sh": "40b9361472da98273bc7138e4153d2d386cbd2972014dbceb72cea276eed92e8",
       "download_glove.sh": "96848d00aba9b0db9f946cf5738c9917dab1df90880f543d8af0ae580ba47e8b",

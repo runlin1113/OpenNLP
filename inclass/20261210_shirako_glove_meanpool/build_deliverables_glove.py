@@ -121,7 +121,10 @@ def build_output_hashes(repo: Path, runs: Path) -> dict:
     for s in SPECS:
         files = {}
         for p in sorted((res / s["dir"]).rglob("*")):
-            if p.is_file() and (p.suffix in (".trec", ".json")):
+            # 只登记稳定产物：run 文件 + 评分/格式检查 JSON。
+            # 实验登记 / 方法报告 / 结果表由本脚本生成，若计入会形成自指循环。
+            if p.is_file() and (p.suffix == ".trec" or
+                                (p.suffix == ".json" and "实验登记" not in p.name)):
                 files[str(p.relative_to(res).as_posix())] = sha256(p)
         out[s["dir"]] = files
     for label, sub in (("deep_dev", "deep_dev"), ("deep_train", "deep_train"),
@@ -219,8 +222,8 @@ def build_registry(a_registry: dict, s: dict, split_scores: dict,
         f"GloVe 词向量来源 {GLOVE_URL}（镜像 SHA 已校验）；"
         "基线组公共评分器/handoff 交接包未随 GitHub 发布（基线报告附录 A），本方法未使用")
     r["provenance"]["local_commit_and_changes"] = (
-        "个人分支 feat/inclass-shirako-glove；精确提交哈希见 "
-        f"results/{PREFIX}_PROVENANCE.md 与 PR 描述；"
+        "个人分支 feat/inclass-shirako-bm25（课内方法组 A+B 同一交付单元，PR #2）；"
+        f"精确提交哈希见 results/{PREFIX}_PROVENANCE.md 与 PR 描述；"
         "产物由本分支新增文件构成，未修改他人目录")
     r["provenance"]["source_sha256"] = dict(code_hashes)
     r["provenance"]["source_sha256"]["_note"] = (
