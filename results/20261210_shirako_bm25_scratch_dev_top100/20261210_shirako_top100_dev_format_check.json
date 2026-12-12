@@ -1,0 +1,140 @@
+{
+  "tool": "make_top100.py",
+  "split": "dev",
+  "top": 100,
+  "note": "主 run 是深候选按 query 的前 N 行，未重排序、未改动分数；rank 重新编号从 1 开始。",
+  "domains": {
+    "bitcoin": {
+      "domain": "bitcoin",
+      "source_lines": 30000,
+      "topics": 30,
+      "written_lines": 3000,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\bitcoin\\run_1a_dev.trec"
+    },
+    "cardano": {
+      "domain": "cardano",
+      "source_lines": 15000,
+      "topics": 15,
+      "written_lines": 1500,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\cardano\\run_1a_dev.trec"
+    },
+    "economics": {
+      "domain": "economics",
+      "source_lines": 25000,
+      "topics": 25,
+      "written_lines": 2500,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\economics\\run_1a_dev.trec"
+    },
+    "genealogy": {
+      "domain": "genealogy",
+      "source_lines": 35000,
+      "topics": 35,
+      "written_lines": 3500,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\genealogy\\run_1a_dev.trec"
+    },
+    "history": {
+      "domain": "history",
+      "source_lines": 240000,
+      "topics": 240,
+      "written_lines": 24000,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\history\\run_1a_dev.trec"
+    },
+    "hsm": {
+      "domain": "hsm",
+      "source_lines": 45000,
+      "topics": 45,
+      "written_lines": 4500,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\hsm\\run_1a_dev.trec"
+    },
+    "iota": {
+      "domain": "iota",
+      "source_lines": 3000,
+      "topics": 3,
+      "written_lines": 300,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\iota\\run_1a_dev.trec"
+    },
+    "law": {
+      "domain": "law",
+      "source_lines": 11000,
+      "topics": 11,
+      "written_lines": 1100,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\law\\run_1a_dev.trec"
+    },
+    "monero": {
+      "domain": "monero",
+      "source_lines": 19000,
+      "topics": 19,
+      "written_lines": 1900,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\monero\\run_1a_dev.trec"
+    },
+    "politics": {
+      "domain": "politics",
+      "source_lines": 45000,
+      "topics": 45,
+      "written_lines": 4500,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\politics\\run_1a_dev.trec"
+    },
+    "quant": {
+      "domain": "quant",
+      "source_lines": 10000,
+      "topics": 10,
+      "written_lines": 1000,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\quant\\run_1a_dev.trec"
+    },
+    "travel": {
+      "domain": "travel",
+      "source_lines": 30000,
+      "topics": 30,
+      "written_lines": 3000,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\travel\\run_1a_dev.trec"
+    },
+    "workplace": {
+      "domain": "workplace",
+      "source_lines": 11000,
+      "topics": 11,
+      "written_lines": 1100,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_dev_top100\\track1_tempo\\workplace\\run_1a_dev.trec"
+    }
+  },
+  "all_valid": true,
+  "total_written_lines": 51900
+}

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+demo_runs/
+demo_runs_main/
+*.idx

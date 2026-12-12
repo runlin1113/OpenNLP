@@ -1,0 +1,138 @@
+{
+  "method": "official starter_kit/bm25.py vs BM25Scratch, same tokenizer (ALIGN_CONFIG)",
+  "max_docs_per_domain": 20000,
+  "worst_score_max_abs_err": 0.0,
+  "all_pass": true,
+  "per_domain": {
+    "bitcoin": {
+      "docs": 20000,
+      "avgdl": 282.59105,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 130,
+      "pass": true
+    },
+    "cardano": {
+      "docs": 20000,
+      "avgdl": 248.7282,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 72,
+      "pass": true
+    },
+    "economics": {
+      "docs": 20000,
+      "avgdl": 324.49,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 65,
+      "pass": true
+    },
+    "genealogy": {
+      "docs": 20000,
+      "avgdl": 371.4567,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 183,
+      "pass": true
+    },
+    "history": {
+      "docs": 20000,
+      "avgdl": 552.55535,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 83,
+      "pass": true
+    },
+    "hsm": {
+      "docs": 20000,
+      "avgdl": 330.85245,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 145,
+      "pass": true
+    },
+    "iota": {
+      "docs": 9680,
+      "avgdl": 428.58130165289253,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 129,
+      "pass": true
+    },
+    "law": {
+      "docs": 20000,
+      "avgdl": 354.3036,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 89,
+      "pass": true
+    },
+    "monero": {
+      "docs": 20000,
+      "avgdl": 340.02015,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 257,
+      "pass": true
+    },
+    "politics": {
+      "docs": 20000,
+      "avgdl": 354.57755,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 226,
+      "pass": true
+    },
+    "quant": {
+      "docs": 20000,
+      "avgdl": 304.92725,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 309,
+      "pass": true
+    },
+    "travel": {
+      "docs": 20000,
+      "avgdl": 262.25055,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 42,
+      "pass": true
+    },
+    "workplace": {
+      "docs": 20000,
+      "avgdl": 283.4278,
+      "doc_len_max_abs_err": 0,
+      "avgdl_abs_err": 0.0,
+      "idf_max_abs_err": 0.0,
+      "score_max_abs_err": 0.0,
+      "query_terms": 167,
+      "pass": true
+    }
+  }
+}

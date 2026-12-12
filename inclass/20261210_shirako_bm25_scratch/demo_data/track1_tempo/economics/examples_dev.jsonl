@@ -1,0 +1,3 @@
+{"id": "demo_economics_1", "query": "Why did EU GDP growth lag behind the US after the 2008 financial crisis?", "gold_ids": ["economics/gold_2008_a.txt", "economics/gold_2008_b.txt"], "gold_answers": ["(synthetic)"]}
+{"id": "demo_economics_2", "query": "What explains the divergence in GDP per capita since 2008?", "gold_ids": ["economics/gold_2008_a.txt", "economics/gold_2008_b.txt"], "gold_answers": ["(synthetic)"]}
+{"id": "demo_economics_3", "query": "How did productivity growth affect the post-2008 recovery?", "gold_ids": ["economics/gold_2008_a.txt", "economics/gold_2008_b.txt"], "gold_answers": ["(synthetic)"]}

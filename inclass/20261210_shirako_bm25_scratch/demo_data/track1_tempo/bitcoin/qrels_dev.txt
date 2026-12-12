@@ -1,0 +1,6 @@
+demo_bitcoin_1	0	bitcoin/gold_2023_a.txt	1
+demo_bitcoin_1	0	bitcoin/gold_2023_b.txt	1
+demo_bitcoin_2	0	bitcoin/gold_2023_a.txt	1
+demo_bitcoin_2	0	bitcoin/gold_2023_b.txt	1
+demo_bitcoin_3	0	bitcoin/gold_2023_a.txt	1
+demo_bitcoin_3	0	bitcoin/gold_2023_b.txt	1

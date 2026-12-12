@@ -1,0 +1,140 @@
+{
+  "tool": "make_top100.py",
+  "split": "train",
+  "top": 100,
+  "note": "主 run 是深候选按 query 的前 N 行，未重排序、未改动分数；rank 重新编号从 1 开始。",
+  "domains": {
+    "bitcoin": {
+      "domain": "bitcoin",
+      "source_lines": 70000,
+      "topics": 70,
+      "written_lines": 7000,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\bitcoin\\run_1a_train.trec"
+    },
+    "cardano": {
+      "domain": "cardano",
+      "source_lines": 36000,
+      "topics": 36,
+      "written_lines": 3600,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\cardano\\run_1a_train.trec"
+    },
+    "economics": {
+      "domain": "economics",
+      "source_lines": 58000,
+      "topics": 58,
+      "written_lines": 5800,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\economics\\run_1a_train.trec"
+    },
+    "genealogy": {
+      "domain": "genealogy",
+      "source_lines": 80000,
+      "topics": 80,
+      "written_lines": 8000,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\genealogy\\run_1a_train.trec"
+    },
+    "history": {
+      "domain": "history",
+      "source_lines": 561000,
+      "topics": 561,
+      "written_lines": 56100,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\history\\run_1a_train.trec"
+    },
+    "hsm": {
+      "domain": "hsm",
+      "source_lines": 105000,
+      "topics": 105,
+      "written_lines": 10500,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\hsm\\run_1a_train.trec"
+    },
+    "iota": {
+      "domain": "iota",
+      "source_lines": 7000,
+      "topics": 7,
+      "written_lines": 700,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\iota\\run_1a_train.trec"
+    },
+    "law": {
+      "domain": "law",
+      "source_lines": 24000,
+      "topics": 24,
+      "written_lines": 2400,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\law\\run_1a_train.trec"
+    },
+    "monero": {
+      "domain": "monero",
+      "source_lines": 46000,
+      "topics": 46,
+      "written_lines": 4600,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\monero\\run_1a_train.trec"
+    },
+    "politics": {
+      "domain": "politics",
+      "source_lines": 105000,
+      "topics": 105,
+      "written_lines": 10500,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\politics\\run_1a_train.trec"
+    },
+    "quant": {
+      "domain": "quant",
+      "source_lines": 24000,
+      "topics": 24,
+      "written_lines": 2400,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\quant\\run_1a_train.trec"
+    },
+    "travel": {
+      "domain": "travel",
+      "source_lines": 70000,
+      "topics": 70,
+      "written_lines": 7000,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\travel\\run_1a_train.trec"
+    },
+    "workplace": {
+      "domain": "workplace",
+      "source_lines": 25000,
+      "topics": 25,
+      "written_lines": 2500,
+      "max_lines_per_topic": 100,
+      "issues": [],
+      "valid": true,
+      "output": "..\\my_runs_train_top100\\track1_tempo\\workplace\\run_1a_train.trec"
+    }
+  },
+  "all_valid": true,
+  "total_written_lines": 121100
+}

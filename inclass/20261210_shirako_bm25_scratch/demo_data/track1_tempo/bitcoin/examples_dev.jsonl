@@ -1,0 +1,3 @@
+{"id": "demo_bitcoin_1", "query": "Why was there a jump in transactions per block in 2023?", "gold_ids": ["bitcoin/gold_2023_a.txt", "bitcoin/gold_2023_b.txt"], "gold_answers": ["(synthetic)"]}
+{"id": "demo_bitcoin_2", "query": "What caused the 2023 increase in bitcoin transactions per block?", "gold_ids": ["bitcoin/gold_2023_a.txt", "bitcoin/gold_2023_b.txt"], "gold_answers": ["(synthetic)"]}
+{"id": "demo_bitcoin_3", "query": "How did BRC-20 tokens affect transactions per block in 2023?", "gold_ids": ["bitcoin/gold_2023_a.txt", "bitcoin/gold_2023_b.txt"], "gold_answers": ["(synthetic)"]}

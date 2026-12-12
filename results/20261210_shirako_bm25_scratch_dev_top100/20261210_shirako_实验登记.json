@@ -1,0 +1,419 @@
+{
+  "template_only": false,
+  "instructions": "已按 组员阅读/论文复现/实验登记模板.json 填写真实值；本文件是记录，不是可执行配置。",
+  "run_id": "20261210_shirako_bm25_scratch_dev_top100",
+  "owner": "shirako（课内方法组组员 A）",
+  "method": "BM25 from scratch（课内对照组，无时间模块，仅 Python 标准库）",
+  "reproduction_scope_and_changes": "课程方法从零实现，非论文复现。完整实现 BM25 倒排索引/df-IDF/词频饱和/长度归一/打分排序；未调用任何现成 IR 库；未引入时间抽取、过滤或加权。配置变体：主档（去停用词）。",
+  "paper_or_course_reference": [
+    "Robertson and Zaragoza (2009). The Probabilistic Relevance Framework: BM25 and Beyond.",
+    "Järvelin and Kekäläinen (2002). Cumulated gain-based evaluation of IR techniques.",
+    "RETECO Organizers (2026). Official starter kit, pinned commit 7ee8acfa711639290bed5ff5b5a5aad9480ba539",
+    "基线复现报告（本仓库 组员阅读/论文复现/基线复现报告.pdf）§2.3 / §4.2 用于区分官方实现与课内公式"
+  ],
+  "dataset": {
+    "repo_id": "DataScience-UIBK/RETECO-SemEval2027",
+    "revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
+    "version": "1.1",
+    "track": "1a",
+    "domains": [
+      "bitcoin",
+      "cardano",
+      "economics",
+      "genealogy",
+      "history",
+      "hsm",
+      "iota",
+      "law",
+      "monero",
+      "politics",
+      "quant",
+      "travel",
+      "workplace"
+    ],
+    "splits": [
+      "dev"
+    ],
+    "input_sha256": {
+      "bitcoin": {
+        "documents.jsonl": {
+          "sha256": "8e04403571083f1fbb92a27ca42641cff5d343782b9c1b40be86e92591952795",
+          "bytes": 158677766
+        },
+        "examples_dev.jsonl": {
+          "sha256": "e803d0f57f504105cb5f423f0ab2a840672fc4c444fc779e23dd8dad42e14589",
+          "bytes": 64840
+        },
+        "examples_train.jsonl": {
+          "sha256": "4add7f8749da03f85a1ff9f4a4147272fab11c5172ba4bb6816c083672fe4940",
+          "bytes": 185669
+        },
+        "qrels_dev.txt": {
+          "sha256": "618d5ac5b0a0f2e31bce59551a2c2f4d4ff72cf63b2bfd2fc6db5478a594f1ca",
+          "bytes": 3792
+        },
+        "qrels_train.txt": {
+          "sha256": "b80a22b36d1be87c93a90bf404a4d4b5b27d3854de507c30d946a9f3486c09ef",
+          "bytes": 9236
+        }
+      },
+      "cardano": {
+        "documents.jsonl": {
+          "sha256": "2f4e2cf2716a5ddd25944e205b0c4b225ba019fb009ad5cccc0bcc608022c3b6",
+          "bytes": 89143788
+        },
+        "examples_dev.jsonl": {
+          "sha256": "f0622cf6b7dd9882f4373c90bec7bcc0f565c9a7205443deb625c83e0185f0e5",
+          "bytes": 24657
+        },
+        "examples_train.jsonl": {
+          "sha256": "de82f722761d9ade3e8b5f94e422b34f59d979dcf1c42ce0370617ce72129989",
+          "bytes": 53879
+        },
+        "qrels_dev.txt": {
+          "sha256": "236681428dcbb75ed7b6893355b1cbad4d0d3086e12dd0eef32f585d38f16047",
+          "bytes": 1674
+        },
+        "qrels_train.txt": {
+          "sha256": "fc518d681792084500e242ac72a26da50fdfe2f94b83c2114fbe5835cf655e97",
+          "bytes": 3106
+        }
+      },
+      "economics": {
+        "documents.jsonl": {
+          "sha256": "8c419b3de6ee54897b46f747f66e6291f308592acb14df410ca5008011cb8391",
+          "bytes": 168938397
+        },
+        "examples_dev.jsonl": {
+          "sha256": "e1f8c5830a98a7e6217d537181bc9595af16d3ae1d96d4e65acbba8093bc1890",
+          "bytes": 81252
+        },
+        "examples_train.jsonl": {
+          "sha256": "73cccaac50411c5336423bf9971d932a7bb8da79ccd2db635ddd5a1a47437ea7",
+          "bytes": 209151
+        },
+        "qrels_dev.txt": {
+          "sha256": "c1c4497c9cf67eb24a0db515f5014c2f42d9c53b94030a36aa0f7b7a800b9dd3",
+          "bytes": 4024
+        },
+        "qrels_train.txt": {
+          "sha256": "2e4e5b805e96301bbff00bcbce2c3956e5c4d68b71b31c830903057cfb9b506f",
+          "bytes": 8529
+        }
+      },
+      "genealogy": {
+        "documents.jsonl": {
+          "sha256": "3710ec69141b6bdc7c9d85b1b669e02b24d59f6ee72236509c62c1c8106974aa",
+          "bytes": 304675096
+        },
+        "examples_dev.jsonl": {
+          "sha256": "0a762522784fb21f6116a8a1b8302682b3848d22745bcf3089356ea024fa388f",
+          "bytes": 120457
+        },
+        "examples_train.jsonl": {
+          "sha256": "76ad007496c8df37039692bca8fd75a998705cb85c7f83e3a30f4b21f4e83271",
+          "bytes": 277442
+        },
+        "qrels_dev.txt": {
+          "sha256": "4efec30dbe57da2be0b8c1681efa8dda3ead4656a2cad31f73e9a287cddc1a23",
+          "bytes": 3942
+        },
+        "qrels_train.txt": {
+          "sha256": "c75d5d94996a9ee0861a6b83d7138e7f6a1c081c2b9746130c6881a0c235aa7a",
+          "bytes": 9677
+        }
+      },
+      "history": {
+        "documents.jsonl": {
+          "sha256": "86b00e0b47e71398dd7f0a01dfe6bf356e5cb5b624dad8ac11612e8f1df0b416",
+          "bytes": 777071252
+        },
+        "examples_dev.jsonl": {
+          "sha256": "271c67d31b5a56bc97936e2406cde5d5f3bbe6bf1d01e4329d7506767fb9764c",
+          "bytes": 1468198
+        },
+        "examples_train.jsonl": {
+          "sha256": "7fe2ab04a20df8e27296f17178f559b0b5ea4729c650b7a7fe79de80bf7b6648",
+          "bytes": 3217908
+        },
+        "qrels_dev.txt": {
+          "sha256": "13710bb01f7a91dd8d8f85b2501da17a4c3432485c476759a5cccee811d05b45",
+          "bytes": 41156
+        },
+        "qrels_train.txt": {
+          "sha256": "a00fba44cba8f940a12c3fd59619384922ee59c7010a0a974e19997edde15549",
+          "bytes": 103601
+        }
+      },
+      "hsm": {
+        "documents.jsonl": {
+          "sha256": "bf2df4fd504a91dea1e638c784cdb47fbbfc653416e05f6171ffeae92d1150b1",
+          "bytes": 426062235
+        },
+        "examples_dev.jsonl": {
+          "sha256": "bcc0b34c91319b4da994a4f16f2c6271169b24b3cd02e190d3cf4a590e523045",
+          "bytes": 169427
+        },
+        "examples_train.jsonl": {
+          "sha256": "a5b11f816652474a2bdf7936b7c1b280a6d1b6736aba276801465c909a896d57",
+          "bytes": 407070
+        },
+        "qrels_dev.txt": {
+          "sha256": "c3904f85a6d4463b6d7e1b0c93bbd9e142df25eaba9962ae466bda8aacff946b",
+          "bytes": 4151
+        },
+        "qrels_train.txt": {
+          "sha256": "1f0b91f360fc10c466cbbf50051d2fca341926294c0398cef348f5c4f232beb6",
+          "bytes": 9094
+        }
+      },
+      "iota": {
+        "documents.jsonl": {
+          "sha256": "967062da495b2690df4518f8a444c3b7e6175ab83674c104904b4ec3041ce57f",
+          "bytes": 29264469
+        },
+        "examples_dev.jsonl": {
+          "sha256": "03da1c343fb2e01427d0e35cae7f27af4c98fe947b73123076ad58194384f476",
+          "bytes": 3723
+        },
+        "examples_train.jsonl": {
+          "sha256": "73801f2434f005aed88b6e6bb91e109ce1d884dbf2ece3df2d8e9226156bbc9e",
+          "bytes": 16875
+        },
+        "qrels_dev.txt": {
+          "sha256": "3dd070a0ca8cd20b79cb75eeb15e1c13ec196b62f57a2d26a5d877222cb345f1",
+          "bytes": 322
+        },
+        "qrels_train.txt": {
+          "sha256": "140520306501b3dad9eafeeaf975e3221c830e3719d8cf518f336577357e4635",
+          "bytes": 1033
+        }
+      },
+      "law": {
+        "documents.jsonl": {
+          "sha256": "be28b0505b87dc219ca88f4af520e59f2a74f98274e71f62795067a56a833a35",
+          "bytes": 83934018
+        },
+        "examples_dev.jsonl": {
+          "sha256": "cba956cfb6e0c49d45b4f12e85dbe4be655b6a9bec960117c043e30e73440f88",
+          "bytes": 40170
+        },
+        "examples_train.jsonl": {
+          "sha256": "6e685d55f54782a2958f5f75fa01cecdaac68a373cd4aff03f989ed05e27c9b2",
+          "bytes": 75504
+        },
+        "qrels_dev.txt": {
+          "sha256": "d90ab3ac213d85804d331815c21a8b7f28e82296acf7e496798b4d4687c51c27",
+          "bytes": 1073
+        },
+        "qrels_train.txt": {
+          "sha256": "c0893d200c5718e956cab75b1fde08c9bdfebcb753a768d23621b46e82ec7814",
+          "bytes": 2812
+        }
+      },
+      "monero": {
+        "documents.jsonl": {
+          "sha256": "d7a5ddf0d8362ae60ce64ba9cee4f8541724d4cf80549ff798938cedfc49ec82",
+          "bytes": 120657766
+        },
+        "examples_dev.jsonl": {
+          "sha256": "c5ddabe4983b5a5a02d6387f1d3bf836cf5fbf75dd7b68bb80ef7a77da16273f",
+          "bytes": 32804
+        },
+        "examples_train.jsonl": {
+          "sha256": "86ba44fb0b3131839aca995c9bdaba809c066cc676b192e78892f27f40a0592b",
+          "bytes": 79658
+        },
+        "qrels_dev.txt": {
+          "sha256": "911cda223e4a8aa392e710bfb5e042c02f048197cb6e74df435ccbbd82f13000",
+          "bytes": 1819
+        },
+        "qrels_train.txt": {
+          "sha256": "5f9868d316ea993a0ab59ae5466b136a62ee8ebac8fe03c6bab86a74baf91196",
+          "bytes": 4697
+        }
+      },
+      "politics": {
+        "documents.jsonl": {
+          "sha256": "775f2e9f02d87261fe53fb39ed233df8ed9ce8c3841a374099b7b448fcaba225",
+          "bytes": 313596161
+        },
+        "examples_dev.jsonl": {
+          "sha256": "a7dd0105f03849dc8a321220ed948a5a1b1f5018dc58aa63bf93c4ce293cd675",
+          "bytes": 190957
+        },
+        "examples_train.jsonl": {
+          "sha256": "46838a142d8f9a5287b60b2839e340aadfc9792f7435218a8ec09531542e9042",
+          "bytes": 502817
+        },
+        "qrels_dev.txt": {
+          "sha256": "b016766c82513eba64daa2cbed8e183d2e6b492a3d6cf2d391034617863ff07a",
+          "bytes": 5240
+        },
+        "qrels_train.txt": {
+          "sha256": "2a5c4b6e272906da16fc96f26ecd1face4aca36b52eb8f5c357151bbc113dc3e",
+          "bytes": 11898
+        }
+      },
+      "quant": {
+        "documents.jsonl": {
+          "sha256": "5a5738f73d62af6d69c81ce1626f475b11d78884c72d37b3930ddd2796f3fe59",
+          "bytes": 51346661
+        },
+        "examples_dev.jsonl": {
+          "sha256": "7be4b25bbb685bbda91c604097bd309fb4df2c5e894f4266917dffc740634eff",
+          "bytes": 41197
+        },
+        "examples_train.jsonl": {
+          "sha256": "065ef4625bb92017e3a3805f91aafd3bbfecdd4c72069f3eda252e3bb099d1dc",
+          "bytes": 76266
+        },
+        "qrels_dev.txt": {
+          "sha256": "7fb485962cf8d2e7b5dc6ab553f16960c6cd0ecd6867032546d53ea990eb97e7",
+          "bytes": 819
+        },
+        "qrels_train.txt": {
+          "sha256": "c80472c80e8eb6b969fc0d4083a4b4d59b52367a50c67b13fb86748fec345655",
+          "bytes": 2301
+        }
+      },
+      "travel": {
+        "documents.jsonl": {
+          "sha256": "33c3bb945cf768aeeb52acd837fe62d4c9e2f9a8960b23e23fb9fc1adcda36e8",
+          "bytes": 257384470
+        },
+        "examples_dev.jsonl": {
+          "sha256": "17862a2015854a535330a1e316c912462c91dd87fb1e3f76a88f03cf14095b22",
+          "bytes": 74613
+        },
+        "examples_train.jsonl": {
+          "sha256": "9ba14f12745e9a37d8856dc08586aae5dc853257721a8461e76f7e3126ddd88b",
+          "bytes": 185045
+        },
+        "qrels_dev.txt": {
+          "sha256": "b93a25897045cfad4f2f0f1ee8a289191b2a031f0cb26c50671d6c9d08a220b5",
+          "bytes": 3040
+        },
+        "qrels_train.txt": {
+          "sha256": "01104e3ad490ab0638680f2b554ce420756867968c327111b2c28f21779f4ee3",
+          "bytes": 7614
+        }
+      },
+      "workplace": {
+        "documents.jsonl": {
+          "sha256": "257128b495412b0fa89a2d9e3ce31741aae96f1f05d5a3dafc3858123eed1ec4",
+          "bytes": 81565694
+        },
+        "examples_dev.jsonl": {
+          "sha256": "6f6a1212cddb2a4a9b13b5bc2ad2fbbc0eff417feefa74c8934cd42f80ece0b5",
+          "bytes": 27029
+        },
+        "examples_train.jsonl": {
+          "sha256": "f8d10ca117d37f06a8fe75d6ff7792df2bd55f095b1553669852ae16009c41da",
+          "bytes": 66148
+        },
+        "qrels_dev.txt": {
+          "sha256": "ff91d72ed22d6132c20c874b188fbd2ab5c061970d35cb13184ff76f4226572c",
+          "bytes": 1286
+        },
+        "qrels_train.txt": {
+          "sha256": "e25e3aa0a7b11ad6f511b67eb91d8ef6231b88d69f0f7f8f763cecacc15c6c04",
+          "bytes": 3217
+        }
+      }
+    }
+  },
+  "retrieval": {
+    "full_corpus_or_fixed_candidates": "full_corpus（每域对完整 documents.jsonl 全库检索，非固定候选重排）",
+    "inference_inputs_and_preprocessing": "推理输入仅原始 query 与本领域文档 content；doc id 只作标识符。清洗：Unicode NFKC → 小写 → 去 HTML → 按非字母数字切分 → 去停用词；保留年份数字 token；无词干；|d| 在清洗后统计。gold/qrels/guidance/steps 不进入检索或重排。",
+    "candidate_source_depth_sha256": "主 run = top-100；top-1000 深候选由 run_bm25.py --top-k 1000 生成，主 run 是其按 query 的确定性前 100 行（未重排序、未改分数）。深候选未入库（约 36 MB，可由 run_all.sh 重建）；其 sha256 见 results/20261210_shirako_bm25_scratch_output_sha256.json 的 deep_* 段。",
+    "parameters": {
+      "k1": 0.9,
+      "b": 0.4,
+      "top_k_deep": 1000,
+      "top_k_main_run": 100,
+      "idf": "ln(1 + (N-df+0.5)/(df+0.5))",
+      "query_term_weight": "仅文档侧 BM25，查询侧无 IDF 权重、无词频饱和",
+      "remove_stopwords": true,
+      "token_pattern": "alnum",
+      "split_seed_note": "OFFICIAL_SPLIT_SEED=20270101 仅为官方划分来源说明，本方法不使用；BM25 确定性无随机性"
+    },
+    "tie_break_rule": "score 降序，平局 docid 降序；run 文件 rank 列即最终顺序（组内 file_rank 口径）"
+  },
+  "model": {
+    "checkpoint_revision": null,
+    "dtype_quantization": null,
+    "length_batch_pooling_normalization": null,
+    "prompt_and_sha256": null
+  },
+  "training_and_selection": {
+    "supervision": "无监督、无训练；BM25 为确定性检索公式",
+    "train_internal_validation": "未调参；k1/b 直接取官方默认值 0.9/0.4",
+    "search_budget": "无超参搜索",
+    "dev_usage": "dev 仅用于最终评分；未用于选参、早停或阈值拟合",
+    "deterministic": true,
+    "seed_if_random": null
+  },
+  "provenance": {
+    "upstream_commit": "官方 RETECO starter kit commit 7ee8acfa711639290bed5ff5b5a5aad9480ba539；基线组公共评分器/handoff 交接包未随 GitHub 发布（基线报告附录 A），本方法未使用",
+    "local_commit_and_changes": "分支 feat/inclass-shirako-bm25；精确提交哈希见 results/20261210_shirako_bm25_scratch_PROVENANCE.md 与 PR 描述；产物由本分支新增文件构成，未修改他人目录",
+    "source_sha256": {
+      "bm25_scratch.py": "bb73e4ea91d982121a0041c5b1b5890cf85825da4903ffb2100cb5f72df8fd90",
+      "build_deliverables.py": "3289f50913182be6f54b21df8d6edb40fd77e015159878f98d3051cd13a56704",
+      "demo.py": "ac0f335767832d9d99c7b889d0eeb3fbad76c8357d7de0e2fc650f6f7e8b6b06",
+      "qrels_dev.txt": "b33431dffe23fbd564ee5ccedb755b65ac23ba88b2510b4827698667d80925e1",
+      "download_corpus.sh": "40b9361472da98273bc7138e4153d2d386cbd2972014dbceb72cea276eed92e8",
+      "evaluate.py": "8c43481f3bd1baf180ef59191266dfa69765797eff91a6ea2991487d20ec5672",
+      "make_top100.py": "a9bb1de5fb3a19117dd4bdf2263e8e87adcb0f12276d9c6659e8d146e33b2515",
+      "preprocess.py": "1ed9be5aacfdcf3406143a13916bc47df928e1ad49012b36bcdefdd41ab15918",
+      "README.md": "cb0dafc5f739a33a31bfce61eae7f79a8cbc576aa76d298b22c7984845e04468",
+      "requirements.txt": "83a0169484101edf2e5ee4232dacd1d2199bb9ffd1a98805877c779bf332ddc0",
+      "run_alignment_check.sh": "2f48bd0965e3c5f6100288eeb531839f7b5b315d87f8d301f38e7aca5c50ad26",
+      "run_all.sh": "20e35051ea1b57535066a255d3726f60282eb8cc4f7516b396dd6fe1ffca4fc1",
+      "run_bm25.py": "d802c9cf1a19c35feb91b136f95469c28de726ba88e22d20bf72bfacf1cbd38e",
+      "run_full_dev.sh": "dc3871b1ef9f9f8b66e00c542828d07ab9c6a7a82669c2c2a3476fd71bef6ed2",
+      "score_file_rank.py": "668469ab44331e123c982652dd26261126bbda84513351be8047e15fb1d022b7",
+      "verify_formula.py": "12d817a871f0c5975d452c597701bcd5a1418051bd81f1ee5587fb59bc832db9",
+      "_note": "源码文件 sha256，键为文件名；不含 demo_data 合成语料"
+    },
+    "environment_lock": "requirements.txt + inclass/20261210_shirako_bm25_scratch/README.md §3：CPython 3.13.14（主方法仅标准库）；交叉校验用 pytrec_eval-terrier 0.5.11 / numpy 2.5.4",
+    "hardware": "Windows 11 x86-64, AMD64 Family 25 Model 97, 32 逻辑 CPU；纯 CPU，未使用 GPU"
+  },
+  "execution": {
+    "run_command": "尖括号为路径参数（见 README §4 的 DATA/OUT/STARTER 环境变量）： python run_bm25.py --data <DATA> --out <OUT>/deep_dev --split dev --domains <13域逐一> --top-k 1000 --no-hash && python make_top100.py --src <OUT>/deep_dev --dst <OUT>/top100_dev --split dev --top 100",
+    "public_scoring_command": "python score_file_rank.py --data <DATA> --runs <OUT>/top100_dev --split dev --json-out <SCORE>.json && python <STARTER>/score_runs.py --data <DATA> --runs <OUT>/top100_dev --subtrack 1a --split dev",
+    "wall_seconds_and_scope": "dev 主档分两批执行，未统一计时；单次全量复现请用 run_all.sh。train 全量后台任务墙钟 889 s、消融全量 1497 s（含每域索引构建与写盘，不含下载）",
+    "peak_ram_vram_and_measurement": "未采集峰值 RSS（未做 0.5s 进程树采样）；无 GPU 显存使用。此项按 组员阅读 规范如实标注为未测量，不填估算值。",
+    "api_usage_and_cost": null
+  },
+  "outputs": {
+    "trec_directory": "results/20261210_shirako_bm25_scratch_dev_top100/track1_tempo/",
+    "score_directory": "results/20261210_shirako_bm25_scratch_dev_top100/",
+    "logs_directory": "无独立 .log 文件；格式校验见 *_format_check.json，逐查询评分见 *_file_rank_*.json，官方交叉校验见 *_official_score_*.json",
+    "output_sha256": {
+      "20261210_shirako_bm25_scratch_dev_top100/20261210_shirako_file_rank_dev.json": "3b73542b47978bdfbee69444f6bd476a06cc2b604a3eba4c76290e99ad080b80",
+      "20261210_shirako_bm25_scratch_dev_top100/20261210_shirako_official_score_top100_dev.json": "4e117e3c92c9e3dc6d7216d310c08b3a4ee225b606506956c53f8b0116408a81",
+      "20261210_shirako_bm25_scratch_dev_top100/20261210_shirako_top100_dev_format_check.json": "05d4ccb7b48f1bcfae80bdc15894a42dc59d51b671974e3bdf20ae031a313b28",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/bitcoin/run_1a_dev.trec": "72690ff87b4e882892d071f55098f7ad14e0ad1136b2cfb0f1b1c91cf41bb509",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/cardano/run_1a_dev.trec": "b5a073408e803dbedeb0602f760b8f20806646111a5388cc6160663bb2eff9df",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/economics/run_1a_dev.trec": "a7b4cf33f1b96086cfeec5da6c272761132bddb16b546140ab8ed7b66d35ad12",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/genealogy/run_1a_dev.trec": "1779b0daff415dae1de04cac4153eb0e38bf5f8119e169d3a0dc872926bf2d63",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/history/run_1a_dev.trec": "b006c36a20c74291306fb0f1de4d1bddc08adebd351fe6982cd279702c576e3a",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/hsm/run_1a_dev.trec": "66bff117fc73f60db9d01df91350a92034af5ca7d874a2728f91ee873a779940",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/iota/run_1a_dev.trec": "367005d3f74c05e4b808f307fef98c9d74791de2cd830cf4b3957925487b9461",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/law/run_1a_dev.trec": "e0f70cdf69adf3f2ae39bdaf43a34ac270a2e5f22fa50b26966f3f2e228af06e",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/monero/run_1a_dev.trec": "8ba91a929ffb7ed9ec3d7ca9cd2f5f4216f74f3cc2e72894076eb9043faf0e1a",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/politics/run_1a_dev.trec": "561129d55cfaec7c730c191675f28447241cbfc040e94d879518c850a0bf7129",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/quant/run_1a_dev.trec": "dae50796dd4fb9a868d403073c0fdd6061232157d966ece00dd7b11832de2139",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/travel/run_1a_dev.trec": "52b651107a6e8c1c3c2483606fdd6b22281a17b3a1ec3b84d974dd4e4096b1bf",
+      "20261210_shirako_bm25_scratch_dev_top100/track1_tempo/workplace/run_1a_dev.trec": "c76b2b1e609b87f9ea7e3f3a2f90b19e49782d016835d2b269082b0ba58bc39c"
+    },
+    "ablation_parent_run": null
+  },
+  "comparison": {
+    "primary_metric": "macro.macro_ndcg@10",
+    "protocol": "file_rank_then_strict_decreasing_scores; equal_mean_of_domain_query_means",
+    "full_domain_baseline_train": 0.10753829133663956,
+    "full_domain_baseline_dev": 0.11467358125694496
+  }
+}

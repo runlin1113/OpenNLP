@@ -1,0 +1,55 @@
+{
+  "peak_target_rss_bytes": 3734065152,
+  "peak_target_rss_mb": 3561.1,
+  "peak_system_used_bytes": 15410245632,
+  "peak_system_used_mb": 14696.4,
+  "at_peak": {
+    "time": "2026-12-12 16:04:20",
+    "elapsed_sec": 891.1,
+    "n_processes": 6,
+    "processes": [
+      {
+        "pid": 2936,
+        "key": "glove_retrieval.py",
+        "rss_mb": 321.9
+      },
+      {
+        "pid": 6248,
+        "key": "glove_retrieval.py",
+        "rss_mb": 322.2
+      },
+      {
+        "pid": 32112,
+        "key": "run_bm25.py",
+        "rss_mb": 7.1
+      },
+      {
+        "pid": 32600,
+        "key": "run_bm25.py",
+        "rss_mb": 2895.5
+      },
+      {
+        "pid": 39340,
+        "key": "glove_retrieval.py",
+        "rss_mb": 7.1
+      },
+      {
+        "pid": 42188,
+        "key": "glove_retrieval.py",
+        "rss_mb": 7.1
+      }
+    ],
+    "system_used_mb": 14696.4,
+    "system_total_mb": 15583.4
+  },
+  "samples": 565,
+  "started": "2026-12-12 15:49:29",
+  "finished": "2026-12-12 16:38:12",
+  "duration_sec": 2923.1,
+  "per_key_peak_mb": {
+    "run_bm25.py": 3087.0,
+    "glove_retrieval.py": 457.2,
+    "score_runs.py": 83.3
+  },
+  "scope": "目标 python 进程 RSS 之和（命令行含 run_bm25.py / glove_retrieval.py / score_runs.py / score_file_rank.py / make_top100.py），以及同一时刻全系统 virtual_memory().used；采样间隔 2.0s；不含 GPU（本次纯 CPU，无 VRAM 使用）"
+}

@@ -1,0 +1,17 @@
+{
+  "spec": "组员阅读/README.md 领取工程后先用真实 IOTA 参考排序重评分，dev nDCG@10 应为 0.3308928651449816，共 3 条查询",
+  "status": "PASS",
+  "official_score_runs_py": 0.3308928651449816,
+  "group_file_rank": 0.3308928651449816,
+  "per_query_abs_diff": 0.0,
+  "topics": 3,
+  "topics_with_results": 3,
+  "format_issues": 0,
+  "reference_run": "组长交付的 run_1a_dev.trec（3 查询 x 100 篇，tag=bm25）",
+  "scorer": "组长交付的 score_runs.py，sha256 30d8c28e9fd1377011c3b886c1faefc409c8cfc07db8b39d81eb5f8291671e54，与官方 starter / B 包逐字节相同",
+  "commands": [
+    "python score_runs.py --data reteco_data --runs incoming/组长_IOTA参考run --subtrack 1a --split dev --domains iota",
+    "python score_file_rank.py --data reteco_data --runs incoming/组长_IOTA参考run --split dev --domains iota"
+  ],
+  "detail": "incoming/IOTA参考自检通过记录.md；incoming/组长_IOTA参考run/file_rank_result.json"
+}

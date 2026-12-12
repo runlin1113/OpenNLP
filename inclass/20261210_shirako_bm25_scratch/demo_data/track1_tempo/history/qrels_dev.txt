@@ -1,0 +1,6 @@
+demo_history_1	0	history/gold_1942_a.txt	1
+demo_history_1	0	history/gold_1942_b.txt	1
+demo_history_2	0	history/gold_1942_a.txt	1
+demo_history_2	0	history/gold_1942_b.txt	1
+demo_history_3	0	history/gold_1942_a.txt	1
+demo_history_3	0	history/gold_1942_b.txt	1
