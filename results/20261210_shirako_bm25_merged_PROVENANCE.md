@@ -28,7 +28,8 @@
 - 分支：`feat/inclass-shirako-bm25`（个人分支，未直接 push main；课内方法组 A+B 同一交付单元，PR #2）
 - 基线提交：`941b1b9aa28987b9a55c533b641e30d261134213`（`origin/main`）
 - 本次合并口径全部产物（源码 2 目录、6 套结果目录、IDF 消融、哈希清单、PROVENANCE）
-  由提交 **（完整哈希见 git log / PR #2 描述）** 引入；
+  由提交 **5a06f083603937f38c8e2911ecb5db23105f9853** 引入；
+  本行的精确哈希回填由后续提交 `dad9dea4facebf9a7e00c3a90e1bbccf1b4d44a6` 完成。
 
 ## IOTA 参考自检（规范硬前置，已通过）
 
