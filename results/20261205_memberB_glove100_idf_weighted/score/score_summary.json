@@ -1,0 +1,16 @@
+{
+  "train": {
+    "macro_ndcg@10": 0.06067685955544074,
+    "query_count": 1211,
+    "domain_count": 13,
+    "protocol": "file_rank_then_strict_decreasing_scores; equal_mean_of_domain_query_means",
+    "scorer": "pytrec_eval /root/.pyenv/versions/3.11.1/lib/python3.11/site-packages/pytrec_eval/__init__.py"
+  },
+  "dev": {
+    "macro_ndcg@10": 0.057975918688703124,
+    "query_count": 519,
+    "domain_count": 13,
+    "protocol": "file_rank_then_strict_decreasing_scores; equal_mean_of_domain_query_means",
+    "scorer": "pytrec_eval /root/.pyenv/versions/3.11.1/lib/python3.11/site-packages/pytrec_eval/__init__.py"
+  }
+}

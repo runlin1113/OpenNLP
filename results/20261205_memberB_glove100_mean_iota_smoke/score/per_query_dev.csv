@@ -1,0 +1,4 @@
+domain,split,qid,ndcg@10,gold_count,retrieved_count,unknown_docids_removed
+iota,dev,2714_798,0.0,4,100,0
+iota,dev,2194_800,0.431733884398313,3,100,0
+iota,dev,314_806,0.2640681225725909,2,100,0

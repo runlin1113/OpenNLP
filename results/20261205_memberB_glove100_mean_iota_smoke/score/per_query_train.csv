@@ -1,0 +1,8 @@
+domain,split,qid,ndcg@10,gold_count,retrieved_count,unknown_docids_removed
+iota,train,2497_799,0.0,5,100,0
+iota,train,2049_801,0.0,6,100,0
+iota,train,2008_802,0.16812753627111746,4,100,0
+iota,train,1954_803,0.2960819109658652,3,100,0
+iota,train,470_804,0.0,5,100,0
+iota,train,367_805,0.0,3,100,0
+iota,train,311_807,0.0,3,100,0

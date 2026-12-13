@@ -1,0 +1,226 @@
+{
+  "method": "memberB_glove100_mean",
+  "data_root": "/root/.codebuddy/artifact/2f8a7d30-9c21-4f0b-1d5b-c83e387a4000/data/reteco",
+  "glove": "/root/.codebuddy/artifact/2f8a7d30-9c21-4f0b-1d5b-c83e387a4000/models/glove100/glove.6B.100d.txt.gz",
+  "dim": 100,
+  "pooling": "mean",
+  "similarity": "cosine",
+  "topk": 100,
+  "tie_break": "stable original corpus order",
+  "run_score": "rank-derived strictly decreasing integer",
+  "preprocessing": "html_unescape+strip_tags+lowercase+[a-z0-9]+ + fixed NLTK English stopwords; no stemming; no temporal features",
+  "stopwords_sha256": "f6d005956f407dbc6ea32e5ff0c7e8e6f71488d3239b9023efdc7fc139d6375b",
+  "deterministic": true,
+  "seed": 0,
+  "domains": {
+    "bitcoin": {
+      "documents": 76706,
+      "token_count_after_preprocessing": 15661881,
+      "oov_token_count": 1753949,
+      "oov_token_rate": 0.11198840037157734,
+      "zero_vector_documents": 5,
+      "splits": {
+        "train": {
+          "queries": 70
+        },
+        "dev": {
+          "queries": 30
+        }
+      },
+      "wall_seconds": 16.282580137252808
+    },
+    "cardano": {
+      "documents": 47509,
+      "token_count_after_preprocessing": 8631049,
+      "oov_token_count": 808602,
+      "oov_token_rate": 0.09368525193171769,
+      "zero_vector_documents": 1,
+      "splits": {
+        "train": {
+          "queries": 36
+        },
+        "dev": {
+          "queries": 15
+        }
+      },
+      "wall_seconds": 9.517419576644897
+    },
+    "economics": {
+      "documents": 74692,
+      "token_count_after_preprocessing": 16631586,
+      "oov_token_count": 831293,
+      "oov_token_rate": 0.04998278576679338,
+      "zero_vector_documents": 2,
+      "splits": {
+        "train": {
+          "queries": 58
+        },
+        "dev": {
+          "queries": 25
+        }
+      },
+      "wall_seconds": 19.19501519203186
+    },
+    "genealogy": {
+      "documents": 136101,
+      "token_count_after_preprocessing": 31033343,
+      "oov_token_count": 1921016,
+      "oov_token_rate": 0.06190167781795213,
+      "zero_vector_documents": 1,
+      "splits": {
+        "train": {
+          "queries": 80
+        },
+        "dev": {
+          "queries": 35
+        }
+      },
+      "wall_seconds": 37.983924865722656
+    },
+    "history": {
+      "documents": 200252,
+      "token_count_after_preprocessing": 68869866,
+      "oov_token_count": 2112615,
+      "oov_token_rate": 0.030675462618150004,
+      "zero_vector_documents": 31,
+      "splits": {
+        "train": {
+          "queries": 561
+        },
+        "dev": {
+          "queries": 240
+        }
+      },
+      "wall_seconds": 106.335946559906
+    },
+    "hsm": {
+      "documents": 169552,
+      "token_count_after_preprocessing": 36124206,
+      "oov_token_count": 1941742,
+      "oov_token_rate": 0.053751825022811575,
+      "zero_vector_documents": 2,
+      "splits": {
+        "train": {
+          "queries": 105
+        },
+        "dev": {
+          "queries": 45
+        }
+      },
+      "wall_seconds": 46.47562336921692
+    },
+    "iota": {
+      "documents": 9680,
+      "token_count_after_preprocessing": 2877083,
+      "oov_token_count": 368093,
+      "oov_token_rate": 0.12793965276636093,
+      "zero_vector_documents": 1,
+      "splits": {
+        "train": {
+          "queries": 7
+        },
+        "dev": {
+          "queries": 3
+        }
+      },
+      "wall_seconds": 3.103426694869995
+    },
+    "law": {
+      "documents": 36110,
+      "token_count_after_preprocessing": 8174677,
+      "oov_token_count": 481527,
+      "oov_token_rate": 0.05890471268773066,
+      "zero_vector_documents": 0,
+      "splits": {
+        "train": {
+          "queries": 24
+        },
+        "dev": {
+          "queries": 11
+        }
+      },
+      "wall_seconds": 8.719838380813599
+    },
+    "monero": {
+      "documents": 53955,
+      "token_count_after_preprocessing": 11691605,
+      "oov_token_count": 983253,
+      "oov_token_rate": 0.08409906082184611,
+      "zero_vector_documents": 9,
+      "splits": {
+        "train": {
+          "queries": 46
+        },
+        "dev": {
+          "queries": 19
+        }
+      },
+      "wall_seconds": 12.577274084091187
+    },
+    "politics": {
+      "documents": 135207,
+      "token_count_after_preprocessing": 30119734,
+      "oov_token_count": 1165085,
+      "oov_token_rate": 0.038681782515077985,
+      "zero_vector_documents": 3,
+      "splits": {
+        "train": {
+          "queries": 105
+        },
+        "dev": {
+          "queries": 45
+        }
+      },
+      "wall_seconds": 36.112886905670166
+    },
+    "quant": {
+      "documents": 25040,
+      "token_count_after_preprocessing": 4957066,
+      "oov_token_count": 250217,
+      "oov_token_rate": 0.050476834482332894,
+      "zero_vector_documents": 3,
+      "splits": {
+        "train": {
+          "queries": 24
+        },
+        "dev": {
+          "queries": 10
+        }
+      },
+      "wall_seconds": 5.383019924163818
+    },
+    "travel": {
+      "documents": 158771,
+      "token_count_after_preprocessing": 25614933,
+      "oov_token_count": 1504882,
+      "oov_token_rate": 0.05875018294992222,
+      "zero_vector_documents": 5,
+      "splits": {
+        "train": {
+          "queries": 70
+        },
+        "dev": {
+          "queries": 30
+        }
+      },
+      "wall_seconds": 29.916239738464355
+    },
+    "workplace": {
+      "documents": 43584,
+      "token_count_after_preprocessing": 7469552,
+      "oov_token_count": 171475,
+      "oov_token_rate": 0.02295653072634075,
+      "zero_vector_documents": 2,
+      "splits": {
+        "train": {
+          "queries": 25
+        },
+        "dev": {
+          "queries": 11
+        }
+      },
+      "wall_seconds": 7.990169525146484
+    }
+  },
+  "wall_seconds": 344.9226584434509
+}
