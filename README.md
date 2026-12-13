@@ -5,6 +5,7 @@
 - 仓库地址：https://github.com/runlin1113/OpenNLP
 - 任务指标：nDCG@10（pytrec_eval，13 领域宏平均）；官方 BM25 基线（v1.1，团队 rank 口径）train = 0.10753829133663956、dev = 0.11467358125694496；官方原 score 口径 dev = 0.11468797869137413（勿混用）。旧值 0.0967 属 v1.0，不能作为 v1.1 基线
 - 评测期：2027-01-10 ~ 2027-01-31（仅 21 天）
+- 集成分支（供 review，**未合并 main**）：`integration/pr2-pr3`，纳入 PR #2 与已关闭的 PR #3；证据、冲突处理与复跑命令见 [`integration/README.md`](integration/README.md)
 
 ---
 
@@ -33,6 +34,7 @@ OpenNLP/
 ├── reproduce/         # 顶会复现组：MRAG / ReasonIR / 笔记 / 对比表
 ├── inclass/           # 课内方法组：从零 BM25 / 词向量检索
 ├── results/           # 各方法 run 文件与 nDCG@10 评分结果
+├── integration/       # PR #2 + PR #3 集成证据 / 官方 scorer / 复核脚本
 └── requirements.txt   # 统一依赖
 ```
 
