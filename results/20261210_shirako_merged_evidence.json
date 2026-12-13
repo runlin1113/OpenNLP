@@ -405,8 +405,9 @@
     "psutil": "7.2.2"
   },
   "upstream_commit": "941b1b9",
-  "head_commit": "fa04f98c2fa7f432421c3e26da564989fd6190e7",
+  "head_commit": "7a2843851cf18d7658bec38b7070bce41ab24d92",
   "recent_commits": [
+    "7a28438 docs(inclass): 按组内六项书面决定更新 v1.1 基线锚点，补 4 个正式单测与统一实验凭证",
     "fa04f98 docs(inclass): 补课内方法盘点表（方法手册 §1.3 交付 1）",
     "15870ae docs(inclass): 修正 PROVENANCE 中被 shell 吞掉的提交哈希",
     "dad9dea docs(inclass): 回填合并口径重跑的精确提交哈希",
@@ -416,5 +417,5 @@
     "2fb5a79 chore(inclass): 清理误入库的 pycache，补提交哈希索引与 .gitignore",
     "64aebcf feat(inclass): 从零 BM25 全量 train/dev + 停用词消融（组员 A / shirako）"
   ],
-  "note": "统一实验凭证，供 reviewer 复核；所有哈希基于文件字节实测，数值来自实际保存的 run 与评分文件。"
+  "note": "统一实验凭证，供 reviewer 复核；所有哈希基于文件字节实测，数值来自实际保存的 run 与评分文件。head_commit 为引入本凭证的提交 7a28438，其后仅回填该字段的修正提交不改变任何源码或 run。"
 }
