@@ -1,0 +1,8 @@
+# 组员 B：GloVe 平均池化稠密检索
+# 主实现 glove_retrieval.py 需要 numpy + scipy（稀疏词频矩阵 × 词向量矩阵）。
+# 预处理 preprocess.py、评测 make_top100.py / score_file_rank.py 为零依赖标准库。
+numpy>=1.24
+scipy>=1.10
+
+# 官方 starter_kit/score_runs.py 交叉校验（可选，正式权威分数可交由基线组跑）
+pytrec_eval-terrier>=0.5.10

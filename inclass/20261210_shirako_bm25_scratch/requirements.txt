@@ -1,0 +1,14 @@
+# 组员 A · 从零 BM25
+#
+# 核心实现（preprocess.py / bm25_scratch.py / run_bm25.py / evaluate.py / demo.py）
+# 只用 Python 标准库，零第三方依赖。Python >= 3.9 即可运行。
+#
+# 下面都是「可选」依赖，仅用于交叉校验，不参与 BM25 主方法：
+#   1) 与官方 / 基线组 scorer 对齐时需要的 pytrec_eval
+#   2) 若要在同一 token 输入下核对打分公式，可另装 rank_bm25（本组不调用它跑检索）
+# 官方 scorer 另需：huggingface_hub（下载数据）、pyserini + JDK + gensim（官方 baseline）
+
+pytrec_eval-terrier>=0.5.10
+
+# rank_bm25>=0.2.2        # 仅公式核对用，可选；正式对照组禁止用它一键出结果
+# huggingface_hub>=0.24   # 仅下载数据用
