@@ -21,13 +21,13 @@
 - 非预期的**新增**数量：`0`。487 = 342（PR #2 树） + 145（PR #3 新增）。
 - 同路径冲突：`0`；`git merge` 无冲突标记。
 
-## 证据提交引入的增量（24 个路径）
+## 证据提交引入的增量（25 个路径）
 
 | 决策编号 | 文件 | 变更 | 说明 |
 |---|---|---|---|
 | D1 | `README.md` | 修改 | 增加集成分支入口与目录条目；不改任何数字 |
 | D2 | `方法手册.md` | 修改 | §1.3 后增加集成说明：三套 GloVe 口径不可混算、公共 scorer 哈希 |
-| D3 | `integration/README.md` 等 10 份文档 | 新增 | 审查入口、commit 对照、冲突矩阵、PR #3 处置、结果表、测试记录、泄漏检查、PROVENANCE、未决项、实验登记 |
+| D3 | `integration/README.md` 等 11 份文档 | 新增 | 审查入口、commit 对照、冲突矩阵、PR #3 处置、结果表、文件哈希对账、测试记录、泄漏检查、PROVENANCE、未决项、实验登记 |
 | D4 | `integration/official/score_runs.py` | 新增 | 官方 scorer 唯一公共副本，字节同 PR #3 原文件（SHA `30d8c28e…`） |
 | D5 | `integration/verification/{validate_runs,rescore_all}.py` | 新增 | 只读验证脚本，不修改任何 run |
 | D6 | `artifacts/` 下 9 份 JSON | 新增 | 三方清单、冲突矩阵、run 校验、重评分、CLI 示例 |
