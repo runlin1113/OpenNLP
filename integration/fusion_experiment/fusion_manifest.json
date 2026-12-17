@@ -1,0 +1,137 @@
+{
+  "method": "run-level late fusion of BM25 + ReasonIR-8B",
+  "seed": 20261217,
+  "split": "dev",
+  "subtrack": "1a",
+  "rrf_k": 60,
+  "alphas": [
+    0.0,
+    0.2,
+    0.4,
+    0.5,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "topk": 1000,
+  "note": "RRF is primary (parameter-free). alpha sweep is post-hoc on dev.",
+  "domains": {
+    "bitcoin": {
+      "bm25_lines": 30000,
+      "reasonir_lines": 3000,
+      "bm25_qids": 30,
+      "reasonir_qids": 30,
+      "common_qids": 30,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "cardano": {
+      "bm25_lines": 15000,
+      "reasonir_lines": 1500,
+      "bm25_qids": 15,
+      "reasonir_qids": 15,
+      "common_qids": 15,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "economics": {
+      "bm25_lines": 25000,
+      "reasonir_lines": 2500,
+      "bm25_qids": 25,
+      "reasonir_qids": 25,
+      "common_qids": 25,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "genealogy": {
+      "bm25_lines": 35000,
+      "reasonir_lines": 3500,
+      "bm25_qids": 35,
+      "reasonir_qids": 35,
+      "common_qids": 35,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "history": {
+      "bm25_lines": 240000,
+      "reasonir_lines": 24000,
+      "bm25_qids": 240,
+      "reasonir_qids": 240,
+      "common_qids": 240,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "hsm": {
+      "bm25_lines": 45000,
+      "reasonir_lines": 4500,
+      "bm25_qids": 45,
+      "reasonir_qids": 45,
+      "common_qids": 45,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "iota": {
+      "bm25_lines": 3000,
+      "reasonir_lines": 300,
+      "bm25_qids": 3,
+      "reasonir_qids": 3,
+      "common_qids": 3,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "law": {
+      "bm25_lines": 11000,
+      "reasonir_lines": 1100,
+      "bm25_qids": 11,
+      "reasonir_qids": 11,
+      "common_qids": 11,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "monero": {
+      "bm25_lines": 19000,
+      "reasonir_lines": 1900,
+      "bm25_qids": 19,
+      "reasonir_qids": 19,
+      "common_qids": 19,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "politics": {
+      "bm25_lines": 45000,
+      "reasonir_lines": 4500,
+      "bm25_qids": 45,
+      "reasonir_qids": 45,
+      "common_qids": 45,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "quant": {
+      "bm25_lines": 10000,
+      "reasonir_lines": 1000,
+      "bm25_qids": 10,
+      "reasonir_qids": 10,
+      "common_qids": 10,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "travel": {
+      "bm25_lines": 30000,
+      "reasonir_lines": 3000,
+      "bm25_qids": 30,
+      "reasonir_qids": 30,
+      "common_qids": 30,
+      "only_bm25": [],
+      "only_reasonir": []
+    },
+    "workplace": {
+      "bm25_lines": 11000,
+      "reasonir_lines": 1100,
+      "bm25_qids": 11,
+      "reasonir_qids": 11,
+      "common_qids": 11,
+      "only_bm25": [],
+      "only_reasonir": []
+    }
+  }
+}

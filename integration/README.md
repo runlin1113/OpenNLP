@@ -11,6 +11,7 @@
 
 | 文档 | 内容 |
 |---|---|
+| `PR_STATUS_REVIEW.md` | **PR #1/#2/#3 正式状态与复核结论同步**（2026-12-17 API 实测） |
 | `COMMIT_MAP.md` | PR #2 / PR #3 / 集成分支 commit 对照与引用来源 |
 | `CONFLICT_MATRIX.md` | 同路径冲突、重复内容、口径冲突及逐项处置 |
 | `PR3_DISPOSITION.md` | PR #3 每项代码 / 数据 / run / 文档的去向 |

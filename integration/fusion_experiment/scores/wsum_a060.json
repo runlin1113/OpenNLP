@@ -1,0 +1,173 @@
+{
+  "subtrack": "1a",
+  "split": "dev",
+  "partial_domains": false,
+  "scoring_policy": {
+    "ranking": "score descending, ties by document id descending (pytrec_eval / trec_eval); the rank column is not used",
+    "topic_universe": "topics present in each domain's qrels",
+    "domain_universe": "selected domains, or all domain directories in the release",
+    "missing_topics_and_domains": "zero",
+    "duplicate_documents": "keep the first occurrence in the file",
+    "unknown_documents_and_topics": "discard",
+    "malformed_lines": "skip (not six columns, or a score that is not a finite number)"
+  },
+  "per_domain": {
+    "bitcoin": {
+      "ndcg_cut_10": 0.12346725526746331,
+      "topics": 30,
+      "topics_with_results": 30,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "cardano": {
+      "ndcg_cut_10": 0.16248482647622203,
+      "topics": 15,
+      "topics_with_results": 15,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "economics": {
+      "ndcg_cut_10": 0.14922579896295438,
+      "topics": 25,
+      "topics_with_results": 25,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "genealogy": {
+      "ndcg_cut_10": 0.2831909733102536,
+      "topics": 35,
+      "topics_with_results": 35,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "history": {
+      "ndcg_cut_10": 0.18282482520914736,
+      "topics": 240,
+      "topics_with_results": 240,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "hsm": {
+      "ndcg_cut_10": 0.37480048643602276,
+      "topics": 45,
+      "topics_with_results": 45,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "iota": {
+      "ndcg_cut_10": 0.7342329027687388,
+      "topics": 3,
+      "topics_with_results": 3,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "law": {
+      "ndcg_cut_10": 0.2221819852955239,
+      "topics": 11,
+      "topics_with_results": 11,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "monero": {
+      "ndcg_cut_10": 0.11227742231257763,
+      "topics": 19,
+      "topics_with_results": 19,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "politics": {
+      "ndcg_cut_10": 0.4085489230491903,
+      "topics": 45,
+      "topics_with_results": 45,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "quant": {
+      "ndcg_cut_10": 0.10219117628964207,
+      "topics": 10,
+      "topics_with_results": 10,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "travel": {
+      "ndcg_cut_10": 0.14625059562481135,
+      "topics": 30,
+      "topics_with_results": 30,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    },
+    "workplace": {
+      "ndcg_cut_10": 0.18553392880782227,
+      "topics": 11,
+      "topics_with_results": 11,
+      "run_present": true,
+      "malformed_lines": 0,
+      "unknown_topics": 0,
+      "duplicate_documents": 0,
+      "unknown_documents": 0,
+      "duplicate_ranks": 0,
+      "rank_score_disagreements": 0
+    }
+  },
+  "macro_ndcg_cut_10": 0.24517008460079767
+}
