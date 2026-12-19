@@ -1,0 +1,74 @@
+{
+ "label": "main",
+ "worktree": "C:\\Users\\Administrator\\WorkBuddy\\2026-11-16-01-27-42\\opennlp-integration\\repo",
+ "head": "941b1b9aa28987b9a55c533b641e30d261134213",
+ "file_count": 8,
+ "total_bytes": 2090506,
+ "git_status": [],
+ "files": [
+  {
+   "path": "README.md",
+   "size": 4104,
+   "sha256": "d68e9032dcc635d108ca17cfc558f7f910c1d255ace330b6476bdd16133dd073",
+   "git_blob": "e30770672bd702491097f801e4ec5c03de256c2d",
+   "binary": false,
+   "category": "doc"
+  },
+  {
+   "path": "showcase.html",
+   "size": 1781638,
+   "sha256": "7d720155e6f159524ab925a728884e3d109e53d96125b3a4449b5c25060952a1",
+   "git_blob": "790bd3d9cc98bba41379efc1a016ebc6e0f8471c",
+   "binary": false,
+   "category": "other"
+  },
+  {
+   "path": "方法手册.md",
+   "size": 9906,
+   "sha256": "85d4ecb51e63ab2cc7161bdb25863d109cfea057abf14748900612055182fee7",
+   "git_blob": "754280bba6a76fb8b1c2f7acbf09eb3900c9300b",
+   "binary": false,
+   "category": "doc"
+  },
+  {
+   "path": "组员阅读/README.md",
+   "size": 3659,
+   "sha256": "a2a96a0f7c63af811ccc4b697a93e2b6900c232541177b9b94cdeef6b6617455",
+   "git_blob": "2f6bae305947a90af08b6966b57a53df0a0d02d8",
+   "binary": false,
+   "category": "doc"
+  },
+  {
+   "path": "组员阅读/论文复现/README.md",
+   "size": 1734,
+   "sha256": "278e67b563b83ead2d5df3c45a506b5111bc668787a96e29ddf29bfa1580242b",
+   "git_blob": "819167f69e88bff40220b75e1ead817c492096eb",
+   "binary": false,
+   "category": "doc"
+  },
+  {
+   "path": "组员阅读/论文复现/基线复现报告.pdf",
+   "size": 285677,
+   "sha256": "548d88479db3ef48cd48df725cb797a52c89e9f60f73851a3f89b65052ff41ea",
+   "git_blob": "98b62c1ed39b44b22dd274a0dae56050abf37f51",
+   "binary": true,
+   "category": "other"
+  },
+  {
+   "path": "组员阅读/论文复现/实验登记模板.json",
+   "size": 1751,
+   "sha256": "73b4638fff91aecc580d19d04a4ff8a20f762e4133128c4632a854568a48eaa2",
+   "git_blob": "6e7d68a10fee70058d55d40be7861060c2d9e225",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "组员阅读/论文复现/方法报告模板.md",
+   "size": 2037,
+   "sha256": "faf43501ff43e3910df4a0009089affa824adff193a3b92b997a72d600f3a57f",
+   "git_blob": "072f617c8f276f651ea1e624dd2b05f6deb53eb2",
+   "binary": false,
+   "category": "doc"
+  }
+ ]
+}

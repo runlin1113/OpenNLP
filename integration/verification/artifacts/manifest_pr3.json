@@ -1,0 +1,1234 @@
+{
+ "label": "pr3-head",
+ "worktree": "C:\\Users\\Administrator\\WorkBuddy\\2026-11-16-01-27-42\\opennlp-integration\\wt-pr3",
+ "head": "044751b344ea0f58dc36b95e7f1dfc182e8eeedf",
+ "file_count": 153,
+ "total_bytes": 52007953,
+ "git_status": [],
+ "files": [
+  {
+   "path": ".gitignore",
+   "size": 260,
+   "sha256": "a1eac878ff65ad9bee844ada16c2096b27da61dd164e00b214e4bcfbe3638138",
+   "git_blob": "6da88c665f9519b4f823b4fd86f49bf087c46787",
+   "binary": false,
+   "category": "other"
+  },
+  {
+   "path": "README.md",
+   "size": 4104,
+   "sha256": "d68e9032dcc635d108ca17cfc558f7f910c1d255ace330b6476bdd16133dd073",
+   "git_blob": "e30770672bd702491097f801e4ec5c03de256c2d",
+   "binary": false,
+   "category": "doc"
+  },
+  {
+   "path": "inclass/glove_dense/README.md",
+   "size": 2084,
+   "sha256": "1ad9720982a0c865bae3b1d65b56d00cd262bce32c6850236d12050dfb532ca7",
+   "git_blob": "ab0ce9004bb9df180be009ec115f84cff633b9f6",
+   "binary": false,
+   "category": "doc"
+  },
+  {
+   "path": "inclass/glove_dense/build_evidence.py",
+   "size": 8153,
+   "sha256": "1d4e405fead53d135b15f6c05deeacc92ceb498b7629127e6b4d964cea34f5b9",
+   "git_blob": "fa568c7c44bf51488f5f0cf26588a50540c79ddf",
+   "binary": false,
+   "category": "code"
+  },
+  {
+   "path": "inclass/glove_dense/download_data.py",
+   "size": 1064,
+   "sha256": "9286a69cb93ba3815aba206592cf0fbd771828af5064fed6e6b02bdd254700e3",
+   "git_blob": "89820b44face42e6ace100118ca82783ee4a1a04",
+   "binary": false,
+   "category": "code"
+  },
+  {
+   "path": "inclass/glove_dense/download_model.py",
+   "size": 650,
+   "sha256": "6c063d2617cf2b91a2ab89f02b46f474810e82dab9d3134bd0db4de1d953fcd2",
+   "git_blob": "89750ca228ad5bdb01f36b650cced358225a9b53",
+   "binary": false,
+   "category": "code"
+  },
+  {
+   "path": "inclass/glove_dense/official_verification/official_score_check.json",
+   "size": 3155,
+   "sha256": "7350b1b17fc4cd8431180ad1f38bf5c3c30acff8131ec81d0f98eda92fd43957",
+   "git_blob": "ab422edc5b4dfdfdebf4abb033c023ba22f18f49",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "inclass/glove_dense/official_verification/score_runs.py",
+   "size": 8398,
+   "sha256": "30d8c28e9fd1377011c3b886c1faefc409c8cfc07db8b39d81eb5f8291671e54",
+   "git_blob": "d1a3dcd3a1fd889c3466d6ae7f86c767ce5a7aac",
+   "binary": false,
+   "category": "code"
+  },
+  {
+   "path": "inclass/glove_dense/preprocess.py",
+   "size": 841,
+   "sha256": "40f16821f8948134cbe6fa75469d738a6825b63e70fad9f30e1621a43e76722e",
+   "git_blob": "5f21523ee34c798a9464f680a85652d9a6f4ee8f",
+   "binary": false,
+   "category": "code"
+  },
+  {
+   "path": "inclass/glove_dense/requirements.txt",
+   "size": 53,
+   "sha256": "4734067bf6c3cbc2c8bc4e572ef7b4a07ccbad56a1a4fcefddc4d73b1ef09588",
+   "git_blob": "84cd9b15cb500584f6841aa8f27168aaa25d9628",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "inclass/glove_dense/retrieve.py",
+   "size": 9083,
+   "sha256": "8596efa3a6466f1ab783cde9243a7b2a450df452bf83b2c831a98166da893d81",
+   "git_blob": "289082331c581e9a034abd71e1b370a34a188966",
+   "binary": false,
+   "category": "code"
+  },
+  {
+   "path": "inclass/glove_dense/score.py",
+   "size": 6752,
+   "sha256": "6b4e2dfd40a9ffbcb5bdc006c9b92480e4429ab2b5891562bde15e1ba5a0da78",
+   "git_blob": "987c3d60a0556ac9acedfb16c728e44adb26d68f",
+   "binary": false,
+   "category": "code"
+  },
+  {
+   "path": "inclass/glove_dense/stopwords_en.txt",
+   "size": 1048,
+   "sha256": "f6d005956f407dbc6ea32e5ff0c7e8e6f71488d3239b9023efdc7fc139d6375b",
+   "git_blob": "1527383342aa69acd856f9672968b2c13bf3ad97",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "inclass/glove_dense/test_pipeline.py",
+   "size": 2118,
+   "sha256": "327451519ef778ba63c8a14f469f496980d41e904de3d961fbf4e9d9796f095d",
+   "git_blob": "1ece42f654480105bdbede8b032a43fffb15559d",
+   "binary": false,
+   "category": "code"
+  },
+  {
+   "path": "inclass/glove_dense/方法报告.md",
+   "size": 7707,
+   "sha256": "b4b62ed66aeb0cf0dba4f1966f89d7706b2a82d4b12e80f3f3ccba32562d52d2",
+   "git_blob": "5ac5bcc4680c4f2cceec5d7a15af4265cc6acb5c",
+   "binary": false,
+   "category": "doc"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_evidence.json",
+   "size": 16422,
+   "sha256": "688fb1f2f8e839df1d46aa1b3b16ef752c6c0c1f8c50f11d179dbb762b0b6cfa",
+   "git_blob": "610dd4e3efffe72f0c34fddc2bbb294fe6c3e668",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/bitcoin/raw_top100_dev.tsv",
+   "size": 178026,
+   "sha256": "c4393f5131fe5b52a4927060f4c068f8c7bc8fc59729274ef187f2dd1975d98c",
+   "git_blob": "5465d6ad75c2ceb9d5237e5600e313615908181f",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/bitcoin/raw_top100_train.tsv",
+   "size": 414096,
+   "sha256": "524363557e2aa4e0b301d2d15c0cdd84d1e88e85f186afbf3947c7e486f620ca",
+   "git_blob": "293d9af64fb98111e4ba246f1a5a5c9df66a388d",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/cardano/raw_top100_dev.tsv",
+   "size": 86157,
+   "sha256": "b32ede4992ba2f09c44dc2c29eef710a71db624e53b2ad678250466eda88bee3",
+   "git_blob": "a0bbe8a4cdacd9161d993070944bdf87f91e802d",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/cardano/raw_top100_train.tsv",
+   "size": 208697,
+   "sha256": "07e8e38f87f4d783cf71cc9a3a0bf0362204de5074ae3cf02833483c6d9cf7a1",
+   "git_blob": "33ba79bb63911d3b74c8d8df84397f232b0a9407",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/economics/raw_top100_dev.tsv",
+   "size": 151947,
+   "sha256": "5f5e8ea7982b0672fa09aeaaead120e2d19c8ba9a1dbbb59462336b7585358ef",
+   "git_blob": "527adedc5be1b064ef4e0a9c82b7849ef2e66904",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/economics/raw_top100_train.tsv",
+   "size": 352368,
+   "sha256": "e803f817f9ec7bec11865370f8c989114ed8bc166ddb30d5b1ef2989437305b5",
+   "git_blob": "2629b72e18faade2d9837d6b5d2621e5e42e85fd",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/genealogy/raw_top100_dev.tsv",
+   "size": 217492,
+   "sha256": "82ea5ef9b1f9553187ce43d08f28adb0457601143a97e2ad468faef9ebe93590",
+   "git_blob": "ce819dfae52f014bfe78ac1d0253a809d39a75f1",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/genealogy/raw_top100_train.tsv",
+   "size": 496974,
+   "sha256": "bff64b2a9cda22129491252afb5a55567bc6dd3549f351e2eaef67b076829b4d",
+   "git_blob": "436f5979a8974cdb48a1e48a27180800814c7a2b",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/history/raw_top100_dev.tsv",
+   "size": 1271403,
+   "sha256": "4dc62c5705463a34cf2b593fdd6f2258167c3bfa2dce17c1a8a16207282c22ff",
+   "git_blob": "43bb4aa0bbc4b7d876709c14becf95872bcd641c",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/history/raw_top100_train.tsv",
+   "size": 2974985,
+   "sha256": "68126817328200511e38a509844481527f0de92c4c80666ab9097b0d0f27febf",
+   "git_blob": "48251bbc0bbc174fea7fe73f10dbe8514e5a1e95",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/hsm/raw_top100_dev.tsv",
+   "size": 254885,
+   "sha256": "5e71a2be552e1836d2e60d4b15051da1ead71e9d7e20d43271a1071dbcd20043",
+   "git_blob": "4a62ef5e8345a803bc79dc0d6574bdb3693f5bf2",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/hsm/raw_top100_train.tsv",
+   "size": 597266,
+   "sha256": "cd9fb26756d4ce98c0eec93aed31486bdf11d4b3db89b03d9f511cb7e1bda176",
+   "git_blob": "7b81d58266048e2d6135fb3f910fb666e5a70174",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/iota/raw_top100_dev.tsv",
+   "size": 16484,
+   "sha256": "0ed9671ac89642016a3441f3a93a6b3bd5c684e531693ac2a32e93d4daf8a581",
+   "git_blob": "81816e42396aa67fcce6df70113889dcf9db9ce4",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/iota/raw_top100_train.tsv",
+   "size": 38785,
+   "sha256": "ac83da9ea3ea8c69b2fa7b26c74d6ca894257f9d085aab4c700e1ed7996c0418",
+   "git_blob": "70c2575912a05290b78d547542b956f260d848e9",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/law/raw_top100_dev.tsv",
+   "size": 62971,
+   "sha256": "6ddcaa1a81065b24e9f7ec24223559cfda6e0713594ab7f6643c3fe375e5be01",
+   "git_blob": "9c57322c673b1e10de815ba6f6b03700ace67448",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/law/raw_top100_train.tsv",
+   "size": 134007,
+   "sha256": "4386bb91a295d525ec5b70d46dad2a583d95b4cde2676ca213e3bc2d26b7423c",
+   "git_blob": "64b532e247b7ff13769e1d524d223732ed66a7c2",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/monero/raw_top100_dev.tsv",
+   "size": 108990,
+   "sha256": "812cfe32eb9a7f0c3332d7c1e715824afd38202ae5fff03c32721bc3024f3e7f",
+   "git_blob": "1e8ef6c674bcacbf03213d4aa3ae24ff40d67e9e",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/monero/raw_top100_train.tsv",
+   "size": 264498,
+   "sha256": "9e091742262780e616cd5bc1ec20239c0cbe0829ce35a08e3f4e49afd5e5ba4c",
+   "git_blob": "79a8a308df6521a0120b3a450bd424b017363e2d",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/politics/raw_top100_dev.tsv",
+   "size": 272900,
+   "sha256": "9601889742396133fe6e9f385dc1a3af4c869bb64b2849967010fa2ac71b59dd",
+   "git_blob": "0025058b069d52893fa2ba468b0a15966a0aecc2",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/politics/raw_top100_train.tsv",
+   "size": 637651,
+   "sha256": "c6fd7a46c9a47da76a5b94e8aed27502edfda7df781c1fe4eb598da941df05c8",
+   "git_blob": "1022da080e0bca5c8b35e818d9caf8d84496b5d4",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/quant/raw_top100_dev.tsv",
+   "size": 59421,
+   "sha256": "19e0ba53a94a1466782628c161662ce76e691af4033d910bed7a5dfd06191907",
+   "git_blob": "dc3e4db7278ab473b899350b9a16686a4bdbf48c",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/quant/raw_top100_train.tsv",
+   "size": 144043,
+   "sha256": "c1346d763f77ea566bcfd007ac3dda1670a3a282c7a5cba397a75b0e66cbb9e7",
+   "git_blob": "e1efcb73d42f3e866f807d0e4a84aa94b7f9fd7d",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/travel/raw_top100_dev.tsv",
+   "size": 180556,
+   "sha256": "4ef48aed82cb3b91959523eb62017b0693c395c4eba61495b029213c6d6550cd",
+   "git_blob": "be55d10a5a7364fbb54118c03bb6181e658f5a0c",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/travel/raw_top100_train.tsv",
+   "size": 424156,
+   "sha256": "d86cb0e4cec282968aeb87b1a344510ed88d7b0820c2f7d079e37684ddc24923",
+   "git_blob": "b59909bf90383404cc7644628cfcc01c4e2bea09",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/workplace/raw_top100_dev.tsv",
+   "size": 70316,
+   "sha256": "0f32eb6b57f9dd89edbe4810261af2afd5085e4eb1c4f4d45cdb56a8689572bb",
+   "git_blob": "647bda1f50278ec7d014c1f728026a2ce9cf8723",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/diagnostics/workplace/raw_top100_train.tsv",
+   "size": 161289,
+   "sha256": "6d973b8f89293c614493b75dc5bf446a4a8cdea7c39430bae9936682b49c8a4d",
+   "git_blob": "3121f6e14b543ad44551415276bca2e748e42f4d",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/experiment_registration.json",
+   "size": 15986,
+   "sha256": "0efb05ebf8c8a80bfe87171936e3c3c92866d3f41883ef00a78650744d9ecbfb",
+   "git_blob": "a2476cc659ff809f16b39d1585fb61920269a699",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/retrieval_summary.json",
+   "size": 5774,
+   "sha256": "cc6bca2947738bfefe671739f98898795703de9908778eee5010edbc47844be3",
+   "git_blob": "d2c3aaaff44e56b3b1ff1d24b184ce359997b7ff",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/run.log",
+   "size": 4276,
+   "sha256": "a5da021c87b9849a55d21cea96d1822fc1eecab1f2b227ca39fef5e3f3df6db8",
+   "git_blob": "5fb10dbceb11c40361d835861919959d5d0eded9",
+   "binary": false,
+   "category": "other"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/score/per_domain_dev.csv",
+   "size": 465,
+   "sha256": "b1c845d0361f5b83949c80ec893f1660f192a8aeb4b593c98d2ddb91650490f4",
+   "git_blob": "3401d76a14ad6537a9a157ef86cba85a751252bc",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/score/per_domain_train.csv",
+   "size": 525,
+   "sha256": "5b6a1eb9b2f7f2e346f5850e356f151778908a6f44f89c2f1cc48999ce1e46a2",
+   "git_blob": "3a92fe84fd269e628ff568c18d651fe8a18d4910",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/score/per_query_dev.csv",
+   "size": 19529,
+   "sha256": "ff14c2f9b75da891fb3a269f3a0a3f0fa415d5d7fbdad90a478b3c7b1488f2bf",
+   "git_blob": "66d3d787ce158222687df154a9510bcb3fe64198",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/score/per_query_train.csv",
+   "size": 47819,
+   "sha256": "66b3f62cebf371f05fef7f6e3cf19c3c67318a8885db266d233f5680328b4a32",
+   "git_blob": "8ecc2583d616ff389b87376d4d8e5ebbeaacb451",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/score/score_summary.json",
+   "size": 624,
+   "sha256": "5808b4aba57e52fa9d8bb6835547ddb2807339fa8ae28a174ae0504ba6b8d212",
+   "git_blob": "dd6b099f16fb596731a081623f9a4b179112dd1d",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/bitcoin/run_1a_dev.trec",
+   "size": 279786,
+   "sha256": "fd1af2744ab6047b0a00ceb267cb9f42ea1ddff4a1472e3d8abc33a11dec7ae9",
+   "git_blob": "3f99863c9f5c8f72c2b4a729144d28ff5fe1f381",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/bitcoin/run_1a_train.trec",
+   "size": 651536,
+   "sha256": "e5ed2f58fe4b0d258c0b0ccbec73e7495ff4f68e5687fec32d8483c2a4ae1a23",
+   "git_blob": "d4c31fa210ce52513ab86b2c272b5bcb91670455",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/cardano/run_1a_dev.trec",
+   "size": 137037,
+   "sha256": "3b93f7fa261048ad01276832a1a5aa26555115dd7a52486ba2aa6f08be45aca0",
+   "git_blob": "993d1b7b08dec62864b41063a85a2bc34319e9cc",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/cardano/run_1a_train.trec",
+   "size": 330809,
+   "sha256": "5ddddcfcb1941d70536aa5a323ebd44b068c6b582dc7d8fffa49a53cab4e30ec",
+   "git_blob": "ba0c00c98882a69e77af60c399f68433a3c8fd31",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/economics/run_1a_dev.trec",
+   "size": 236747,
+   "sha256": "90e14549084a90e65c5febf6c64a7013f70afaf59d76bb5d5d9dd41e86521e12",
+   "git_blob": "65cdbb8609e2146aebe8277f9542537658b4897a",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/economics/run_1a_train.trec",
+   "size": 549104,
+   "sha256": "696b9a25b4e99dc85b451c1b9d78a97a840b69e7f9989dc2cc979c374921d798",
+   "git_blob": "6b4b98a1ae23e423e2c399973bf8efa86bfbc00a",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/genealogy/run_1a_dev.trec",
+   "size": 336212,
+   "sha256": "cf6952cfcb6f6fc4b80efec914eb766b7078347ac1a37168404b4255d2f65334",
+   "git_blob": "67afb019d0a9fe27e5f8d9d087b5a8067036995b",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/genealogy/run_1a_train.trec",
+   "size": 768334,
+   "sha256": "b50684080100e216c19aec0b2c243b14560cb96c8d80115776383a419d5aee4b",
+   "git_blob": "bbce467315918a8e565e06d9bc2e42c1713a498b",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/history/run_1a_dev.trec",
+   "size": 2085483,
+   "sha256": "c8e4c1f9dfec53c4a8496dfa36aad3685998944e43ec1cfc269f4e6e71afcf20",
+   "git_blob": "1f61eedb11a6b3365c926262617cad51dfd3f141",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/history/run_1a_train.trec",
+   "size": 4877897,
+   "sha256": "d1042c80367ab2b79b79a3805d912446e83bc86d7289070dea5f31a14c452714",
+   "git_blob": "dd6b776c8c3765cb72f288374cb4979533f611e9",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/hsm/run_1a_dev.trec",
+   "size": 407525,
+   "sha256": "8f1f1f92efda8176137f9ffdd0a6f20e6dea35565a14bcd38bbf8ba9bc703788",
+   "git_blob": "3ef7bf97272f9f6270b110cf2661420a8a4700bb",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/hsm/run_1a_train.trec",
+   "size": 953426,
+   "sha256": "9212e6ddc0371ca7b69715ae2623878ed2e0ccf0cd5770036d74bc4b55300da5",
+   "git_blob": "9507a3e8bad1670c3bd57ed97d28d58803b21ffc",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/iota/run_1a_dev.trec",
+   "size": 26660,
+   "sha256": "cd6fd8db05e7358887b41b27a19ecea6687ccd0ff436220821258cdbd81de0d1",
+   "git_blob": "bb607395b8e097a6660cfb059dcd216927ab4d94",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/iota/run_1a_train.trec",
+   "size": 62529,
+   "sha256": "1a1910ca33b3297ca06d1f987b1a30cfb42c28c49ec9bde3b8219a7e052daa22",
+   "git_blob": "0095c7e2128289ad58425cdf68c52bec22d9b1e4",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/law/run_1a_dev.trec",
+   "size": 100283,
+   "sha256": "a40041a87b74eaa00d25f2c3af69e2a15cdac7dd0a705186fae32ab2e6437dce",
+   "git_blob": "87daa8f90cf8b5f3fc4dafad1f228524178434e7",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/law/run_1a_train.trec",
+   "size": 215415,
+   "sha256": "ce3d25a9d18b423a1d9f7b47ef2d595de0edc546efd5c3046ca67db60b16a777",
+   "git_blob": "b83c39779c6769eeda835e89e951abf2c0081829",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/monero/run_1a_dev.trec",
+   "size": 173438,
+   "sha256": "8581ed5e9e5c22a96f631846fda9a5a5afe33c336a332443ca5698f69966eb6c",
+   "git_blob": "9f393ec79a857c0bb6dd35d0f23fae8e8b195e8e",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/monero/run_1a_train.trec",
+   "size": 420530,
+   "sha256": "6d3f63bb34fff434acd5cb27b6aa0dba6c8691a58ebb3b339c195a9a5fd8e500",
+   "git_blob": "a668957d2fba24e11a77e298971de8c6f45291a5",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/politics/run_1a_dev.trec",
+   "size": 425540,
+   "sha256": "80050ca0740e6302641a8e8b5db08836b1ab3ac746245aeb11cb36978bcbc933",
+   "git_blob": "f5c8d906c28bf265f9326b3ab621ce20c34ba132",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/politics/run_1a_train.trec",
+   "size": 993811,
+   "sha256": "83c5f26b45edff46275d6c948cc77ddf74cc163eb7018c38329b88871fe8174c",
+   "git_blob": "eca019fa8043a0f3392d47036f1802f53294db15",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/quant/run_1a_dev.trec",
+   "size": 93341,
+   "sha256": "e9eed8a0c407e77b257d746f29dbd92dcc0ae55b120789f93fe0c11baa34a521",
+   "git_blob": "daffa5aea1d945916a5cab1245f307842652ab95",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/quant/run_1a_train.trec",
+   "size": 225451,
+   "sha256": "394fb97550a81de77eff3567ce71b66e35b20f144ac2482fd9e0a4edc0dd80c7",
+   "git_blob": "041bb506d6ff91d291b1b92196425cb0b4b32775",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/travel/run_1a_dev.trec",
+   "size": 282316,
+   "sha256": "f253d6a83f3b1b635d2b79ea3a9905f192655412f64b2bc1097209cc19ad88bc",
+   "git_blob": "a01f767bfa1b10cb59569627faf7dd500c57136f",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/travel/run_1a_train.trec",
+   "size": 661596,
+   "sha256": "1fabdbf8b0c1d9483a07ecc6819ef4320b9d0a78c474b26a9795fcd3ea56acd9",
+   "git_blob": "ad26810a47037688cdd0123d51ffa37962c8fd09",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/workplace/run_1a_dev.trec",
+   "size": 107628,
+   "sha256": "5f25368e32119cdb08a534aef3a72c09d28181da1ee44d9c62265fc37ec61bec",
+   "git_blob": "5452858cb92a72b6b0c1d234d773cfa674dfc149",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_idf_weighted/trec/workplace/run_1a_train.trec",
+   "size": 246089,
+   "sha256": "c852c4ae6cd1d745073172613b1a3817a496443722c4a86ff73252ae8e7b9318",
+   "git_blob": "904502fcdf3c6119f8b4e410e8f1959949f699d8",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/bitcoin/raw_top100_dev.tsv",
+   "size": 178659,
+   "sha256": "edf912a0131c7b255cab3e9d3b3d75a1b9be36d8f59eaf11560ffb5a0b185b54",
+   "git_blob": "a54d32bf2ea10c57e28a3ffabd71ce36ccae5eec",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/bitcoin/raw_top100_train.tsv",
+   "size": 415247,
+   "sha256": "a88499cb237ae2da83f79bfe1e62207eee8b153548cf50449255ec204e7b594b",
+   "git_blob": "3092d9db820f58c654e5858fb1c27beeaa5f712a",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/cardano/raw_top100_dev.tsv",
+   "size": 85929,
+   "sha256": "01fd437dec637a9dfe324f6e1055e9c8079bc940eaff2a09878d8dd84cfdadcc",
+   "git_blob": "647d40a09178c952dffb1a7c749e02f6408153aa",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/cardano/raw_top100_train.tsv",
+   "size": 207484,
+   "sha256": "add54f9d806b4a8276a407f8ce26c96ce5220caa56dfb95deb44261e2925cbd1",
+   "git_blob": "9f00337bdc272100ae96ce1d635c923bcfcecb0d",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/economics/raw_top100_dev.tsv",
+   "size": 152106,
+   "sha256": "402e993f2d112a40751502a3212634d8ad382ed4f063508d88f259a2c2bdcc61",
+   "git_blob": "1b04cda567a13d766152b0b030ffad3ac8643fc8",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/economics/raw_top100_train.tsv",
+   "size": 354059,
+   "sha256": "618b946cd2e1b9792208d31da29bbd018e9969b2e9ab06ea0eb60e2209c51fea",
+   "git_blob": "74c3d0160f0f0aacba6df8ed9d3c75324e374d1a",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/genealogy/raw_top100_dev.tsv",
+   "size": 218500,
+   "sha256": "0ad5ef0fd4369f82396f872bf88f4510cb749b4035a6eb4bf2b5c7f940198236",
+   "git_blob": "c7d6651b5e8a72662643f84df159bd1466bd4d7c",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/genealogy/raw_top100_train.tsv",
+   "size": 497581,
+   "sha256": "7111bd50572023a28e0e314208d21bebc56e26030a604cde28df56d40a9634b3",
+   "git_blob": "5860b7376cd3e4b419c9d6693e4e99413ceb412f",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/history/raw_top100_dev.tsv",
+   "size": 1272138,
+   "sha256": "dbecbc6c13a3516eb04b3c8786b81407872f7a71fcee756b1661b3c7ba8dff96",
+   "git_blob": "d124b2b10f2f81e5cd8af6cc7b047f29061522da",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/history/raw_top100_train.tsv",
+   "size": 2977103,
+   "sha256": "1538d4a13135686a5d0650d45c88ddf5f15a78e673f3d4e5a0e72c7c33b228da",
+   "git_blob": "b44a09990d63ee52ab953eda63d7cb85268c9cdb",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/hsm/raw_top100_dev.tsv",
+   "size": 256306,
+   "sha256": "c4ddf24148b7978ea07f4c6b8a24592dcfb1adab75647ef302a802484e2d9ab9",
+   "git_blob": "f54480000fa58cc60b0d43abf386a86b700144c5",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/hsm/raw_top100_train.tsv",
+   "size": 599723,
+   "sha256": "48dab0a9dc5e22baf2e562a481bc6f7a6dd0a48d0d4ab6ee1270f6e521ed753f",
+   "git_blob": "617056d815499b2e7cbffcd36620da4b09f0a847",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/iota/raw_top100_dev.tsv",
+   "size": 16714,
+   "sha256": "31fb2c98377a66e913fdfd3e63b9965d4b6f0a06892dade83d5cf79ceefe93b5",
+   "git_blob": "9afe4cb82f1f5117d8f945d9decee353fb4ee79c",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/iota/raw_top100_train.tsv",
+   "size": 38861,
+   "sha256": "63f75456b57c6fafbcda4ac901bdbdf883e9f8b4523a4631296dc54fbf525489",
+   "git_blob": "47770588159f740545392a2bbf855e86210cb8a4",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/law/raw_top100_dev.tsv",
+   "size": 63506,
+   "sha256": "57b1cc424f0209ef1f7ac16e2b8bd1290eb66b050afda9e89f06c4b178beb233",
+   "git_blob": "cec3ec5838f84b489593139b92f5e387fa7718a2",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/law/raw_top100_train.tsv",
+   "size": 134706,
+   "sha256": "6e18c4e3962f63adc81f1e46f31d486d5176957661e70a655ada8c30d7a032d3",
+   "git_blob": "0873e92e8edaff134ac2ce198f5f350ecd32b728",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/monero/raw_top100_dev.tsv",
+   "size": 109407,
+   "sha256": "7b22c7950ceb5ed3d3c4cb30283c5c4fb6d2bf8d3c60ac88ee3e2ce25482ca5d",
+   "git_blob": "399ce5f7c8b1e130243ad57d2f9c525e51129d4d",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/monero/raw_top100_train.tsv",
+   "size": 265546,
+   "sha256": "3c348912f4452a26a4dfd1a3d133f2ad130f605499d7b8c53583fbe75b3df137",
+   "git_blob": "edeb00b8dabc9fc44a6295c6b87ba5ed75131312",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/politics/raw_top100_dev.tsv",
+   "size": 275447,
+   "sha256": "1f2eb11eb94b4824d55add08c66954018ec368ad5f4a4ac1e3657df8a231c89c",
+   "git_blob": "e4a11a5c37d6d9416886696bb513ab3e11c0ea5a",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/politics/raw_top100_train.tsv",
+   "size": 643817,
+   "sha256": "daca63f8732728561403599bffdf151a45dc03de99a9bdd8799ac6d4c4f14ec4",
+   "git_blob": "bcb68f54894607f90c5bc8a09deb4bc72e3d9394",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/quant/raw_top100_dev.tsv",
+   "size": 59538,
+   "sha256": "1dd45cca8e6a6519b356727dbc2ab80dd70150763b6d6648a23ed93bd316d81e",
+   "git_blob": "b14a79f206956e958e0151327ccac1fe1d779e5e",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/quant/raw_top100_train.tsv",
+   "size": 144044,
+   "sha256": "36fff9bde25d133b4e993936333d74881e2cb029a364cd549c242678c126e6f8",
+   "git_blob": "9ec69f7d34e63232fca45d7e2980d7f99455a4da",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/travel/raw_top100_dev.tsv",
+   "size": 180439,
+   "sha256": "7de974a49019932b90b8cee32dabd04db834228432cb1d3c481a5104ba1aee1a",
+   "git_blob": "483957f963c56291708d1943c0e306087a0a178c",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/travel/raw_top100_train.tsv",
+   "size": 423692,
+   "sha256": "cb5815f4ac96cb12921893a7fa388fc3268374f15262b3531561a56688bfeb16",
+   "git_blob": "c2748952ea2eb7d615d867531e0dd7bbb7690389",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/workplace/raw_top100_dev.tsv",
+   "size": 70531,
+   "sha256": "c59f2238da9f729788f3a598a48845558d6c4decd7b06458b589d5d71393b030",
+   "git_blob": "02a918e569b35d4f9fd36d95dd215bb010296273",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/diagnostics/workplace/raw_top100_train.tsv",
+   "size": 162105,
+   "sha256": "f803569ec3044d97380b5b15eb3e0775e814c8b7fc8bc8e5caaae16f5b8dd286",
+   "git_blob": "3dc3a8cc8cc00c721cf40da6c753b5742ea7249a",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/experiment_registration.json",
+   "size": 15801,
+   "sha256": "db65be94d557dd5d7925515c8fa79dd11984062caaf87a32a19a549acd6c00a6",
+   "git_blob": "545f55231bcd0714b110064bba103a9c8acae77c",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/retrieval_summary.json",
+   "size": 5758,
+   "sha256": "1d5520c3e75a2e45e30d13abb3b61203613808b40c97bce4458c50b32a9db53b",
+   "git_blob": "239aca2f1a704931a78395f7035e13600dba94b0",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/run.log",
+   "size": 4267,
+   "sha256": "6fa063360e44b6c0b436ab6dfec0c41d824fc121a6e4887bb085d32d99dc45bc",
+   "git_blob": "fd275c9241349b3599b03f0f078417bb86a67b17",
+   "binary": false,
+   "category": "other"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/score/per_domain_dev.csv",
+   "size": 451,
+   "sha256": "0784e90f221af497cb5e67719ab0f4efc2a0b581bf63498ede3010fb7a71b76a",
+   "git_blob": "d1107d1a743ed7db84ba0669d2a76af2b0eb90ec",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/score/per_domain_train.csv",
+   "size": 526,
+   "sha256": "d904bb8f8a0411649e12b4344d312286fe8a2f93a8c7f5de9769af6fa3031deb",
+   "git_blob": "218d81f20a29bb398b553db29109647e00135a6b",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/score/per_query_dev.csv",
+   "size": 19857,
+   "sha256": "998af72b38b719fd525faa0edbb85b78cb2a5e15e40278243392358026614698",
+   "git_blob": "d7de9df9bbb79263ffb28b7da241fa626cecb245",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/score/per_query_train.csv",
+   "size": 48477,
+   "sha256": "37cc2b90da3499dd4c0c6dfd0e2c6b4c6d3ace30442c2700162d72c61d228b5f",
+   "git_blob": "99b6e0015294c27314251a31ad5bb120a17d2618",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/score/score_summary.json",
+   "size": 623,
+   "sha256": "579484bc07bb7dcdf8425ba7a4b532606840a92fad156c0e3a4b491dd63e1ce3",
+   "git_blob": "935d2b1d1eb27476b96ef75180b7395421ccf28d",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/bitcoin/run_1a_dev.trec",
+   "size": 256419,
+   "sha256": "63d49ffdc7c4caf90aa65e13aaf549c146c378e9eebac285644e4138eb037c8e",
+   "git_blob": "3cdc74ba6791dbbb65579350fa6e0cb49c647116",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/bitcoin/run_1a_train.trec",
+   "size": 596687,
+   "sha256": "12a6fb5c86dbcf130b2ae343cc0961a8485a5937c5d8943728904a7962bb1654",
+   "git_blob": "a64a7e0b8f3dd477eb05b98cd18596daa9778019",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/cardano/run_1a_dev.trec",
+   "size": 124809,
+   "sha256": "495901810860dcb570c88b69ca6d368d77308cc123e4ada68c60ff1c3314fc9a",
+   "git_blob": "3d34e5b588c1555364961aa3909b99b8715f6c57",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/cardano/run_1a_train.trec",
+   "size": 300796,
+   "sha256": "4fd5566fe4f3040013f77ea4233f0e298a3963ad52e62081a9d435046f71451f",
+   "git_blob": "1e77add74b33e2a3f0090f9ed484777234240f99",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/economics/run_1a_dev.trec",
+   "size": 216906,
+   "sha256": "0b74167f2932204c8c8655228c7006fc6deec788c200517b5f8973a4fc3ab31e",
+   "git_blob": "770df028c4fe7209cbce46c42b6e1c2b694e75e8",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/economics/run_1a_train.trec",
+   "size": 504395,
+   "sha256": "df492784212986616b92d0fea887cf833d196820d8a72ae34098896265301767",
+   "git_blob": "f8f4589509b15b702624b322b63f9ed4091e70c3",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/genealogy/run_1a_dev.trec",
+   "size": 309220,
+   "sha256": "63b18fc6f8f55efc36a73e9ad14332676f5482aecf848808d0425863f75dc1e4",
+   "git_blob": "a3f9197286775acf26cc9a3144fb1e5ff6371b83",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/genealogy/run_1a_train.trec",
+   "size": 704941,
+   "sha256": "db5dcf333013bfa15ba2b3b60524288ceb035b108cefe7185c2d0463f535a777",
+   "git_blob": "91a4bca22182c028e1334d507e45ee33df32aa60",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/history/run_1a_dev.trec",
+   "size": 1894218,
+   "sha256": "e3f237ac630b00ebb8739390762e16ef4baa70bbff0f1334c612b5be9bb31b9a",
+   "git_blob": "3f3f58d64f519c4ac6fba0e25b799cf06d70df45",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/history/run_1a_train.trec",
+   "size": 4431215,
+   "sha256": "182af04c237b291dc3d23a273513ed9ef378c47bca672a9e66f95769d0fa6a95",
+   "git_blob": "64e54a3fb8e34cac7e9b59cd7faca134ae8454f1",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/hsm/run_1a_dev.trec",
+   "size": 372946,
+   "sha256": "c58dbda568aa33c39a53aa98b396598567e1535d1d0cb92da1cc824ff539d150",
+   "git_blob": "c18388a59aa5eb6d67f130225380fda937db3387",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/hsm/run_1a_train.trec",
+   "size": 871883,
+   "sha256": "28cd325a3aabc6ed1267edd4d894f6f72839f953d4939bf09b3c4d1ff54ac8fd",
+   "git_blob": "47d78a156ad700c43050dfaee4c9dc355f4b2732",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/iota/run_1a_dev.trec",
+   "size": 24490,
+   "sha256": "39e3a710e1a47d66f47f93656927a22517afa5bba480c3eaffea1d741e3340e9",
+   "git_blob": "66ca4bcb388e6f7d37c386409580233fc78482a2",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/iota/run_1a_train.trec",
+   "size": 57005,
+   "sha256": "53ff2384aac316ff1910801f9e389a74b5cd239e2754d188fefa5d0d4644a6f0",
+   "git_blob": "ec56904bf2af9f6b5e20f344c5738e4d3244816b",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/law/run_1a_dev.trec",
+   "size": 92018,
+   "sha256": "ad93a5813b43faa9763234d0a6ce3fb32d29bdd5076f04bef1f18e08ae8acb0f",
+   "git_blob": "39164105205d5bd1365e1bcc5fd7ad5c66b7bfcf",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/law/run_1a_train.trec",
+   "size": 196914,
+   "sha256": "31ff60bb6e5586547259ba0e8ef2663cc6dfe03b822e29f54dd07e3dce8b078d",
+   "git_blob": "5b97e71d3b9168f161ac3749a041e1256113aa3a",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/monero/run_1a_dev.trec",
+   "size": 158655,
+   "sha256": "0c08391421747e49eef3e4442136591d66bdca41ece3232dc2a6ec3806b47ba7",
+   "git_blob": "a08ba511cf7e66762b8d1b55b7abc9c6ca03cc71",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/monero/run_1a_train.trec",
+   "size": 384778,
+   "sha256": "c4b5808c452b1e5803470f3e41de251fb7c4113bb8b4577b7826cd3289e37741",
+   "git_blob": "281c4f647be770703bae024859c8698555954599",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/politics/run_1a_dev.trec",
+   "size": 392087,
+   "sha256": "f63fdd6319396ab11fb39f0ec7a711d70e5511cae5b87419425987a843e23363",
+   "git_blob": "e2ae5b8960636eb0a0bf26da50b222e5693648af",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/politics/run_1a_train.trec",
+   "size": 915977,
+   "sha256": "6f89892829ffef8fa8c58d0a0be1b4ff53ab0dd2b39c4847857f3d49a1ca7fef",
+   "git_blob": "ca587a265753ab411e1a13b0fab4a7f7ba83ea6c",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/quant/run_1a_dev.trec",
+   "size": 85458,
+   "sha256": "b82ed63e0ff353b24c448367e898ac53053178b7d1ec40344a2be94e1348f6fd",
+   "git_blob": "2c79703c7caae9792616dc7083966d3eefe31bab",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/quant/run_1a_train.trec",
+   "size": 206252,
+   "sha256": "7fac6041f142c7b5a22565a058d3ce3a8080a4707671658ced6e8a50ff183226",
+   "git_blob": "2adae2eff08698f2df4e0efc0b1256056f6c9649",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/travel/run_1a_dev.trec",
+   "size": 258199,
+   "sha256": "227a653b78b9d63811d96266152dfaffe231ba867fe7162ff1f912c40dd51ab2",
+   "git_blob": "59c4ddc1b445490f6675d83fefe133a5fe4ac6aa",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/travel/run_1a_train.trec",
+   "size": 605132,
+   "sha256": "ce840c3e6ed175406800fb4483af22d9200cfedd2049c60cee3585dd0c9d60df",
+   "git_blob": "9c1848c79110c7949852ce59c68a133c0cad75ba",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/workplace/run_1a_dev.trec",
+   "size": 99043,
+   "sha256": "74501751a843f334d3c3a4f7281a818203f3e7b657c3df4dd3ab43be8c318774",
+   "git_blob": "f26a582e82c24e4f16acd12cb6c2d7a85e1e3eea",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean/trec/workplace/run_1a_train.trec",
+   "size": 226905,
+   "sha256": "05ab289198eaba946989637854492768f42df7223c3548907bb5fc153482bd98",
+   "git_blob": "14d83896d5fef226b61a19c35f58565ee27fa0cc",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean_iota_smoke/diagnostics/iota/raw_top100_dev.tsv",
+   "size": 16714,
+   "sha256": "31fb2c98377a66e913fdfd3e63b9965d4b6f0a06892dade83d5cf79ceefe93b5",
+   "git_blob": "9afe4cb82f1f5117d8f945d9decee353fb4ee79c",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean_iota_smoke/diagnostics/iota/raw_top100_train.tsv",
+   "size": 38861,
+   "sha256": "63f75456b57c6fafbcda4ac901bdbdf883e9f8b4523a4631296dc54fbf525489",
+   "git_blob": "47770588159f740545392a2bbf855e86210cb8a4",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean_iota_smoke/retrieval_summary.json",
+   "size": 1123,
+   "sha256": "158ea5477a991d3cd61a499dfffb8bb227d2ed89708ede377db837d975231493",
+   "git_blob": "9b019326d5e8cab73f59207c7041c37a4c0e1584",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean_iota_smoke/score/per_domain_dev.csv",
+   "size": 68,
+   "sha256": "3440feab135512399e52129513141cabd81066af0856fc0615c493e0f6c5b331",
+   "git_blob": "853f676fd7dd11422bd9da38ad75e4df5e299347",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean_iota_smoke/score/per_domain_train.csv",
+   "size": 70,
+   "sha256": "3e72f51c7f2770d31f9306bc54f7cbd961e12b7b19b2ccbafe88dd1b1f890cb5",
+   "git_blob": "d811cc0c812972d96f18c80a042e10f9b10b74bd",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean_iota_smoke/score/per_query_dev.csv",
+   "size": 197,
+   "sha256": "05a1e1087b7f5b8099b30c03eebb8bb2bc633a6a75fec3170c4c2de5b3350a89",
+   "git_blob": "e82acff978bb91963594fdf4f2e47f01045d0696",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean_iota_smoke/score/per_query_train.csv",
+   "size": 335,
+   "sha256": "d2b4dfdd1e81bc2213f9023a4967094c2d78df51c497fb50efddcc2a6c07af79",
+   "git_blob": "35efafe0348a540f55aa8999733c2d0c38308a0c",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean_iota_smoke/score/score_summary.json",
+   "size": 616,
+   "sha256": "1aa494262f50b800fb43e729a62f1da7bba60ed5a3eb75c57ff2fdd76061413f",
+   "git_blob": "4900b7dd7ae83470446bc800652415b24653cca0",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean_iota_smoke/trec/iota/run_1a_dev.trec",
+   "size": 24490,
+   "sha256": "39e3a710e1a47d66f47f93656927a22517afa5bba480c3eaffea1d741e3340e9",
+   "git_blob": "66ca4bcb388e6f7d37c386409580233fc78482a2",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "results/20261205_memberB_glove100_mean_iota_smoke/trec/iota/run_1a_train.trec",
+   "size": 57005,
+   "sha256": "53ff2384aac316ff1910801f9e389a74b5cd239e2754d188fefa5d0d4644a6f0",
+   "git_blob": "ec56904bf2af9f6b5e20f344c5738e4d3244816b",
+   "binary": false,
+   "category": "trec_run"
+  },
+  {
+   "path": "showcase.html",
+   "size": 1781638,
+   "sha256": "7d720155e6f159524ab925a728884e3d109e53d96125b3a4449b5c25060952a1",
+   "git_blob": "790bd3d9cc98bba41379efc1a016ebc6e0f8471c",
+   "binary": false,
+   "category": "other"
+  },
+  {
+   "path": "方法手册.md",
+   "size": 9906,
+   "sha256": "85d4ecb51e63ab2cc7161bdb25863d109cfea057abf14748900612055182fee7",
+   "git_blob": "754280bba6a76fb8b1c2f7acbf09eb3900c9300b",
+   "binary": false,
+   "category": "doc"
+  },
+  {
+   "path": "组员阅读/README.md",
+   "size": 3659,
+   "sha256": "a2a96a0f7c63af811ccc4b697a93e2b6900c232541177b9b94cdeef6b6617455",
+   "git_blob": "2f6bae305947a90af08b6966b57a53df0a0d02d8",
+   "binary": false,
+   "category": "doc"
+  },
+  {
+   "path": "组员阅读/论文复现/README.md",
+   "size": 1734,
+   "sha256": "278e67b563b83ead2d5df3c45a506b5111bc668787a96e29ddf29bfa1580242b",
+   "git_blob": "819167f69e88bff40220b75e1ead817c492096eb",
+   "binary": false,
+   "category": "doc"
+  },
+  {
+   "path": "组员阅读/论文复现/基线复现报告.pdf",
+   "size": 285677,
+   "sha256": "548d88479db3ef48cd48df725cb797a52c89e9f60f73851a3f89b65052ff41ea",
+   "git_blob": "98b62c1ed39b44b22dd274a0dae56050abf37f51",
+   "binary": true,
+   "category": "other"
+  },
+  {
+   "path": "组员阅读/论文复现/实验登记模板.json",
+   "size": 1751,
+   "sha256": "73b4638fff91aecc580d19d04a4ff8a20f762e4133128c4632a854568a48eaa2",
+   "git_blob": "6e7d68a10fee70058d55d40be7861060c2d9e225",
+   "binary": false,
+   "category": "metadata"
+  },
+  {
+   "path": "组员阅读/论文复现/方法报告模板.md",
+   "size": 2037,
+   "sha256": "faf43501ff43e3910df4a0009089affa824adff193a3b92b997a72d600f3a57f",
+   "git_blob": "072f617c8f276f651ea1e624dd2b05f6deb53eb2",
+   "binary": false,
+   "category": "doc"
+  }
+ ]
+}

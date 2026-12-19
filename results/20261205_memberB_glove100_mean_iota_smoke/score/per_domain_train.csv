@@ -1,0 +1,2 @@
+domain,split,queries,macro_ndcg@10
+iota,train,7,0.06631563531956895

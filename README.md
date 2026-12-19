@@ -3,8 +3,9 @@
 小组用于 **记录与保存实验数据、保证可复现** 的 GitHub 仓库，服务于 NLP 课程大项目：参加 **SemEval-2027 Task 1 RETECO（Reasoning-Oriented Retrieval，推理导向检索）**，主攻 **Track 1a 时序检索**。
 
 - 仓库地址：https://github.com/runlin1113/OpenNLP
-- 任务指标：nDCG@10（pytrec_eval，13 领域宏平均）；官方 BM25 基线 dev = 0.0967
+- 任务指标：nDCG@10（pytrec_eval，13 领域宏平均）；官方 BM25 基线（v1.1，团队 rank 口径）train = 0.10753829133663956、dev = 0.11467358125694496；官方原 score 口径 dev = 0.11468797869137413（勿混用）。旧值 0.0967 属 v1.0，不能作为 v1.1 基线
 - 评测期：2027-01-10 ~ 2027-01-31（仅 21 天）
+- 集成分支（供 review，**未合并 main**）：`integration/pr2-pr3`，纳入 PR #2 与已关闭的 PR #3；证据、冲突处理与复跑命令见 [`integration/README.md`](integration/README.md)
 
 ---
 
@@ -12,7 +13,7 @@
 
 | 分组 | 人数 | 核心交付 | 验收线 | 计划板 ID |
 |---|---|---|---|---|
-| 基线复现组 | 1 | 评测流水线（pytrec_eval, 13 领域宏平均）+ BM25 基线复现 + 数据统计表 | dev nDCG@10 与官方 0.0967 误差 ≤ 0.01 | `rkv89x` |
+| 基线复现组 | 1 | 评测流水线（pytrec_eval, 13 领域宏平均）+ BM25 基线复现 + 数据统计表 | dev nDCG@10 与 v1.1 团队 rank 口径 0.11467358125694496 误差 ≤ 0.01 | `rkv89x` |
 | 顶会复现组 | 2 | MRAG 复现 + ReasonIR 跑通 + ≥6 篇笔记 + 复现对比表 | 各出 1 个 dev 可复现数字，对齐基线流水线 | `r5fjUn` |
 | 课内方法组 | 2 | 课内方法盘点表 + 从零 BM25 + 词向量检索对照 | 从零 BM25 与库实现误差 ≤ 0.01 | `rvB4KG` |
 
@@ -33,6 +34,7 @@ OpenNLP/
 ├── reproduce/         # 顶会复现组：MRAG / ReasonIR / 笔记 / 对比表
 ├── inclass/           # 课内方法组：从零 BM25 / 词向量检索
 ├── results/           # 各方法 run 文件与 nDCG@10 评分结果
+├── integration/       # PR #2 + PR #3 集成证据 / 官方 scorer / 复核脚本
 └── requirements.txt   # 统一依赖
 ```
 

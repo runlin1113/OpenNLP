@@ -1,0 +1,6 @@
+demo_economics_1	0	economics/gold_2008_a.txt	1
+demo_economics_1	0	economics/gold_2008_b.txt	1
+demo_economics_2	0	economics/gold_2008_a.txt	1
+demo_economics_2	0	economics/gold_2008_b.txt	1
+demo_economics_3	0	economics/gold_2008_a.txt	1
+demo_economics_3	0	economics/gold_2008_b.txt	1

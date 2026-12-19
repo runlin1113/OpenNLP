@@ -1,0 +1,92 @@
+{
+  "note": "用 SemEval 官方 starter_kit/score_runs.py 对本项目 run 重评分；与本地 score.py 逐位一致",
+  "official_scorer_source": "https://github.com/DataScienceUIBK/RETECO/blob/main/starter_kit/score_runs.py",
+  "subtrack": "1a",
+  "macro_policy": "域内query平均后13域等权",
+  "results": {
+    "mean": {
+      "train": {
+        "official_scorer": 0.06699524647736742,
+        "local_score_py": 0.06699524647736742,
+        "match": true,
+        "per_domain": {
+          "bitcoin": 0.03571405372941927,
+          "cardano": 0.055287847447319655,
+          "economics": 0.06978209763135816,
+          "genealogy": 0.07233137887090102,
+          "history": 0.06920795050768211,
+          "hsm": 0.05124828746492543,
+          "iota": 0.06631563531956895,
+          "law": 0.13085648062520452,
+          "monero": 0.019618719467303914,
+          "politics": 0.1735954346023286,
+          "quant": 0.012427259150075748,
+          "travel": 0.01608872802726698,
+          "workplace": 0.09846433136242214
+        }
+      },
+      "dev": {
+        "official_scorer": 0.07019458164682645,
+        "local_score_py": 0.07019458164682645,
+        "match": true,
+        "per_domain": {
+          "bitcoin": 0.060515102249419465,
+          "cardano": 0.06072392242536925,
+          "economics": 0.04934006442262437,
+          "genealogy": 0.07898949861211826,
+          "history": 0.09654329666046672,
+          "hsm": 0.057356703573841886,
+          "iota": 0.23193400232363462,
+          "law": 0.0,
+          "monero": 0.0,
+          "politics": 0.16852684790059846,
+          "quant": 0.0,
+          "travel": 0.017855645289178646,
+          "workplace": 0.09074447795149208
+        }
+      }
+    },
+    "idf_weighted": {
+      "train": {
+        "official_scorer": 0.06067685955544074,
+        "local_score_py": 0.06067685955544074,
+        "match": true,
+        "per_domain": {
+          "bitcoin": 0.04233534569061121,
+          "cardano": 0.040652558286117024,
+          "economics": 0.05095167007199081,
+          "genealogy": 0.06033276337155695,
+          "history": 0.05257910930362405,
+          "hsm": 0.05532087512243225,
+          "iota": 0.0869049865047903,
+          "law": 0.098018341315948,
+          "monero": 0.01911099039807277,
+          "politics": 0.17335076828124488,
+          "quant": 0.0057940074796156505,
+          "travel": 0.014874603670799694,
+          "workplace": 0.08857315472392602
+        }
+      },
+      "dev": {
+        "official_scorer": 0.057975918688703124,
+        "local_score_py": 0.057975918688703124,
+        "match": true,
+        "per_domain": {
+          "bitcoin": 0.04956870956095852,
+          "cardano": 0.06061527358208824,
+          "economics": 0.040793695233429635,
+          "genealogy": 0.0972112530074193,
+          "history": 0.06971478672869606,
+          "hsm": 0.04945674092778112,
+          "iota": 0.15777373258330432,
+          "law": 0.0,
+          "monero": 0.007435103834727841,
+          "politics": 0.14840097730571644,
+          "quant": 0.0,
+          "travel": 0.009869397032195507,
+          "workplace": 0.0628472731568236
+        }
+      }
+    }
+  }
+}

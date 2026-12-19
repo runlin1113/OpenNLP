@@ -1,0 +1,34 @@
+{
+  "method": "memberB_glove100_mean",
+  "data_root": "/root/.codebuddy/artifact/2f8a7d30-9c21-4f0b-1d5b-c83e387a4000/data/reteco",
+  "glove": "/root/.codebuddy/artifact/2f8a7d30-9c21-4f0b-1d5b-c83e387a4000/models/glove100/glove.6B.100d.txt.gz",
+  "dim": 100,
+  "pooling": "mean",
+  "similarity": "cosine",
+  "topk": 100,
+  "tie_break": "stable original corpus order",
+  "run_score": "rank-derived strictly decreasing integer",
+  "preprocessing": "html_unescape+strip_tags+lowercase+[a-z0-9]+ + fixed NLTK English stopwords; no stemming; no temporal features",
+  "stopwords_sha256": "f6d005956f407dbc6ea32e5ff0c7e8e6f71488d3239b9023efdc7fc139d6375b",
+  "deterministic": true,
+  "seed": 0,
+  "domains": {
+    "iota": {
+      "documents": 9680,
+      "token_count_after_preprocessing": 2877083,
+      "oov_token_count": 368093,
+      "oov_token_rate": 0.12793965276636093,
+      "zero_vector_documents": 1,
+      "splits": {
+        "train": {
+          "queries": 7
+        },
+        "dev": {
+          "queries": 3
+        }
+      },
+      "wall_seconds": 2.722928285598755
+    }
+  },
+  "wall_seconds": 8.000795841217041
+}
