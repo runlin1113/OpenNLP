@@ -1,0 +1,17 @@
+# Local data, indexes, and experimental runs are reproducible but not source files.
+/data/raw/
+/data/cache/
+/results/
+/logs/
+/third_party/
+/.venv*/
+/.local/
+/.pytest-tmp*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local handoff archives and LaTeX intermediates; keep paper sources and final PDF.
+/handoff/packages/
+/paper/build/
+/paper/preview/

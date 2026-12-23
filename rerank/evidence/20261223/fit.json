@@ -1,0 +1,25 @@
+{
+  "seconds": 6.508100100036245,
+  "queries": 863,
+  "hits": 2082,
+  "relevant": 3117,
+  "no_hit": 86,
+  "version": "4.7.0",
+  "config": {
+    "groups": [
+      "dense",
+      "ce",
+      "lexical",
+      "form",
+      "peers",
+      "reuse"
+    ],
+    "rounds": 160,
+    "seeds": [
+      20261223,
+      20261224,
+      20261225
+    ],
+    "cv": 0.32577747851508054
+  }
+}
