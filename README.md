@@ -14,6 +14,8 @@
 
 先读[四人任务书与交接标准](docs/MAIN_SYSTEM_TEAM_PLAN.md)和[主系统运行指南](rerank/QUICKSTART.md)。A 管版本及参赛，B 管召回和推理，C 做公平对照，D 独立评分与执笔。
 
+每位成员的独立任务文档见[四人详细文档索引](docs/member_guides/README.md)。
+
 ### 历史复现分组（已结束）
 
 | 分组 | 人数 | 核心交付 | 验收线 | 计划板 ID |
