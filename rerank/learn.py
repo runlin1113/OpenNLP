@@ -4,10 +4,10 @@ import hashlib
 import json
 import numpy as np
 import lightgbm as lgb
-from .inputs import OUT, TRACK, DOMAINS, RESULTS
+from .inputs import OUT, TRACK, DOMAINS, ROOT
 from .features import z
 
-SPLITS = RESULTS/'20261219_temporal_incremental_runlin/audit/split_manifest.csv'
+SPLITS = ROOT/'rerank/evidence/20261223/split_manifest.csv'
 GROUPS = dict(dense='base similarity rank', ce='neural logit', lexical='bm title coverage rare phrase',
               form='length relative_length question personal',
               peers='nearest close3 density support best_peer', dates='year_match',

@@ -1,6 +1,7 @@
 param(
     [string]$Split = 'dev',
-    [string]$Python = 'D:\Python311\python.exe',
+    [string]$Python = 'python',
+    [string]$FeaturePython = '.\.venv312\Scripts\python.exe',
     [string]$NeuralPython = '.\results\20261220_parallel_runlin\track_R_reranker\env\Scripts\python.exe',
     [string]$Runs,
     [string]$Data = 'data/raw/reteco_v1.1/track1_tempo',
@@ -30,7 +31,7 @@ try {
         & $NeuralPython -m rerank.neural $Split
         if ($LASTEXITCODE) { throw 'MiniLM inference failed' }
     }
-    & .\.venv312\Scripts\python.exe -m rerank.features $Split
+    & $FeaturePython -m rerank.features $Split
     if ($LASTEXITCODE) { throw 'Feature extraction failed' }
     & $Python -m rerank.system infer $Split
     if ($LASTEXITCODE) { throw 'Ranking failed' }

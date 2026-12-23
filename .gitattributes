@@ -1,0 +1,3 @@
+baseline/vendor/score_runs.py text eol=lf
+rerank/release/* text eol=lf
+rerank/evidence/20261223/split_manifest.csv text eol=crlf

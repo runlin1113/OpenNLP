@@ -12,3 +12,5 @@ This directory contains small, versioned evidence files for the 2026-12-23 Main 
 - `SHA256SUMS.txt` records hashes for the full local experiment artifacts.
 
 The release report separates internal validation, official dev, and hidden test. No hidden-test score is included in this release.
+
+`split_manifest.csv` is the original 863/348 assignment (IDs only). `cv.csv` and `selection.csv` record the two selection rounds. The two `*_queries.csv` extracts contain only IDs and derived statistics for selected comparisons. They omit raw text and relevance files. `SHA256SUMS.txt` describes the historical experiment, including original full tables and local scripts. Do not compare the shortened CSV files or later revisions of the scripts to that snapshot. For the current tracked sources use Git's commit ID.

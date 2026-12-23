@@ -1,6 +1,4 @@
-# Main reranker environment
-# Python 3.11 is used for LightGBM model training and release inference.
-# Python 3.12 environment is used for numpy/scipy and the pinned scorer.
+# CPU model and clean checkout tests (Python 3.11)
 lightgbm==4.7.0
-numpy>=2.0
-scipy>=1.14
+numpy==2.3.5
+scipy==1.17.1

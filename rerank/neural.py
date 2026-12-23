@@ -1,5 +1,6 @@
 """Reproduce the frozen MiniLM scores for a new split, offline."""
 import gzip
+import os
 import json
 import sys
 import time
@@ -11,7 +12,7 @@ from .inputs import R, OUT, DOMAINS, inputs
 def run(split):
     start = time.perf_counter()
     torch.manual_seed(20261221)
-    snapshot = R / 'model_snapshot'
+    snapshot = os.environ.get('RETECO_MINILM') or R / 'model_snapshot'
     device = 'cuda' if torch.cuda.is_available() else 'cpu'
     tok = AutoTokenizer.from_pretrained(snapshot, local_files_only=True)
     model = AutoModelForSequenceClassification.from_pretrained(snapshot, local_files_only=True).to(device).eval()

@@ -25,6 +25,7 @@ class FeatureTests(unittest.TestCase):
         self.assertGreater(support(docs,set(),np.zeros(3))['nearest'].max(),0)
 
 
+@unittest.skipUnless((OUT/'official/metrics_dev.json').exists(), 'requires original experiment and replay archives')
 class AcceptanceTests(unittest.TestCase):
     def test_replay(self):
         n = 0
