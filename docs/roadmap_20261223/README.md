@@ -11,15 +11,15 @@
 | 目标 | 已有证据 | 还差什么才算完成 |
 |---|---|---|
 | 竞赛有效提交 | 既有 ReasonIR 排名通过复核，重排器已在本机独立重放 | 队伍状态、可用的首阶段检索环境、无标签全链路演练、正式 test 文件和平台有效回执。成绩以官方回传为准 |
-| SemEval 系统论文 | 有方法说明、消融、逐题统计和正反案例。[现有 TeX](../../paper/main.tex) 仍围绕 BM25 复现 | 新英文稿、提交版本及资源说明、可重建图表、限制与责任说明、正式征稿检查和投稿凭证。课程报告可先使用开发集版 |
+| SemEval 系统论文 | 有方法说明、消融、逐题统计和正反案例。现有 TeX（本地 `paper/main.tex`） 仍围绕 BM25 复现 | 新英文稿、提交版本及资源说明、可重建图表、限制与责任说明、正式征稿检查和投稿凭证。课程报告可先使用开发集版 |
 | 独立研究论文 | 同池受控实验支持候选关系的作用，已有跨域压力测试 | 相关工作差异、同预算强对照、排除数据捷径、独立验证。若与系统论文分开发表，先核对目标场所对扩展稿、重复发表和并行投稿的政策，明确新增贡献 |
 
 ### 当前系统及其边界
 
 - **离线训练**　RETECO v1.1 的 1,211 条训练查询划为 863 条 train_fit 和 348 条 train_val。仅在前者按查询分域五折选型并拟合，后者是内部验证。旧 Q/R 内部结果保留原标签。下表的 R3 dev 来自后续按原配方重跑。
 - **在线推理**　域内官方语料 → ReasonIR q512/d512 前 100 → MiniLM 与词汇、文体等 14 项基础特征 → 5 项去查询词余弦联系、4 项方向性四词串覆盖 → 三个 LightGBM LambdaRank 模型原分平均 → 保持候选集合，按最终顺序写严格递减分数。NoContext 保留列表标准化和局部 BM25，仅去掉九项显式文档间关系。
-- **工程缺口**　[当前入口](../../rerank/run.ps1)从已有候选开始。[首阶段验收](../../handoff/reviews/20261212_ReasonIR补交验收.md)覆盖保存的排序和评分。验收快照中 `retrieve_resumable.py` 第 51 行固定了分片组合，第 422–424 行读取 qrels 做哈希。它未将标签送进打分器，但直接套用仍可能因缺文件失败。当前三套 Python 环境、历史目录和 GPU 资源也需要在第二台机器上核对。
-- **证据管理**　[实验索引](../../handoff/EXPERIMENT_INDEX.md)需接入新系统。本地存在 `rerank/` 和轻量 ZIP，不代表远端已收录。建议数据流分成可版本化的代码、配置和小表，本地或受控存储的缓存与完整 run，以及单独保管的报名凭据和测试包。
+- **工程缺口**　[当前入口](../../rerank/run.ps1)从已有候选开始。首阶段验收（本地 `handoff/reviews/20261212_ReasonIR补交验收.md`）覆盖保存的排序和评分。验收快照中 `retrieve_resumable.py` 第 51 行固定了分片组合，第 422–424 行读取 qrels 做哈希。它未将标签送进打分器，但直接套用仍可能因缺文件失败。当前三套 Python 环境、历史目录和 GPU 资源也需要在第二台机器上核对。
+- **证据管理**　实验索引（本地 `handoff/EXPERIMENT_INDEX.md`）需接入新系统。本地存在 `rerank/` 和轻量 ZIP，不代表远端已收录。建议数据流分成可版本化的代码、配置和小表，本地或受控存储的缓存与完整 run，以及单独保管的报名凭据和测试包。
 
 | 方法 | 内部 train_val，348 题 | 官方 dev，519 题 | 解释 |
 |---|---:|---:|---|
@@ -34,7 +34,7 @@
 
 ### 下一步实验的依据
 
-本次按[逐题成绩](../../results/20261223_system/dev_queries.csv)重新计数，先用 `pool_hits` 判定前百覆盖，再用 Main 的 nDCG@10 是否大于零判定前十命中。以下是题数，不按领域加权。
+本次按[逐题成绩](../../rerank/evidence/20261223/dev_queries.csv)重新计数，先用 `pool_hits` 判定前百覆盖，再用 Main 的 nDCG@10 是否大于零判定前十命中。以下是题数，不按领域加权。
 
 | dev 互斥分组 | 题数 | 交给谁，检查什么 |
 |---|---:|---|
@@ -59,7 +59,7 @@
 | 1 月 10 日起 | C7–C9 在实际开放后尽早有效提交，保留修复时间。C10 等待公布 | 若只有一次机会，先双人本地验包，按真实截止与时区倒排 |
 | 征稿与出分后 | P10/P11 按通知投稿修订，X1–X6 按主张决定是否继续 | 如只收到一个总分，只能报告该系统该次正式成绩 |
 
-建议沿用五人规模。统筹负责规则、投稿和最终版本，检索与排序两人负责模型链路，评测与分析两人负责复核和实验解释。表中为牵头角色，姓名和实际可用时间待组内落实。统计复核人与模型选择负责人分开。
+本文件记录早期工作包。当前按[四人任务书](../MAIN_SYSTEM_TEAM_PLAN.md)执行，原统筹对应 A，检索对应 B，排序与对照对应 C，评测与论文对应 D。分析由 C、D 按任务书分担。
 
 ## 三、逐项任务和验收
 
@@ -158,4 +158,4 @@
 
 - [参与说明与系统报告清单](https://datascienceuibk.github.io/RETECO/participate.html) · [赛题日程](https://datascienceuibk.github.io/RETECO/timeline.html) · [官方评测规则](https://datascienceuibk.github.io/RETECO/evaluation.html) · [数据与许可](https://huggingface.co/datasets/DataScience-UIBK/RETECO-SemEval2027)。提交排序按 score 解释，缺题计零。当前 100 篇是本系统的固定输入约定，最终提交封装和深度服从正式平台。
 - [ACL Rolling Review 审稿表](https://aclrollingreview.org/reviewform)用于组织严谨性、意义、复现性与局限检查。具体期刊、会议或 SemEval 的投稿门槛须分别核对。这里的优先级和增补实验是组内建议。
-- [已有文献定位与原始文献入口](../../rerank/REFERENCES.md) · [选型协议](../../rerank/protocol.md) · [dev 配对结果](../../results/20261223_system/dev_pairs.csv) · [逐域结果](../../results/20261223_system/dev_domains.csv) · [标注包说明](../../annotation_delivery/README.md)。指向 results 的链接依赖本地实验目录。
+- [已有文献定位与原始文献入口](../../rerank/REFERENCES.md) · [选型协议](../../rerank/protocol.md) · [dev 配对结果](../../rerank/evidence/20261223/dev_pairs.csv) · [逐域结果](../../rerank/evidence/20261223/dev_domains.csv) · 标注包说明（本地 `annotation_delivery/README.md`）。指向 results 的链接依赖本地实验目录。

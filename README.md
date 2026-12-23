@@ -2,7 +2,7 @@
 
 小组用于 **记录与保存实验数据、保证可复现** 的 GitHub 仓库，服务于 NLP 课程大项目：参加 **SemEval-2027 Task 1 RETECO（Reasoning-Oriented Retrieval，推理导向检索）**，主攻 **Track 1a 时序检索**。
 
-**12 月 23 日本地主系统** 已完成候选间文本关系监督重排实验，官方 dev 宏平均 nDCG@10 为 0.411301。见[方法与实测报告](rerank/README.md)及[文献依据与证据边界](rerank/REFERENCES.md)。主系统代码、发布模型、轻量证据和四人任务书已纳入本发布分支。完整实验缓存与原始语料仍保存在本地 `results/20261223_system/`，不上传公开仓库。
+**12 月 23 日主系统** 已完成候选间文本关系监督重排实验，官方 dev 宏平均 nDCG@10 为 0.411301。见[方法与实测报告](rerank/README.md)及[文献依据与证据边界](rerank/REFERENCES.md)。主系统代码、发布模型、轻量证据和四人任务书已纳入本发布分支。完整实验缓存与原始语料仍保存在本地 `results/20261223_system/`，不上传公开仓库。
 
 - 仓库地址：https://github.com/runlin1113/OpenNLP
 - 任务指标：nDCG@10（pytrec_eval，13 领域宏平均）；v1.1 官方 BM25 train/dev = 0.1075/0.1147
@@ -10,7 +10,11 @@
 
 ---
 
-## 一、小组任务（三路并行，5 人 / 1+2+2）
+## 一、当前四人分工
+
+先读[四人任务书与交接标准](docs/MAIN_SYSTEM_TEAM_PLAN.md)和[主系统运行指南](rerank/QUICKSTART.md)。A 管版本及参赛，B 管召回和推理，C 做公平对照，D 独立评分与执笔。
+
+### 历史复现分组（已结束）
 
 | 分组 | 人数 | 核心交付 | 验收线 | 计划板 ID |
 |---|---|---|---|---|
@@ -37,8 +41,6 @@ OpenNLP/
 ├── requirements-baseline.txt       # 基线直接依赖
 └── requirements-baseline.lock.txt  # 本机完整版本锁；按准备脚本安装
 ```
-
-`reproduce/`、`inclass/` 与论文源文件目录由后续对应成员建立；本次不预填其实现或成果。基线小体积证据在 `baseline/reports/20261122/`，使用说明见 [baseline/README_usage.md](baseline/README_usage.md)。
 
 > 每个子组**只在自己的目录内工作**，互不触碰他人目录，从根上避免覆盖。
 
@@ -73,24 +75,8 @@ OpenNLP/
 
 ---
 
-## 六、如何复现（速览）
+## 六、主系统复现
 
-```powershell
-# 从仓库根目录运行，使用已准备好的 D 盘环境
-.\.venv312\Scripts\python.exe -m baseline.data_check --data data/raw/reteco_v1.1 --out data/metadata/reteco_v11
-.\.venv312\Scripts\python.exe -m baseline.run_bm25 --data data/raw/reteco_v1.1 --out results/my_iota_replay --splits train dev --domains iota --mode track1a
-.\.venv312\Scripts\python.exe -m baseline.score --data data/raw/reteco_v1.1 --runs results/my_iota_replay/track1_tempo --split dev --domains iota --out results/my_iota_replay/team_score
-```
+从[克隆与运行指南](rerank/QUICKSTART.md)开始。无原始数据时可做特征、模型与指标表自检。正式重排另需赛题语料、ReasonIR 候选及 MiniLM。完整历史实验目录单独保管。
 
-**本地工程记录**：见 [基线复现说明](baseline/REPRODUCTION.md)。官方参考数字与实际运行结果分别记录；所有命令从仓库根目录、激活本地虚拟环境后执行。主系统发布文件见 [`rerank/`](rerank/)，四人分工见 [`docs/MAIN_SYSTEM_TEAM_PLAN.md`](docs/MAIN_SYSTEM_TEAM_PLAN.md)。
-
-公共 `baseline.score` 使用仓库内 SHA-256 固定的 RETECO 官方 scorer；官方 score 排序结果用于主比较，文件 rank 口径只作交叉核对。
-
-**实际结果入口**：[实测结果与资源](baseline/reports/20261122/RESULTS.md)、[论文交接材料](baseline/PAPER_HANDOFF.md)。完整正式实验保存在 `results/20261122_bm25_v11_final/`。
-
-
-**成员接入**：[公共交接入口](handoff/README.md)、[课内组任务单](handoff/INCLASS.md)、[前沿组任务单](handoff/FRONTIER.md)。本地压缩包、候选、统一评分示例与交回模板均从此进入。
-
-**实验索引与复现口径**：[实验索引](handoff/EXPERIMENT_INDEX.md) 汇总主表数字、run/config/代码与数据身份、评分核验和未完成边界；机器可读登记表为 [`handoff/experiment_index.json`](handoff/experiment_index.json)。官方 BM25 v1.1 train/dev 为 **0.107538/0.114688**；文件 rank 的 dev 交叉核对值 **0.114674**，仅供核对。索引会标注 `results/`、`.local/` 及相邻目录中的本地证据，避免将其误认为已进入 GitHub 克隆包。
-
-**论文 PDF**：[RETECO 官方 BM25 复现报告](paper/RETECO_BM25_Reproduction_20261124.pdf)，采用中文 ACL 双栏 preprint；[源码与重建说明](paper/README.md)。当前报告覆盖已完成基线，其他方法及最终研究结论由后续真实实验补齐。
+[模型索引](rerank/release/index.json) · [消融与配对统计](rerank/evidence/20261223/) · [选型协议](rerank/protocol.md) · [历史路线图](docs/roadmap_20261223/README.md)
