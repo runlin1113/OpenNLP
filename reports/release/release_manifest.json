@@ -1,0 +1,99 @@
+{
+  "release_branch": "feat/main-reranker-release-20261223",
+  "git_commit": "75a3b39b4912be525b4bb0ff02a1133e78239518",
+  "status": "development",
+  "track": "RETECO Track 1a",
+  "data_version": "RETECO v1.1",
+  "data_revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
+  "historical_hash_manifest": "rerank/evidence/20261223/SHA256SUMS.txt",
+  "data_files_verification": "pending",
+  "candidate_source": "ReasonIR q512/d512 top100",
+  "candidate_commit": "5fb710288e24951f399ef7b86dc344110faf3131",
+  "minilm": {
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "local_snapshot_verification": "pending"
+  },
+  "reranker": "Main",
+  "algorithm": "LightGBM LambdaRank",
+  "training_split": "train_fit 863 queries",
+  "rounds": 160,
+  "seeds": [
+    20261223,
+    20261224,
+    20261225
+  ],
+  "feature_groups": [
+    "dense",
+    "ce",
+    "lexical",
+    "form",
+    "peers",
+    "reuse"
+  ],
+  "feature_names": [
+    "base",
+    "similarity",
+    "rank",
+    "neural",
+    "logit",
+    "bm",
+    "title",
+    "coverage",
+    "rare",
+    "phrase",
+    "length",
+    "relative_length",
+    "question",
+    "personal",
+    "nearest",
+    "close3",
+    "density",
+    "support",
+    "best_peer",
+    "contained",
+    "contains",
+    "copies",
+    "overlap"
+  ],
+  "model_files": [
+    {
+      "path": "rerank/release/Main_20261223.txt",
+      "sha256": "a62cc65b30bf60b9df97c26d5c9cc1ad01f920b7e54df9ca95b85ce4392195af",
+      "num_trees": 160
+    },
+    {
+      "path": "rerank/release/Main_20261224.txt",
+      "sha256": "765f7a2909b8d32c0a367b08d0b98f2beb0c57893f7cfc58029937f762c995a3",
+      "num_trees": 160
+    },
+    {
+      "path": "rerank/release/Main_20261225.txt",
+      "sha256": "4667544b843661c2ca2f8d1a86eec1446449dffb51c58b7ced18202f7d73d995",
+      "num_trees": 160
+    }
+  ],
+  "model_index_sha256": "002d632d7bff95e7a00c6672c252b204e1fcf7955be56825ffeacfe14ff62ec2",
+  "selected_config_sha256": "cdc9abe81f80915abe41c3238601a83fe63ee196d82574d82845faf6b05c87fe",
+  "scorer_path": "baseline/vendor/score_runs.py",
+  "scorer_sha256": "30d8c28e9fd1377011c3b886c1faefc409c8cfc07db8b39d81eb5f8291671e54",
+  "validation_environment": {
+    "system": "Linux",
+    "architecture": "aarch64",
+    "python": "3.12.3",
+    "lightgbm": "4.7.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.1"
+  },
+  "development_results": {
+    "metric": "13-domain macro nDCG@10",
+    "queries": 519,
+    "scores": {
+      "Source": 0.2996116854069724,
+      "R3": 0.3251953942741667,
+      "NoContext": 0.33437706255051974,
+      "Main": 0.4113007062372993
+    }
+  },
+  "hidden_test_result": null
+}
