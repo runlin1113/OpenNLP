@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Official dev results (RETECO v1.1, 519 queries, 13 domains). nDCG@10, MRR@100 and Recall@100 are equal-weight means of domain query means; the last column counts queries with at least one labeled positive in the top 10. The first five rows retrieve from the full corpus; the remaining rows rerank the same frozen ReasonIR q512/d512 top-100 candidates.}
+\label{tab:main}
+\begin{tabular}{lrrrr}
+\toprule
+System & nDCG@10 & MRR@100 & Recall@100 & Top-10 hit queries \\
+\midrule
+\multicolumn{5}{l}{\emph{Full-corpus retrieval}} \\
+Official BM25 & 0.114688 & 0.154005 & 0.404267 & 137 \\
+In-class BM25 (merged) & 0.168971 & 0.217474 & 0.461858 & 186 \\
+In-class GloVe (merged) & 0.069923 & 0.100389 & 0.231747 & 113 \\
+ReasonIR original submission & 0.300347 & 0.348718 & 0.735122 & 335 \\
+ReasonIR q512/d512 source ranking & 0.299612 & 0.345712 & 0.735209 & 335 \\
+\midrule
+\multicolumn{5}{l}{\emph{Fixed-pool reranking (same 100 candidates)}} \\
+B1 (old BM25 weight 0.4) & 0.316136 & 0.369960 & 0.735209 & 344 \\
+R1 (old BM25 weight 0.8) & 0.320370 & 0.380282 & 0.735209 & 346 \\
+R2 (MiniLM only) & 0.259012 & 0.321753 & 0.735209 & 319 \\
+R3 (fixed-weight fusion) & 0.325195 & 0.378226 & 0.735209 & 350 \\
+Fixed fusion, single-query BM25 & 0.329876 & 0.390372 & 0.735209 & 352 \\
+\textbf{Main (ours)} & \textbf{0.411301} & \textbf{0.488403} & \textbf{0.735209} & \textbf{395} \\
+\bottomrule
+\end{tabular}
+\end{table}

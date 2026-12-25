@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Query-level error analysis under Main on official dev ($n=519$). The relation over-demotion row is a query-level proxy: document-level duplicate audits require the full runs, which are not part of the public evidence.}
+\label{tab:errors}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{8.7cm}rr}
+\toprule
+Category & Operational definition & Queries & Share \\
+\midrule
+recall failure & Top-100 contains no labeled positive (pool\_hits == 0) & 45 & 8.7\% \\
+ranking failure & Top-100 has a labeled positive but top-10 has none (pool\_hits $>$ 0 and Main == 0) & 79 & 15.2\% \\
+ranking success & Top-10 contains at least one labeled positive (Main $>$ 0) & 395 & 76.1\% \\
+gained top-10 hit & NoContext has no top-10 hit but Main does (NoContext == 0 and Main $>$ 0) & 39 & 7.5\% \\
+relation over-demotion (proxy) & NoContext has a top-10 hit but Main does not (NoContext $>$ 0 and Main == 0) & 9 & 1.7\% \\
+\midrule
+net top-10 hit gain & gained\_hit10 - relation\_over\_demotion\_proxy & 30 & 5.8\% \\
+\bottomrule
+\end{tabular}
+\end{table}

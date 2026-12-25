@@ -1,0 +1,7 @@
+code,category,label_en,definition,count,share_of_queries,note
+recall_fail,召回失败,recall failure,Top-100 contains no labeled positive (pool_hits == 0),45,0.08670520231213873,Cannot be fixed by reranking a fixed pool.
+ranking_fail,排序失败,ranking failure,Top-100 has a labeled positive but top-10 has none (pool_hits > 0 and Main == 0),79,0.15221579961464354,Relevant document is in the pool but ranked below 10.
+ranking_success,排序成功,ranking success,Top-10 contains at least one labeled positive (Main > 0),395,0.7610789980732178,Recall-failure + ranking-failure + ranking-success = 519.
+relation_over_demotion_proxy,关系误降（前十命中丢失代理）,relation over-demotion (proxy),NoContext has a top-10 hit but Main does not (NoContext > 0 and Main == 0),9,0.017341040462427744,"Query-level proxy only; document-level duplicate audit needs full runs, which are not in the public evidence."
+gained_hit10,新增前十命中,gained top-10 hit,NoContext has no top-10 hit but Main does (NoContext == 0 and Main > 0),39,0.07514450867052024,Paired with relation_over_demotion_proxy; net gain is gained minus lost.
+net_hit10_gain,净增前十命中,net top-10 hit gain,gained_hit10 - relation_over_demotion_proxy,30,0.057803468208092484,Must equal hit10(Main) - hit10(NoContext).

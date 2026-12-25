@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Composition of the top-10 positions on official dev ($n=519$ queries, 5190 positions). A document is high-overlap when more than half of its four-token sequences also occur in another candidate of the same query.}
+\label{tab:highoverlap}
+\begin{tabular}{lrrrr}
+\toprule
+System & High-overlap positions & Gold among them & Other gold positives & Total gold positives \\
+\midrule
+R3 & 2070 & 99 & 522 & 621 \\
+NoContext & 1793 & 104 & 569 & 673 \\
+\textbf{Main} & \textbf{488} & \textbf{97} & \textbf{709} & \textbf{806} \\
+\bottomrule
+\end{tabular}
+\end{table}

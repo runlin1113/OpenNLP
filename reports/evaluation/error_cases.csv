@@ -1,0 +1,3 @@
+case_type,selection_rule,domain,qid,pool_hits,Source,R3,NoContext,Main,delta_Main_minus_R3
+positive_gain,"history domain, maximum Main - R3 nDCG@10",history,59309_621,2,0.20438239758848611,0.19342640361727081,0.21840743681816419,1.0,0.8065735963827292
+negative_drop,"history domain, minimum Main - R3 nDCG@10",history,71507_211,3,0.3501483019834802,0.6719882468370725,0.6364391809889587,0.14126697285982898,-0.5307212739772436
