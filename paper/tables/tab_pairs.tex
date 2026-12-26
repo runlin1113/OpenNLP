@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Pre-specified primary comparisons on official dev: Main minus control in nDCG@10 percentage points. Intervals are 95\% paired bootstrap intervals (10{,}000 query-level resamples within each domain, re-averaged over 13 domains); p-values come from 10{,}000 paired sign flips with the +1 correction and Holm adjustment across the three comparisons. Intervals are conditional on the fixed models.}
+\label{tab:pairs}
+\begin{tabular}{lrrrrr}
+\toprule
+Control & $\Delta$ (pp) & 95\% CI (pp) & Domains improved & W / T / L & Holm $p$ \\
+\midrule
+Source & $+11.17$ & $[8.57, 13.83]$ & 13 / 13 & 303 / 135 / 81 & $0.00030$ \\
+R3 & $+8.61$ & $[6.36, 10.90]$ & 12 / 13 & 286 / 148 / 85 & $0.00030$ \\
+NoContext & $+7.69$ & $[5.07, 10.43]$ & 11 / 13 & 247 / 172 / 100 & $0.00030$ \\
+\midrule
+\multicolumn{6}{l}{\footnotesize Leave-one-domain-out range of $\Delta$ (pp): Source $[9.73, 12.08]$; R3 $[7.87, 9.52]$; NoContext $[6.95, 8.50]$} \\
+\bottomrule
+\end{tabular}
+\end{table}

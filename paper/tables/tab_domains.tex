@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Per-domain official dev nDCG@10 and Recall@100. $\Delta$(Main$-$R3) is in percentage points; the macro row is the equal-weight mean of the 13 domain means.}
+\label{tab:domains}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Domain & $n$ & Source & R3 & NoContext & Main & $\Delta$(Main$-$R3) & Recall@100 \\
+\midrule
+bitcoin & 30 & 0.1789 & 0.2229 & 0.2025 & \textbf{0.2871} & $+6.42$ & 0.6961 \\
+cardano & 15 & 0.1517 & 0.1839 & 0.2807 & \textbf{0.2608} & $+7.68$ & 0.6496 \\
+economics & 25 & 0.1923 & 0.2485 & 0.2888 & \textbf{0.3638} & $+11.53$ & 0.6561 \\
+genealogy & 35 & 0.2830 & 0.3081 & 0.2910 & \textbf{0.2853} & $-2.27$ & 0.5871 \\
+history & 240 & 0.3049 & 0.3287 & 0.3963 & \textbf{0.4800} & $+15.13$ & 0.7892 \\
+hsm & 45 & 0.3336 & 0.3430 & 0.3688 & \textbf{0.4107} & $+6.77$ & 0.7244 \\
+iota & 3 & 0.7782 & 0.8261 & 0.7635 & \textbf{0.8407} & $+1.47$ & 1.0000 \\
+law & 11 & 0.4482 & 0.4074 & 0.2959 & \textbf{0.4615} & $+5.41$ & 0.8864 \\
+monero & 19 & 0.2151 & 0.2158 & 0.1893 & \textbf{0.3241} & $+10.83$ & 0.6667 \\
+politics & 45 & 0.3709 & 0.4045 & 0.4130 & \textbf{0.4202} & $+1.57$ & 0.6859 \\
+quant & 10 & 0.2140 & 0.1839 & 0.2108 & \textbf{0.3592} & $+17.54$ & 0.6667 \\
+travel & 30 & 0.2101 & 0.2087 & 0.2237 & \textbf{0.3555} & $+14.67$ & 0.7222 \\
+workplace & 11 & 0.2140 & 0.3460 & 0.4225 & \textbf{0.4979} & $+15.19$ & 0.8273 \\
+\midrule
+\textbf{Macro} & \textbf{519} & \textbf{0.2996} & \textbf{0.3252} & \textbf{0.3344} & \textbf{0.4113} & $\mathbf{+8.61}$ & \textbf{0.7352} \\
+\bottomrule
+\end{tabular}
+\end{table}

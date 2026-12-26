@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Internal validation and official dev nDCG@10 for the fixed-pool models. Learned ablations are retrained with the same seeds, rounds and candidate pool; internal validation and dev are reported separately.}
+\label{tab:ablations}
+\begin{tabular}{lrr}
+\toprule
+Model & Internal train\_val (348) & Official dev (519) \\
+\midrule
+Source ranking (no reranking) & 0.287768 & 0.299612 \\
+R3 (fixed-weight fusion) & 0.318005 & 0.325195 \\
+Core (semantic, neural, lexical) & 0.307105 & 0.318825 \\
+NoContext (no candidate relations) & 0.332698 & 0.334377 \\
+NoPeers (no content links) & 0.371417 & 0.390447 \\
+NoReuse (no directional overlap) & 0.360104 & 0.400743 \\
+NoForm (no length/style) & 0.371689 & 0.401784 \\
+AddYear (with shared-year count) & 0.365908 & 0.409469 \\
+\textbf{Main (full system)} & \textbf{0.370768} & \textbf{0.411301} \\
+\bottomrule
+\end{tabular}
+\end{table}

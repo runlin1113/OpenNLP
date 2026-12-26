@@ -1,0 +1,7 @@
+# Member D evaluation scripts (reports/evaluation/), Python 3.12 (tested on 3.12.7)
+# The release tests (rerank.test_release, rerank.test_system.FeatureTests) use rerank/requirements.txt:
+#   lightgbm==4.7.0, numpy==2.3.5, scipy==1.17.1
+# evaluate.py / bootstrap.py / validate_submission.py / make_tables.py only need the standard library + numpy.
+# plot_results.py additionally needs matplotlib.
+numpy==2.3.5
+matplotlib==3.11.2
