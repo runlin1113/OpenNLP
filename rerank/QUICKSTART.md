@@ -4,10 +4,12 @@
 
 ## 1　无需赛题语料即可检查发布文件
 
+发布测试推荐使用 Python 3.12。已在 Linux ARM64 Python 3.12.3 及 Windows x86_64 Python 3.12.7 环境独立验证通过。原指南使用 Python 3.11，神经推理环境仍按下文配置。
+
 ```powershell
 git clone --single-branch --branch feat/main-reranker-release-20261223 https://github.com/runlin1113/OpenNLP.git OpenNLP-main
 Set-Location OpenNLP-main
-py -3.11 -m venv .venv-rank
+py -3.12 -m venv .venv-rank
 $rank = '.\.venv-rank\Scripts\python.exe'
 & $rank -m pip install -r rerank/requirements.txt
 & $rank -m unittest -v rerank.test_release rerank.test_system.FeatureTests

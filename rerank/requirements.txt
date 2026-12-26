@@ -1,4 +1,4 @@
-# CPU model and clean checkout tests (Python 3.11)
+# CPU model and clean checkout tests (Python 3.12 validated on Linux ARM64 and Windows x86_64)
 lightgbm==4.7.0
 numpy==2.3.5
 scipy==1.17.1
