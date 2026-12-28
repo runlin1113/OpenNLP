@@ -58,8 +58,17 @@ def matrix(cols, names):
     return np.stack([cols[n] for n in names], axis=-1)
 
 
-def train(x, y, names, objective='binary', rounds=90, seed=20261223):
-    params = dict(objective=objective, num_leaves=9, min_data_in_leaf=80,
+def train(x, y, names, objective='binary', rounds=90, seed=20261223, num_leaves=9):
+    """Fit one booster.
+
+    ``num_leaves`` was hard-coded to 9 in the 2026-12-23 release. It is now a
+    parameter so that Main and NoContext can be tuned under the same budget
+    (member C phase 2). The default stays 9, therefore replaying the frozen
+    Main configuration is bit-for-bit unchanged. See member_C_reranking.md.
+    """
+    if num_leaves < 2:
+        raise ValueError('num_leaves must be >= 2')
+    params = dict(objective=objective, num_leaves=num_leaves, min_data_in_leaf=80,
                   learning_rate=.06, lambda_l2=3., num_threads=5, verbosity=-1,
                   seed=seed, deterministic=True, force_col_wise=True, feature_fraction=.85)
     ds = lgb.Dataset(x.reshape(-1,len(names)), label=y.ravel(), feature_name=names,
