@@ -70,3 +70,18 @@
 - 独立验包、版本冻结及正式提交归档。
 
 当前状态：Development / Pending Integration
+
+## 2026-12-28｜MiniLM 模型快照完整性核验
+
+- 模型：cross-encoder/ms-marco-MiniLM-L6-v2
+- Revision：233902d25c440f23af6f7d6e94d2946bac0bee0a
+- 核验文件：6
+- 通过文件：6
+- 异常文件：0
+
+已完成模型权重、配置文件及分词器相关文件的完整性核验。
+本地文件与指定版本的官方文件元数据一致，各文件 SHA-256
+已记录至 release_manifest.json。
+
+原始数据集及 MiniLM 模型快照均已完成本地核验。
+后续仍需完成全链路复现、主备系统演练及正式提交验收。
