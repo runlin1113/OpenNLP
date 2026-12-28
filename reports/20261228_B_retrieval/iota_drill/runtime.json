@@ -1,0 +1,72 @@
+{
+  "runs": [
+    {
+      "domain": "iota",
+      "split": "dev",
+      "backend": "bm25",
+      "started": "2026-12-28T15:36:04+00:00",
+      "retries": 0,
+      "failed_queries": [],
+      "status": "OK",
+      "queries": 3,
+      "documents": 9680,
+      "input_hashes": {
+        "documents.jsonl": "967062da495b2690df4518f8a444c3b7e6175ab83674c104904b4ec3041ce57f",
+        "examples_dev.jsonl": "03da1c343fb2e01427d0e35cae7f27af4c98fe947b73123076ad58194384f476"
+      },
+      "index_seconds": 2.661,
+      "indexed_documents": 9680,
+      "avgdl": 297.223,
+      "vocab": 379505,
+      "padded_candidates": 0,
+      "rows": 300,
+      "seconds": 2.927,
+      "output_sha256": "79c6f0445033a56964e4b8d065318af012826fad98afed38ca41e47db64ed835",
+      "finished": "2026-12-28T15:36:07+00:00"
+    }
+  ],
+  "summary": {
+    "generated_at": "2026-12-28T15:36:07+00:00",
+    "split": "dev",
+    "backend": "bm25",
+    "config": {
+      "config_version": "20261228.1",
+      "owner": "member B",
+      "backend": "bm25",
+      "model": null,
+      "index": null,
+      "top_k": 100,
+      "batch_size": 64,
+      "device": "cpu",
+      "seed": 20261228,
+      "k1": 0.9,
+      "b": 0.4,
+      "tag": "B_unlabeled_bm25",
+      "data_revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
+      "candidate_source": "independent BM25 fallback; verified in-class from-scratch implementation (bm25_scratch.py + preprocess.py, NLTK 198 stopwords)",
+      "primary_backend": "reasonir q512/d512 (requires --model and --index; not available in this environment, recorded as not-run)",
+      "forbidden_inputs": [
+        "qrels",
+        "answer labels",
+        "guidance",
+        "steps",
+        "gold document names"
+      ],
+      "tie_break": "score descending, ties by document id descending; rank column is not used for scoring",
+      "note": "Configuration is frozen before results. Changing backend, model, index or top_k requires a new config version and a new output directory.",
+      "split": "dev"
+    },
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "cpu_count": 32,
+    "gpu": "cpu",
+    "vram_mb": null,
+    "total_seconds": 2.999,
+    "domains_ok": 1,
+    "domains_failed": [],
+    "total_queries": 3,
+    "total_rows": 300,
+    "retries": 0,
+    "note": "GPU/VRAM are None because this run used the CPU BM25 fallback backend; the reasonir backend requires --model/--index and is recorded as not-run."
+  }
+}

@@ -1,0 +1,1831 @@
+{
+  "split": "dev",
+  "runs_dir": "results\\20261228_B_unlabeled_dev",
+  "data_root": "..\\reteco_data",
+  "domains_checked": [
+    "bitcoin",
+    "cardano",
+    "economics",
+    "genealogy",
+    "history",
+    "hsm",
+    "iota",
+    "law",
+    "monero",
+    "politics",
+    "quant",
+    "travel",
+    "workplace"
+  ],
+  "expected_depth": 100,
+  "summary": {
+    "domains": 13,
+    "expected_queries": 519,
+    "queries_present": 519,
+    "total_rows": 51900,
+    "errors": 0,
+    "warnings": 645
+  },
+  "per_domain": {
+    "bitcoin": {
+      "file": "bitcoin/run_1a_dev.trec",
+      "expected_queries": 30,
+      "queries_present": 30,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 3000,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 61
+    },
+    "cardano": {
+      "file": "cardano/run_1a_dev.trec",
+      "expected_queries": 15,
+      "queries_present": 15,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 1500,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 29
+    },
+    "economics": {
+      "file": "economics/run_1a_dev.trec",
+      "expected_queries": 25,
+      "queries_present": 25,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 2500,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 22
+    },
+    "genealogy": {
+      "file": "genealogy/run_1a_dev.trec",
+      "expected_queries": 35,
+      "queries_present": 35,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 3500,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 50
+    },
+    "history": {
+      "file": "history/run_1a_dev.trec",
+      "expected_queries": 240,
+      "queries_present": 240,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 24000,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 300
+    },
+    "hsm": {
+      "file": "hsm/run_1a_dev.trec",
+      "expected_queries": 45,
+      "queries_present": 45,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 4500,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 35
+    },
+    "iota": {
+      "file": "iota/run_1a_dev.trec",
+      "expected_queries": 3,
+      "queries_present": 3,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 300,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 4
+    },
+    "law": {
+      "file": "law/run_1a_dev.trec",
+      "expected_queries": 11,
+      "queries_present": 11,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 1100,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 17
+    },
+    "monero": {
+      "file": "monero/run_1a_dev.trec",
+      "expected_queries": 19,
+      "queries_present": 19,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 1900,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 45
+    },
+    "politics": {
+      "file": "politics/run_1a_dev.trec",
+      "expected_queries": 45,
+      "queries_present": 45,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 4500,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 11
+    },
+    "quant": {
+      "file": "quant/run_1a_dev.trec",
+      "expected_queries": 10,
+      "queries_present": 10,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 1000,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 10
+    },
+    "travel": {
+      "file": "travel/run_1a_dev.trec",
+      "expected_queries": 30,
+      "queries_present": 30,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 3000,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 55
+    },
+    "workplace": {
+      "file": "workplace/run_1a_dev.trec",
+      "expected_queries": 11,
+      "queries_present": 11,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 1100,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 6
+    }
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2403,
+      "qid": "110742_80",
+      "detail": "ranks 2 and 3 share score 134.5844004931; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2461,
+      "qid": "110742_80",
+      "detail": "ranks 60 and 61 share score 77.6826975639; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2462,
+      "qid": "110742_80",
+      "detail": "ranks 61 and 62 share score 77.6826975639; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2470,
+      "qid": "110742_80",
+      "detail": "ranks 69 and 70 share score 75.4519269405; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2472,
+      "qid": "110742_80",
+      "detail": "ranks 71 and 72 share score 75.3433753447; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2487,
+      "qid": "110742_80",
+      "detail": "ranks 86 and 87 share score 72.7882117788; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2497,
+      "qid": "110742_80",
+      "detail": "ranks 96 and 97 share score 69.9228205987; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2498,
+      "qid": "110742_80",
+      "detail": "ranks 97 and 98 share score 69.9228205987; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2274,
+      "qid": "112193_74",
+      "detail": "ranks 73 and 74 share score 48.2955051542; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2126,
+      "qid": "112359_73",
+      "detail": "ranks 25 and 26 share score 72.8651251537; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2070,
+      "qid": "112862_71",
+      "detail": "ranks 69 and 70 share score 27.4591784165; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2071,
+      "qid": "112862_71",
+      "detail": "ranks 70 and 71 share score 27.4591784165; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2073,
+      "qid": "112862_71",
+      "detail": "ranks 72 and 73 share score 27.4389555451; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1939,
+      "qid": "112929_69",
+      "detail": "ranks 38 and 39 share score 49.3516675292; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1954,
+      "qid": "112929_69",
+      "detail": "ranks 53 and 54 share score 47.9445441122; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1969,
+      "qid": "112929_69",
+      "detail": "ranks 68 and 69 share score 46.5869405676; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1998,
+      "qid": "112929_69",
+      "detail": "ranks 97 and 98 share score 43.3136890604; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1844,
+      "qid": "112979_68",
+      "detail": "ranks 43 and 44 share score 31.7989513863; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1874,
+      "qid": "112979_68",
+      "detail": "ranks 73 and 74 share score 29.8062653739; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1648,
+      "qid": "113938_64",
+      "detail": "ranks 47 and 48 share score 119.7877110026; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1655,
+      "qid": "113938_64",
+      "detail": "ranks 54 and 55 share score 118.0342275172; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1669,
+      "qid": "113938_64",
+      "detail": "ranks 68 and 69 share score 112.3561366896; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1404,
+      "qid": "118364_58",
+      "detail": "ranks 3 and 4 share score 181.5356828566; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1417,
+      "qid": "118364_58",
+      "detail": "ranks 16 and 17 share score 129.2812094779; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1422,
+      "qid": "118364_58",
+      "detail": "ranks 21 and 22 share score 126.4074310473; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1340,
+      "qid": "118421_57",
+      "detail": "ranks 39 and 40 share score 46.2530529336; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1351,
+      "qid": "118421_57",
+      "detail": "ranks 50 and 51 share score 44.93014426; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1177,
+      "qid": "119507_50",
+      "detail": "ranks 76 and 77 share score 46.0715285642; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1018,
+      "qid": "120027_46",
+      "detail": "ranks 17 and 18 share score 71.37909104; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1043,
+      "qid": "120027_46",
+      "detail": "ranks 42 and 43 share score 61.3793669937; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1071,
+      "qid": "120027_46",
+      "detail": "ranks 70 and 71 share score 56.9842712136; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1078,
+      "qid": "120027_46",
+      "detail": "ranks 77 and 78 share score 56.4957583356; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 941,
+      "qid": "120273_40",
+      "detail": "ranks 40 and 41 share score 141.1115762918; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 968,
+      "qid": "120273_40",
+      "detail": "ranks 67 and 68 share score 113.9069860139; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 992,
+      "qid": "120273_40",
+      "detail": "ranks 91 and 92 share score 98.8225217387; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 829,
+      "qid": "121089_32",
+      "detail": "ranks 28 and 29 share score 91.2129479737; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 713,
+      "qid": "122013_25",
+      "detail": "ranks 12 and 13 share score 47.7010832327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 739,
+      "qid": "122013_25",
+      "detail": "ranks 38 and 39 share score 42.1032914088; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 763,
+      "qid": "122013_25",
+      "detail": "ranks 62 and 63 share score 40.2196508312; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 800,
+      "qid": "122013_25",
+      "detail": "ranks 99 and 100 share score 38.0367035974; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 690,
+      "qid": "122022_24",
+      "detail": "ranks 89 and 90 share score 37.0683456986; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 691,
+      "qid": "122022_24",
+      "detail": "ranks 90 and 91 share score 37.0683456986; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 698,
+      "qid": "122022_24",
+      "detail": "ranks 97 and 98 share score 36.4194194438; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 229,
+      "qid": "124510_9",
+      "detail": "ranks 28 and 29 share score 99.6026880254; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 265,
+      "qid": "124510_9",
+      "detail": "ranks 64 and 65 share score 82.7648825005; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 274,
+      "qid": "124510_9",
+      "detail": "ranks 73 and 74 share score 80.8380454302; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 298,
+      "qid": "124510_9",
+      "detail": "ranks 97 and 98 share score 75.1623949466; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 147,
+      "qid": "124603_8",
+      "detail": "ranks 46 and 47 share score 70.7408943307; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 178,
+      "qid": "124603_8",
+      "detail": "ranks 77 and 78 share score 66.5877629496; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 192,
+      "qid": "124603_8",
+      "detail": "ranks 91 and 92 share score 65.2735352544; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 83,
+      "qid": "126111_0",
+      "detail": "ranks 82 and 83 share score 74.9900855122; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2909,
+      "qid": "93150_99",
+      "detail": "ranks 8 and 9 share score 69.9463579149; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2913,
+      "qid": "93150_99",
+      "detail": "ranks 12 and 13 share score 61.3777827068; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2929,
+      "qid": "93150_99",
+      "detail": "ranks 28 and 29 share score 48.9769604974; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2936,
+      "qid": "93150_99",
+      "detail": "ranks 35 and 36 share score 46.9740342982; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2950,
+      "qid": "93150_99",
+      "detail": "ranks 49 and 50 share score 42.7384304954; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2952,
+      "qid": "93150_99",
+      "detail": "ranks 51 and 52 share score 42.367556526; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2709,
+      "qid": "97135_89",
+      "detail": "ranks 8 and 9 share score 99.988699537; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2719,
+      "qid": "97135_89",
+      "detail": "ranks 18 and 19 share score 91.0464108046; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2721,
+      "qid": "97135_89",
+      "detail": "ranks 20 and 21 share score 91.0060303668; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2563,
+      "qid": "97236_86",
+      "detail": "ranks 62 and 63 share score 71.1658989933; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 73,
+      "qid": "11106_102",
+      "detail": "ranks 72 and 73 share score 53.485454891; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1117,
+      "qid": "2057_135",
+      "detail": "ranks 16 and 17 share score 62.6503081716; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1156,
+      "qid": "2057_135",
+      "detail": "ranks 55 and 56 share score 51.2511113176; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1172,
+      "qid": "2057_135",
+      "detail": "ranks 71 and 72 share score 48.3015403896; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1028,
+      "qid": "2164_133",
+      "detail": "ranks 27 and 28 share score 45.2868272287; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1044,
+      "qid": "2164_133",
+      "detail": "ranks 43 and 44 share score 42.6371058334; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 876,
+      "qid": "4225_128",
+      "detail": "ranks 75 and 76 share score 37.0975382947; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 899,
+      "qid": "4225_128",
+      "detail": "ranks 98 and 99 share score 35.5947241054; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 740,
+      "qid": "4775_121",
+      "detail": "ranks 39 and 40 share score 29.6208914806; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 778,
+      "qid": "4775_121",
+      "detail": "ranks 77 and 78 share score 23.6468806971; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 792,
+      "qid": "4775_121",
+      "detail": "ranks 91 and 92 share score 22.4431952647; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 800,
+      "qid": "4775_121",
+      "detail": "ranks 99 and 100 share score 22.2572741373; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1318,
+      "qid": "560_141",
+      "detail": "ranks 17 and 18 share score 35.1596824374; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1330,
+      "qid": "560_141",
+      "detail": "ranks 29 and 30 share score 33.4689825781; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1338,
+      "qid": "560_141",
+      "detail": "ranks 37 and 38 share score 31.7066260496; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1349,
+      "qid": "560_141",
+      "detail": "ranks 48 and 49 share score 30.8928708079; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1390,
+      "qid": "560_141",
+      "detail": "ranks 89 and 90 share score 28.6092468247; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 459,
+      "qid": "7235_117",
+      "detail": "ranks 58 and 59 share score 25.6921160416; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 368,
+      "qid": "7539_115",
+      "detail": "ranks 67 and 68 share score 42.970832857; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 375,
+      "qid": "7539_115",
+      "detail": "ranks 74 and 75 share score 40.8647295306; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 380,
+      "qid": "7539_115",
+      "detail": "ranks 79 and 80 share score 40.3578815851; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 220,
+      "qid": "7564_114",
+      "detail": "ranks 19 and 20 share score 256.75424846; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 241,
+      "qid": "7564_114",
+      "detail": "ranks 40 and 41 share score 219.9429174683; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1409,
+      "qid": "80_150",
+      "detail": "ranks 8 and 9 share score 50.8481599437; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1410,
+      "qid": "80_150",
+      "detail": "ranks 9 and 10 share score 50.8481599437; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1436,
+      "qid": "80_150",
+      "detail": "ranks 35 and 36 share score 45.9212574311; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 1227,
+      "qid": "840_139",
+      "detail": "ranks 26 and 27 share score 38.3141608516; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 118,
+      "qid": "9250_104",
+      "detail": "ranks 17 and 18 share score 78.9918699676; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 164,
+      "qid": "9250_104",
+      "detail": "ranks 63 and 64 share score 62.1081183947; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 2266,
+      "qid": "43952_227",
+      "detail": "ranks 65 and 66 share score 40.4360516534; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 1927,
+      "qid": "45828_221",
+      "detail": "ranks 26 and 27 share score 80.7336785168; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 1951,
+      "qid": "45828_221",
+      "detail": "ranks 50 and 51 share score 70.3749506398; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 1833,
+      "qid": "47148_218",
+      "detail": "ranks 32 and 33 share score 91.4180084037; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 1752,
+      "qid": "47454_216",
+      "detail": "ranks 51 and 52 share score 77.8631409361; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 1764,
+      "qid": "47454_216",
+      "detail": "ranks 63 and 64 share score 75.7551701479; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 1800,
+      "qid": "47454_216",
+      "detail": "ranks 99 and 100 share score 69.8911038561; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 1512,
+      "qid": "47763_212",
+      "detail": "ranks 11 and 12 share score 91.9250097064; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 1176,
+      "qid": "51330_198",
+      "detail": "ranks 75 and 76 share score 124.3727841384; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 933,
+      "qid": "52658_189",
+      "detail": "ranks 32 and 33 share score 103.0979645018; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 413,
+      "qid": "57769_170",
+      "detail": "ranks 12 and 13 share score 516.9168174496; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 418,
+      "qid": "57769_170",
+      "detail": "ranks 17 and 18 share score 503.4706607793; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 437,
+      "qid": "57769_170",
+      "detail": "ranks 36 and 37 share score 444.7082269718; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 442,
+      "qid": "57769_170",
+      "detail": "ranks 41 and 42 share score 436.0334360405; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 476,
+      "qid": "57769_170",
+      "detail": "ranks 75 and 76 share score 406.3070421185; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 479,
+      "qid": "57769_170",
+      "detail": "ranks 78 and 79 share score 405.6981902665; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 489,
+      "qid": "57769_170",
+      "detail": "ranks 88 and 89 share score 399.3709648667; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 491,
+      "qid": "57769_170",
+      "detail": "ranks 90 and 91 share score 398.9376509887; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 494,
+      "qid": "57769_170",
+      "detail": "ranks 93 and 94 share score 397.4806256245; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 496,
+      "qid": "57769_170",
+      "detail": "ranks 95 and 96 share score 396.935578034; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 297,
+      "qid": "59178_164",
+      "detail": "ranks 96 and 97 share score 96.2808420276; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 63,
+      "qid": "60625_152",
+      "detail": "ranks 62 and 63 share score 47.5840279369; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2305,
+      "qid": "10634_305",
+      "detail": "ranks 4 and 5 share score 82.4372653959; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2308,
+      "qid": "10634_305",
+      "detail": "ranks 7 and 8 share score 77.7364842747; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2328,
+      "qid": "10634_305",
+      "detail": "ranks 27 and 28 share score 72.448036027; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2377,
+      "qid": "10634_305",
+      "detail": "ranks 76 and 77 share score 65.7106506028; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2384,
+      "qid": "10634_305",
+      "detail": "ranks 83 and 84 share score 64.130924151; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1918,
+      "qid": "11831_299",
+      "detail": "ranks 17 and 18 share score 45.0766444413; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1919,
+      "qid": "11831_299",
+      "detail": "ranks 18 and 19 share score 45.0766444413; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1958,
+      "qid": "11831_299",
+      "detail": "ranks 57 and 58 share score 35.9420290329; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1967,
+      "qid": "11831_299",
+      "detail": "ranks 66 and 67 share score 35.405073247; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1981,
+      "qid": "11831_299",
+      "detail": "ranks 80 and 81 share score 34.664504866; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1993,
+      "qid": "11831_299",
+      "detail": "ranks 92 and 93 share score 33.8118143788; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1602,
+      "qid": "12774_283",
+      "detail": "ranks 1 and 2 share score 145.1890861597; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1612,
+      "qid": "12774_283",
+      "detail": "ranks 11 and 12 share score 102.6553680257; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1617,
+      "qid": "12774_283",
+      "detail": "ranks 16 and 17 share score 92.0595513661; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1620,
+      "qid": "12774_283",
+      "detail": "ranks 19 and 20 share score 89.108975049; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1625,
+      "qid": "12774_283",
+      "detail": "ranks 24 and 25 share score 82.9262767956; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1632,
+      "qid": "12774_283",
+      "detail": "ranks 31 and 32 share score 76.9418262664; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1653,
+      "qid": "12774_283",
+      "detail": "ranks 52 and 53 share score 63.4571613283; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1657,
+      "qid": "12774_283",
+      "detail": "ranks 56 and 57 share score 62.6764979885; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1694,
+      "qid": "12774_283",
+      "detail": "ranks 93 and 94 share score 56.4482087592; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1126,
+      "qid": "13778_266",
+      "detail": "ranks 25 and 26 share score 85.868919246; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1131,
+      "qid": "13778_266",
+      "detail": "ranks 30 and 31 share score 81.9438771567; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 1154,
+      "qid": "13778_266",
+      "detail": "ranks 53 and 54 share score 72.9890536751; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 857,
+      "qid": "14960_260",
+      "detail": "ranks 56 and 57 share score 49.1439242585; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 769,
+      "qid": "15288_258",
+      "detail": "ranks 68 and 69 share score 74.9601095026; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3455,
+      "qid": "1711_346",
+      "detail": "ranks 54 and 55 share score 76.6057728495; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3464,
+      "qid": "1711_346",
+      "detail": "ranks 63 and 64 share score 74.5393951243; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 488,
+      "qid": "18583_242",
+      "detail": "ranks 87 and 88 share score 63.7720817645; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 489,
+      "qid": "18583_242",
+      "detail": "ranks 88 and 89 share score 63.7720817645; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 325,
+      "qid": "18721_238",
+      "detail": "ranks 24 and 25 share score 51.6330910244; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 332,
+      "qid": "18721_238",
+      "detail": "ranks 31 and 32 share score 48.1401586426; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 372,
+      "qid": "18721_238",
+      "detail": "ranks 71 and 72 share score 37.4156270256; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 396,
+      "qid": "18721_238",
+      "detail": "ranks 95 and 96 share score 32.9729156685; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 236,
+      "qid": "19348_236",
+      "detail": "ranks 35 and 36 share score 89.2169625024; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 257,
+      "qid": "19348_236",
+      "detail": "ranks 56 and 57 share score 85.0727448655; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 290,
+      "qid": "19348_236",
+      "detail": "ranks 89 and 90 share score 76.8749846321; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 299,
+      "qid": "19348_236",
+      "detail": "ranks 98 and 99 share score 75.8672673266; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3346,
+      "qid": "1980_342",
+      "detail": "ranks 45 and 46 share score 178.9159764436; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3212,
+      "qid": "2061_339",
+      "detail": "ranks 11 and 12 share score 73.5526142542; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3221,
+      "qid": "2061_339",
+      "detail": "ranks 20 and 21 share score 67.0170335613; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3233,
+      "qid": "2061_339",
+      "detail": "ranks 32 and 33 share score 62.0017915258; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3255,
+      "qid": "2061_339",
+      "detail": "ranks 54 and 55 share score 56.3088924612; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3264,
+      "qid": "2061_339",
+      "detail": "ranks 63 and 64 share score 55.1383884742; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3265,
+      "qid": "2061_339",
+      "detail": "ranks 64 and 65 share score 55.1383884742; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3159,
+      "qid": "2182_338",
+      "detail": "ranks 58 and 59 share score 143.4561202629; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3160,
+      "qid": "2182_338",
+      "detail": "ranks 59 and 60 share score 143.4561202629; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3166,
+      "qid": "2182_338",
+      "detail": "ranks 65 and 66 share score 142.3565703759; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 3179,
+      "qid": "2182_338",
+      "detail": "ranks 78 and 79 share score 138.6104627423; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2735,
+      "qid": "3238_323",
+      "detail": "ranks 34 and 35 share score 185.6443151488; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2764,
+      "qid": "3238_323",
+      "detail": "ranks 63 and 64 share score 168.0328149186; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 23517,
+      "qid": "55888_782",
+      "detail": "ranks 16 and 17 share score 103.1625977861; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 23493,
+      "qid": "55937_780",
+      "detail": "ranks 92 and 93 share score 104.7116477787; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 23257,
+      "qid": "56068_771",
+      "detail": "ranks 56 and 57 share score 37.9393533469; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 23268,
+      "qid": "56068_771",
+      "detail": "ranks 67 and 68 share score 36.5546968086; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 23287,
+      "qid": "56068_771",
+      "detail": "ranks 86 and 87 share score 34.7065706427; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 23123,
+      "qid": "56083_770",
+      "detail": "ranks 22 and 23 share score 213.7925908545; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 23182,
+      "qid": "56083_770",
+      "detail": "ranks 81 and 82 share score 181.2463695495; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 22961,
+      "qid": "56254_754",
+      "detail": "ranks 60 and 61 share score 374.6514787819; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 22145,
+      "qid": "56734_725",
+      "detail": "ranks 44 and 45 share score 129.7558504682; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 22156,
+      "qid": "56734_725",
+      "detail": "ranks 55 and 56 share score 125.4648831192; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 22159,
+      "qid": "56734_725",
+      "detail": "ranks 58 and 59 share score 124.9231830212; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 22162,
+      "qid": "56734_725",
+      "detail": "ranks 61 and 62 share score 124.2379476814; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 22168,
+      "qid": "56734_725",
+      "detail": "ranks 67 and 68 share score 121.5752868134; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 22187,
+      "qid": "56734_725",
+      "detail": "ranks 86 and 87 share score 108.3449081873; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 22194,
+      "qid": "56734_725",
+      "detail": "ranks 93 and 94 share score 106.3246897853; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 21924,
+      "qid": "56861_715",
+      "detail": "ranks 23 and 24 share score 54.9907437645; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 21977,
+      "qid": "56861_715",
+      "detail": "ranks 76 and 77 share score 49.5609255947; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 21325,
+      "qid": "57063_704",
+      "detail": "ranks 24 and 25 share score 247.6500460064; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 21331,
+      "qid": "57063_704",
+      "detail": "ranks 30 and 31 share score 242.4861397152; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 21353,
+      "qid": "57063_704",
+      "detail": "ranks 52 and 53 share score 223.7642488078; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20911,
+      "qid": "57302_688",
+      "detail": "ranks 10 and 11 share score 93.5675842084; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20917,
+      "qid": "57302_688",
+      "detail": "ranks 16 and 17 share score 89.2168346601; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20918,
+      "qid": "57302_688",
+      "detail": "ranks 17 and 18 share score 89.2168346601; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20919,
+      "qid": "57302_688",
+      "detail": "ranks 18 and 19 share score 89.2168346601; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20931,
+      "qid": "57302_688",
+      "detail": "ranks 30 and 31 share score 82.1033867863; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20952,
+      "qid": "57302_688",
+      "detail": "ranks 51 and 52 share score 76.1716519573; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20958,
+      "qid": "57302_688",
+      "detail": "ranks 57 and 58 share score 74.3644585465; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20965,
+      "qid": "57302_688",
+      "detail": "ranks 64 and 65 share score 73.4465131979; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20968,
+      "qid": "57302_688",
+      "detail": "ranks 67 and 68 share score 73.0678049471; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20970,
+      "qid": "57302_688",
+      "detail": "ranks 69 and 70 share score 72.9981371291; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20972,
+      "qid": "57302_688",
+      "detail": "ranks 71 and 72 share score 72.4722567089; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20975,
+      "qid": "57302_688",
+      "detail": "ranks 74 and 75 share score 71.389433689; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20979,
+      "qid": "57302_688",
+      "detail": "ranks 78 and 79 share score 71.222298574; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20982,
+      "qid": "57302_688",
+      "detail": "ranks 81 and 82 share score 70.7019039808; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20994,
+      "qid": "57302_688",
+      "detail": "ranks 93 and 94 share score 68.5895205602; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20831,
+      "qid": "57324_686",
+      "detail": "ranks 30 and 31 share score 96.1987998834; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20728,
+      "qid": "58540_674",
+      "detail": "ranks 27 and 28 share score 69.8230497534; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20746,
+      "qid": "58540_674",
+      "detail": "ranks 45 and 46 share score 64.4820173488; official tie-break uses document id"
+    }
+  ],
+  "errors_truncated": false,
+  "warnings_truncated": true
+}

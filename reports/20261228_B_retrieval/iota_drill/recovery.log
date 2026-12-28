@@ -1,0 +1,3 @@
+[2026-12-28T15:36:04+00:00] START split=dev backend=bm25 domains=iota data=..\reteco_data\track1_tempo output=results\20261228_B_iota_drill config_sha256=8946011b5dcd45b8055a943e09c3e946b862273f3f5ac9f526436d4652978f92
+[2026-12-28T15:36:07+00:00] OK iota: 3 queries, 300 rows, 2.927s, sha256=79c6f0445033a569
+[2026-12-28T15:36:07+00:00] DONE ok=1 failed=[] queries=3 rows=300 seconds=2.999
