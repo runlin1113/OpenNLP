@@ -1,0 +1,12 @@
+method,dev_ndcg,split,scorer,status,note
+Source,0.2996116854069724,official dev,baseline/vendor/score_runs.py (pinned),已运行（发布证据 dev_summary.csv）,源候选排序
+R3,0.3251953942741667,official dev,baseline/vendor/score_runs.py (pinned),已运行（发布证据 dev_summary.csv）,同配置消融；Recall@100 固定 0.7352085942
+NoContext,0.33437706255051974,official dev,baseline/vendor/score_runs.py (pinned),已运行（发布证据 dev_summary.csv）,同配置消融；Recall@100 固定 0.7352085942
+NoPeers,0.390447120458443,official dev,baseline/vendor/score_runs.py (pinned),已运行（发布证据 dev_summary.csv）,同配置消融；Recall@100 固定 0.7352085942
+NoReuse,0.4007427849287424,official dev,baseline/vendor/score_runs.py (pinned),已运行（发布证据 dev_summary.csv）,同配置消融；Recall@100 固定 0.7352085942
+NoForm,0.40178351944899937,official dev,baseline/vendor/score_runs.py (pinned),已运行（发布证据 dev_summary.csv）,同配置消融；Recall@100 固定 0.7352085942
+AddYear,0.4094690684593172,official dev,baseline/vendor/score_runs.py (pinned),已运行（发布证据 dev_summary.csv）,同配置消融；Recall@100 固定 0.7352085942
+Main,0.4113007062372993,official dev,baseline/vendor/score_runs.py (pinned),已运行（发布证据 dev_summary.csv）,同配置消融；Recall@100 固定 0.7352085942
+阈值降权,,official dev（待 D 评分）,baseline/vendor/score_runs.py (pinned),未运行,新对照已实现于 rerank/controls.py 并通过端点单测；需在 P3 确定的 NoContext 折外预测上重放。已有事后 NoContextDemote=0.3556424221496517 不能替代新对照
+MMR 风格对照,,official dev（待 D 评分）,baseline/vendor/score_runs.py (pinned),未运行,新对照已实现于 rerank/controls.py 并通过端点单测；需在 P3 确定的 NoContext 折外预测上重放。已有事后 NoContextDemote=0.3556424221496517 不能替代新对照
+"NoContextDemote (post-hoc, 不是新对照)",0.3556424221496517,official dev,baseline/vendor/score_runs.py (pinned),已运行（历史事后对照）,仅作背景，不进入 P4 主对照

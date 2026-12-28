@@ -1,0 +1,31 @@
+method,groups,num_leaves,rounds,learning_rate,seeds,fold_out_ndcg,selection_rule,status,cost_seconds,evidence
+Main(release_sweep),dense ce lexical form peers,9,160,0.06,"20261223,20261224,20261225",0.311749120857646,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical form peers,9,320,0.06,"20261223,20261224,20261225",0.32028904125780444,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical form peers,9,480,0.06,"20261223,20261224,20261225",0.31853924202467493,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical form peers reuse,9,160,0.06,"20261223,20261224,20261225",0.32577747851508054,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical form peers reuse,9,320,0.06,"20261223,20261224,20261225",0.3231311045701132,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical form peers reuse,9,480,0.06,"20261223,20261224,20261225",0.3238615476874329,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical peers,9,160,0.06,"20261223,20261224,20261225",0.2964841942194965,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical peers,9,320,0.06,"20261223,20261224,20261225",0.29500550844320444,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical peers,9,480,0.06,"20261223,20261224,20261225",0.2877785021911935,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical peers reuse,9,160,0.06,"20261223,20261224,20261225",0.3060923170984537,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical peers reuse,9,320,0.06,"20261223,20261224,20261225",0.30593318107802486,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main(release_sweep),dense ce lexical peers reuse,9,480,0.06,"20261223,20261224,20261225",0.3067239472460944,"released 20261223 sweep (within 0.003 of best: fewer features, fewer rounds)",已运行（发布证据 selection.csv）,,rerank/evidence/20261223/selection.csv
+Main,dense ce lexical form peers reuse,5,160,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+Main,dense ce lexical form peers reuse,5,320,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+Main,dense ce lexical form peers reuse,5,480,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+Main,dense ce lexical form peers reuse,9,160,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+Main,dense ce lexical form peers reuse,9,320,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+Main,dense ce lexical form peers reuse,9,480,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+Main,dense ce lexical form peers reuse,15,160,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+Main,dense ce lexical form peers reuse,15,320,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+Main,dense ce lexical form peers reuse,15,480,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+NoContext,dense ce lexical form,5,160,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+NoContext,dense ce lexical form,5,320,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+NoContext,dense ce lexical form,5,480,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+NoContext,dense ce lexical form,9,160,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+NoContext,dense ce lexical form,9,320,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+NoContext,dense ce lexical form,9,480,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+NoContext,dense ce lexical form,15,160,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+NoContext,dense ce lexical form,15,320,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz
+NoContext,dense ce lexical form,15,480,0.06,"20261223,20261224,20261225",,train_fit 折外宏平均 nDCG@10；同分先少叶再少轮,未运行,,见 run_fair_search.py；需 RETECO_OUT/train.npz

@@ -1,0 +1,16 @@
+{
+  "note": "发布版基线日志（rerank/evidence/20261223/fit.json 的副本），不是成员 C 新实验的训练日志。新实验的 fit 日志尚未产生：见 fit.log 与 C_HANDOFF.md 未运行项。",
+  "source": "rerank/evidence/20261223/fit.json",
+  "seconds": 6.508100100036245,
+  "queries": 863,
+  "hits": 2082,
+  "relevant": 3117,
+  "no_hit": 86,
+  "version": "4.7.0",
+  "config": {
+    "groups": ["dense", "ce", "lexical", "form", "peers", "reuse"],
+    "rounds": 160,
+    "seeds": [20261223, 20261224, 20261225],
+    "cv": 0.32577747851508054
+  }
+}

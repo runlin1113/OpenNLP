@@ -1,0 +1,16 @@
+control,threshold,demotion,weight,restores_source_order,changed_positions,split,note
+threshold_demote,0.3,0.0,,True,0,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.3,0.1,,False,99,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.3,0.5,,False,99,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.3,1.0,,False,99,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.5,0.0,,True,0,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.5,0.1,,False,98,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.5,0.5,,False,98,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.5,1.0,,False,98,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.7,0.0,,True,0,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.7,0.1,,False,93,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.7,0.5,,False,97,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+threshold_demote,0.7,1.0,,False,97,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+mmr,,,0.0,False,100,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+mmr,,,0.5,False,92,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
+mmr,,,1.0,True,0,合成数据（实现端点自检，非 dev 结果）,MMR 权重 1 与降权幅度 0（或阈值高于最大覆盖）必须逐题还原原序
