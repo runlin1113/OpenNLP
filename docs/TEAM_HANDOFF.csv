@@ -1,8 +1,8 @@
 ﻿角色,任务,建议交付日期,交付文件,验收人,放行条件,实际负责人,状态,提交号,证据位置
-A,规则与版本,2026-12-25,rules.md / release_manifest.json,D,核实报名及待定项并锁定输入版本,,待验收,,
+A,规则与版本,2026-12-25,rules.md / release_manifest.json,D,核实报名及待定项并锁定输入版本,KalokLee1226,已验收,017ed3b,PR #5 / reports/release/
 B,无标签小域,2026-12-28,retrieve / candidate_audit.csv,D,iota 3 题 300 行且无标签依赖,,待验收,,
 C,公平比较协议,2026-12-25,protocol_v2.md / folds.csv,D,锁定同折同预算和比较对象,,待验收,,
-D,复核已发布结果,2026-12-27,replay.md / tables,A,复算宏平均及覆盖数,,待验收,,
+D,复核已发布结果,2026-12-27,replay.md / tables,A,复算宏平均及覆盖数,805724176-del,已验收,4006048,PR #6 / reports/evaluation/replay.md
 C,公平调参与去重对照,2027-01-03,search.csv / ablation.csv / cases.csv / runs,D,独立选型并保留失败结果,,待验收,,
 B,全域演练,2027-01-04,runtime.json / runs / recovery.log,D,519 题 51900 行且无漏题或非法 ID,,待验收,,
 D,开发集论文,2027-01-06,main.tex / sources.bib / PDF / paired.csv / domains.csv,A,可编译且数字可回溯,,待验收,,
