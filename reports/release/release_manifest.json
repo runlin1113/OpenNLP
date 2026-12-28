@@ -6,7 +6,7 @@
   "data_version": "RETECO v1.1",
   "data_revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
   "historical_hash_manifest": "rerank/evidence/20261223/SHA256SUMS.txt",
-  "data_files_verification": "pending",
+  "data_files_verification": "passed",
   "candidate_source": "ReasonIR q512/d512 top100",
   "candidate_commit": "5fb710288e24951f399ef7b86dc344110faf3131",
   "minilm": {
@@ -95,5 +95,16 @@
       "Main": 0.4113007062372993
     }
   },
-  "hidden_test_result": null
+  "hidden_test_result": null,
+  "data_verification_summary": {
+    "date": "2026-12-28",
+    "scope": "RETECO v1.1 Track 1 track1_tempo",
+    "domains": 13,
+    "total_files": 156,
+    "passed": 156,
+    "failed": 0,
+    "algorithm": "SHA-256",
+    "reference": "data/metadata/reteco_v11/data_validation.json",
+    "reference_sha256": "d55b11c9d262346c5ae1eeeb31cbc47ca11b4391db5c95e7d9afc9cd1341bd76"
+  }
 }
