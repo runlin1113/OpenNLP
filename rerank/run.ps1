@@ -8,6 +8,16 @@ param(
     [string]$Output = 'results/20261223_inference',
     [switch]$UseExistingDevScores
 )
+function Invoke-NativeStep {
+    param([string]$Exe, [string[]]$Arguments, [string]$Label)
+    # Windows PowerShell 5.1 wraps bare native stderr (e.g. transformers progress
+    # bars) as a terminating error under ErrorActionPreference=Stop. Keep strict
+    # cmdlet errors, but judge child Python processes by their exit code only.
+    $previous = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    try { & $Exe @Arguments } finally { $ErrorActionPreference = $previous }
+    if ($LASTEXITCODE -ne 0) { throw "$Label failed (exit $LASTEXITCODE)" }
+}
 $ErrorActionPreference = 'Stop'
 Push-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
 $vars = @('RETECO_DATA','RETECO_RUNS','RETECO_MODELS','RETECO_OUT','HF_HUB_OFFLINE')
@@ -28,13 +38,10 @@ try {
     if ($UseExistingDevScores) {
         Copy-Item -LiteralPath 'results/20261223_system/dev.ce.gz' -Destination "$Output/dev.ce.gz"
     } else {
-        & $NeuralPython -m rerank.neural $Split
-        if ($LASTEXITCODE) { throw 'MiniLM inference failed' }
+        Invoke-NativeStep $NeuralPython @('-m','rerank.neural',$Split) 'MiniLM inference'
     }
-    & $FeaturePython -m rerank.features $Split
-    if ($LASTEXITCODE) { throw 'Feature extraction failed' }
-    & $Python -m rerank.system infer $Split
-    if ($LASTEXITCODE) { throw 'Ranking failed' }
+    Invoke-NativeStep $FeaturePython @('-m','rerank.features',$Split) 'Feature extraction'
+    Invoke-NativeStep $Python @('-m','rerank.system','infer',$Split) 'Ranking'
     Write-Output (Resolve-Path -LiteralPath "$Output/runs/Main").Path
 } finally {
     foreach ($key in $vars) { [Environment]::SetEnvironmentVariable($key, $old[$key]) }
