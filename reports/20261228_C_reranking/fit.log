@@ -1,0 +1,21 @@
+2026-12-28 成员 C 训练日志
+================================
+[基线] 发布版 fit.json 已复制为 fit.json（rerank/evidence/20261223/fit.json）：
+       863 queries / 2082 hits / 3117 relevant / 86 no_hit / LightGBM 4.7.0 / 6.508s。
+       该日志属于 2026-12-23 冻结版本，不作为新实验结果。
+
+[未运行] 18 个新配置的独立调参（Main / NoContext × 3 叶 × 3 轮）未执行。
+         前置缺失：RETECO_OUT/train.npz 特征缓存、MiniLM 神经分数缓存、ReasonIR 候选包。
+         本环境只有发布分支的轻量证据 CSV，没有完整 run 与特征缓存。
+         执行入口已备好：run_fair_search.py；缺缓存时会明确退出且不填任何分数。
+
+[未运行] 阈值降权与 MMR 风格对照在正式候选上的重放未执行。
+         前置：P3 独立调参确定的 NoContext 折外预测与候选间相似度。
+         实现与端点单测已完成：rerank/controls.py、rerank/test_controls.py、endpoints.csv。
+
+[已完成] protocol_v2.md 协议冻结；folds.csv 863 行；search.csv 30 行（12 历史 + 18 待跑）；
+         ablation.csv 11 行；cases.csv 48 行（39 新增命中 / 9 丢失命中）；endpoints.csv 15 行；
+         learn.train 的 num_leaves 参数化 + 回归测试；method_notes.md。
+
+[测试] python -m unittest -q rerank.test_controls rerank.test_fair_protocol rerank.test_release
+       → Ran 14 tests, OK（无需语料、模型或 GPU）。
