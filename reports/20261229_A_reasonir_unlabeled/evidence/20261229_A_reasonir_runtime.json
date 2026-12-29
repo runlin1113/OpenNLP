@@ -1,0 +1,137 @@
+{
+  "backend": "ReasonIR-8B",
+  "domains": 13,
+  "documents": 1167159,
+  "queries": 519,
+  "rows": 51900,
+  "top_k": 100,
+  "query_max_length": 512,
+  "document_max_length": 512,
+  "document_cache_reused": true,
+  "query_cache_reused": false,
+  "qrels_used": false,
+  "model_loading_seconds": 113.796,
+  "retrieval_seconds": 98.272,
+  "total_seconds": 212.067,
+  "peak_gpu_allocated_gib": 14.106,
+  "status": "PASS",
+  "domain_results": [
+    {
+      "domain": "bitcoin",
+      "documents": 76706,
+      "queries": 30,
+      "rows": 3000,
+      "seconds": 5.067,
+      "sha256": "4f04f7b50e15bc646c99b85ab316a8e0b84a55685e15a5c6b306cf488a4f7166",
+      "status": "PASS"
+    },
+    {
+      "domain": "cardano",
+      "documents": 47509,
+      "queries": 15,
+      "rows": 1500,
+      "seconds": 1.902,
+      "sha256": "54b77dee14cea96081d2a7c35c5348ab04a446c814b72dfd2f4344088afa94a6",
+      "status": "PASS"
+    },
+    {
+      "domain": "economics",
+      "documents": 74692,
+      "queries": 25,
+      "rows": 2500,
+      "seconds": 3.818,
+      "sha256": "ad81612635e3abe8f90ec88294e5b9265f04694dda62844a0d9996038f0369c3",
+      "status": "PASS"
+    },
+    {
+      "domain": "genealogy",
+      "documents": 136101,
+      "queries": 35,
+      "rows": 3500,
+      "seconds": 7.048,
+      "sha256": "20bf7394bcaab5be3513cbb2506672b53e5fa4a2f16611e036518b4af52452bf",
+      "status": "PASS"
+    },
+    {
+      "domain": "history",
+      "documents": 200252,
+      "queries": 240,
+      "rows": 24000,
+      "seconds": 49.515,
+      "sha256": "ccd4965732659015db7b28b68c079a5e6952fc28c8fc832f9f4889c3faa2c67e",
+      "status": "PASS"
+    },
+    {
+      "domain": "hsm",
+      "documents": 169552,
+      "queries": 45,
+      "rows": 4500,
+      "seconds": 8.812,
+      "sha256": "ceb385e2198281dca15fe40dd9b523bbe9b2b24870f764d70d88a0cea6814fdd",
+      "status": "PASS"
+    },
+    {
+      "domain": "iota",
+      "documents": 9680,
+      "queries": 3,
+      "rows": 300,
+      "seconds": 0.302,
+      "sha256": "8f3bc7acea97fda6c441123ad9cd6c074740cb46cca7ecb86c73557e91a4eada",
+      "status": "PASS"
+    },
+    {
+      "domain": "law",
+      "documents": 36110,
+      "queries": 11,
+      "rows": 1100,
+      "seconds": 1.426,
+      "sha256": "850a184babf456f97fddc1c4a1ba877573310fa29c9b3eb8caba05362c01ed4c",
+      "status": "PASS"
+    },
+    {
+      "domain": "monero",
+      "documents": 53955,
+      "queries": 19,
+      "rows": 1900,
+      "seconds": 2.516,
+      "sha256": "ea948e33407df8e57d2060a250e8587c1474825725368901a024b8d89e2a8256",
+      "status": "PASS"
+    },
+    {
+      "domain": "politics",
+      "documents": 135207,
+      "queries": 45,
+      "rows": 4500,
+      "seconds": 8.67,
+      "sha256": "0b3bbd4f74b34214eacdc913fbf33185e52a665c769a85118293bdfecbfbf40f",
+      "status": "PASS"
+    },
+    {
+      "domain": "quant",
+      "documents": 25040,
+      "queries": 10,
+      "rows": 1000,
+      "seconds": 1.295,
+      "sha256": "b83bb6a182a0a05dbf71821f1ea862df6e50bbeda4b3633fb658c9aca5c036fd",
+      "status": "PASS"
+    },
+    {
+      "domain": "travel",
+      "documents": 158771,
+      "queries": 30,
+      "rows": 3000,
+      "seconds": 6.104,
+      "sha256": "cbc8915267d7cbe0e2dd64c06246a03b7c764ee92a0d932befd65cace5f1b337",
+      "status": "PASS"
+    },
+    {
+      "domain": "workplace",
+      "documents": 43584,
+      "queries": 11,
+      "rows": 1100,
+      "seconds": 1.552,
+      "sha256": "8e273fe2c486b12ce6dc46f33bde250711e196205a33b3dbd0457420e6aac053",
+      "status": "PASS"
+    }
+  ]
+}

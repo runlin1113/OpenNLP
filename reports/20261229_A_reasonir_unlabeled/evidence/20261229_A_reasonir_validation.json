@@ -1,0 +1,855 @@
+{
+  "split": "dev",
+  "runs_dir": "/home/nvidia/projects/ReasonIR/unlabeled_drill/validation/runs",
+  "data_root": "/home/nvidia/projects/ReasonIR/data",
+  "domains_checked": [
+    "bitcoin",
+    "cardano",
+    "economics",
+    "genealogy",
+    "history",
+    "hsm",
+    "iota",
+    "law",
+    "monero",
+    "politics",
+    "quant",
+    "travel",
+    "workplace"
+  ],
+  "expected_depth": 100,
+  "summary": {
+    "domains": 13,
+    "expected_queries": 519,
+    "queries_present": 519,
+    "total_rows": 51900,
+    "errors": 0,
+    "warnings": 78
+  },
+  "per_domain": {
+    "bitcoin": {
+      "file": "bitcoin/run_1a_dev.trec",
+      "expected_queries": 30,
+      "queries_present": 30,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 3000,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 2
+    },
+    "cardano": {
+      "file": "cardano/run_1a_dev.trec",
+      "expected_queries": 15,
+      "queries_present": 15,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 1500,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 5
+    },
+    "economics": {
+      "file": "economics/run_1a_dev.trec",
+      "expected_queries": 25,
+      "queries_present": 25,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 2500,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 1
+    },
+    "genealogy": {
+      "file": "genealogy/run_1a_dev.trec",
+      "expected_queries": 35,
+      "queries_present": 35,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 3500,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 6
+    },
+    "history": {
+      "file": "history/run_1a_dev.trec",
+      "expected_queries": 240,
+      "queries_present": 240,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 24000,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 39
+    },
+    "hsm": {
+      "file": "hsm/run_1a_dev.trec",
+      "expected_queries": 45,
+      "queries_present": 45,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 4500,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 3
+    },
+    "iota": {
+      "file": "iota/run_1a_dev.trec",
+      "expected_queries": 3,
+      "queries_present": 3,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 300,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 3
+    },
+    "law": {
+      "file": "law/run_1a_dev.trec",
+      "expected_queries": 11,
+      "queries_present": 11,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 1100,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 13
+    },
+    "monero": {
+      "file": "monero/run_1a_dev.trec",
+      "expected_queries": 19,
+      "queries_present": 19,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 1900,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 0
+    },
+    "politics": {
+      "file": "politics/run_1a_dev.trec",
+      "expected_queries": 45,
+      "queries_present": 45,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 4500,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 4
+    },
+    "quant": {
+      "file": "quant/run_1a_dev.trec",
+      "expected_queries": 10,
+      "queries_present": 10,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 1000,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 0
+    },
+    "travel": {
+      "file": "travel/run_1a_dev.trec",
+      "expected_queries": 30,
+      "queries_present": 30,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 3000,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 1
+    },
+    "workplace": {
+      "file": "workplace/run_1a_dev.trec",
+      "expected_queries": 11,
+      "queries_present": 11,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "rows": 1100,
+      "malformed_lines": 0,
+      "duplicate_docs": 0,
+      "wrong_domain_docs": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0,
+      "score_ties": 1
+    }
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 1404,
+      "qid": "118364_58",
+      "detail": "ranks 3 and 4 share score 0.6694623232; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "bitcoin",
+      "file": "bitcoin/run_1a_dev.trec",
+      "line": 2909,
+      "qid": "93150_99",
+      "detail": "ranks 8 and 9 share score 0.6209721565; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 858,
+      "qid": "4225_128",
+      "detail": "ranks 57 and 58 share score 0.52323246; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 637,
+      "qid": "6888_120",
+      "detail": "ranks 36 and 37 share score 0.4849193096; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 552,
+      "qid": "6918_119",
+      "detail": "ranks 51 and 52 share score 0.5816965699; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 396,
+      "qid": "7539_115",
+      "detail": "ranks 95 and 96 share score 0.4483445883; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "cardano",
+      "file": "cardano/run_1a_dev.trec",
+      "line": 214,
+      "qid": "7564_114",
+      "detail": "ranks 13 and 14 share score 0.6163213253; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "economics",
+      "file": "economics/run_1a_dev.trec",
+      "line": 695,
+      "qid": "57498_172",
+      "detail": "ranks 94 and 95 share score 0.540846467; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 467,
+      "qid": "18583_242",
+      "detail": "ranks 66 and 67 share score 0.4294138551; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2609,
+      "qid": "3370_319",
+      "detail": "ranks 8 and 9 share score 0.4896267354; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2610,
+      "qid": "3370_319",
+      "detail": "ranks 9 and 10 share score 0.4896267354; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2611,
+      "qid": "3370_319",
+      "detail": "ranks 10 and 11 share score 0.4896267354; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2612,
+      "qid": "3370_319",
+      "detail": "ranks 11 and 12 share score 0.4896267354; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "genealogy",
+      "file": "genealogy/run_1a_dev.trec",
+      "line": 2613,
+      "qid": "3370_319",
+      "detail": "ranks 12 and 13 share score 0.4896267354; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 21996,
+      "qid": "56861_715",
+      "detail": "ranks 95 and 96 share score 0.4128543139; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 20130,
+      "qid": "58914_650",
+      "detail": "ranks 29 and 30 share score 0.5583389997; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19013,
+      "qid": "62574_607",
+      "detail": "ranks 12 and 13 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19014,
+      "qid": "62574_607",
+      "detail": "ranks 13 and 14 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19015,
+      "qid": "62574_607",
+      "detail": "ranks 14 and 15 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19016,
+      "qid": "62574_607",
+      "detail": "ranks 15 and 16 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19017,
+      "qid": "62574_607",
+      "detail": "ranks 16 and 17 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19018,
+      "qid": "62574_607",
+      "detail": "ranks 17 and 18 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19019,
+      "qid": "62574_607",
+      "detail": "ranks 18 and 19 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19020,
+      "qid": "62574_607",
+      "detail": "ranks 19 and 20 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19021,
+      "qid": "62574_607",
+      "detail": "ranks 20 and 21 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19022,
+      "qid": "62574_607",
+      "detail": "ranks 21 and 22 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19023,
+      "qid": "62574_607",
+      "detail": "ranks 22 and 23 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19024,
+      "qid": "62574_607",
+      "detail": "ranks 23 and 24 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19025,
+      "qid": "62574_607",
+      "detail": "ranks 24 and 25 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19026,
+      "qid": "62574_607",
+      "detail": "ranks 25 and 26 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19027,
+      "qid": "62574_607",
+      "detail": "ranks 26 and 27 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19028,
+      "qid": "62574_607",
+      "detail": "ranks 27 and 28 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19029,
+      "qid": "62574_607",
+      "detail": "ranks 28 and 29 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19030,
+      "qid": "62574_607",
+      "detail": "ranks 29 and 30 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19031,
+      "qid": "62574_607",
+      "detail": "ranks 30 and 31 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19032,
+      "qid": "62574_607",
+      "detail": "ranks 31 and 32 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19033,
+      "qid": "62574_607",
+      "detail": "ranks 32 and 33 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19034,
+      "qid": "62574_607",
+      "detail": "ranks 33 and 34 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 19035,
+      "qid": "62574_607",
+      "detail": "ranks 34 and 35 share score 0.4298529327; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 15818,
+      "qid": "65773_508",
+      "detail": "ranks 17 and 18 share score 0.406345278; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 15835,
+      "qid": "65773_508",
+      "detail": "ranks 34 and 35 share score 0.3908257484; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 15884,
+      "qid": "65773_508",
+      "detail": "ranks 83 and 84 share score 0.3756438196; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 11864,
+      "qid": "69507_347",
+      "detail": "ranks 63 and 64 share score 0.4806787968; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 11366,
+      "qid": "69851_324",
+      "detail": "ranks 65 and 66 share score 0.4713195264; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 10102,
+      "qid": "70361_291",
+      "detail": "ranks 1 and 2 share score 0.7241374254; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 9867,
+      "qid": "70431_286",
+      "detail": "ranks 66 and 67 share score 0.4148945212; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 9156,
+      "qid": "70634_266",
+      "detail": "ranks 55 and 56 share score 0.4838148952; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 3974,
+      "qid": "76410_105",
+      "detail": "ranks 73 and 74 share score 0.4037265182; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 3554,
+      "qid": "76547_95",
+      "detail": "ranks 53 and 54 share score 0.4208756685; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 3057,
+      "qid": "76697_85",
+      "detail": "ranks 56 and 57 share score 0.4140399992; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 1090,
+      "qid": "77362_45",
+      "detail": "ranks 89 and 90 share score 0.3967047334; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 1091,
+      "qid": "77362_45",
+      "detail": "ranks 90 and 91 share score 0.3967047334; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "history",
+      "file": "history/run_1a_dev.trec",
+      "line": 1092,
+      "qid": "77362_45",
+      "detail": "ranks 91 and 92 share score 0.3967047334; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "hsm",
+      "file": "hsm/run_1a_dev.trec",
+      "line": 2530,
+      "qid": "13022_735",
+      "detail": "ranks 29 and 30 share score 0.4586456418; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "hsm",
+      "file": "hsm/run_1a_dev.trec",
+      "line": 1577,
+      "qid": "13846_707",
+      "detail": "ranks 76 and 77 share score 0.5004344583; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "hsm",
+      "file": "hsm/run_1a_dev.trec",
+      "line": 4354,
+      "qid": "2057_790",
+      "detail": "ranks 53 and 54 share score 0.4632967412; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "iota",
+      "file": "iota/run_1a_dev.trec",
+      "line": 153,
+      "qid": "2194_800",
+      "detail": "ranks 52 and 53 share score 0.4488403201; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "iota",
+      "file": "iota/run_1a_dev.trec",
+      "line": 73,
+      "qid": "2714_798",
+      "detail": "ranks 72 and 73 share score 0.4668304026; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "iota",
+      "file": "iota/run_1a_dev.trec",
+      "line": 220,
+      "qid": "314_806",
+      "detail": "ranks 19 and 20 share score 0.5193837285; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 855,
+      "qid": "102830_840",
+      "detail": "ranks 54 and 55 share score 0.4793686867; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 863,
+      "qid": "102830_840",
+      "detail": "ranks 62 and 63 share score 0.4686993659; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 887,
+      "qid": "102830_840",
+      "detail": "ranks 86 and 87 share score 0.4480175078; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 888,
+      "qid": "102830_840",
+      "detail": "ranks 87 and 88 share score 0.4480175078; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 889,
+      "qid": "102830_840",
+      "detail": "ranks 88 and 89 share score 0.4480175078; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 890,
+      "qid": "102830_840",
+      "detail": "ranks 89 and 90 share score 0.4480175078; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 891,
+      "qid": "102830_840",
+      "detail": "ranks 90 and 91 share score 0.4480175078; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 892,
+      "qid": "102830_840",
+      "detail": "ranks 91 and 92 share score 0.4480175078; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 893,
+      "qid": "102830_840",
+      "detail": "ranks 92 and 93 share score 0.4480175078; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 297,
+      "qid": "104892_830",
+      "detail": "ranks 96 and 97 share score 0.5038716793; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 298,
+      "qid": "104892_830",
+      "detail": "ranks 97 and 98 share score 0.5038716793; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 299,
+      "qid": "104892_830",
+      "detail": "ranks 98 and 99 share score 0.5038716793; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "law",
+      "file": "law/run_1a_dev.trec",
+      "line": 300,
+      "qid": "104892_830",
+      "detail": "ranks 99 and 100 share score 0.5038716793; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "politics",
+      "file": "politics/run_1a_dev.trec",
+      "line": 4219,
+      "qid": "74392_1052",
+      "detail": "ranks 18 and 19 share score 0.5409815311; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "politics",
+      "file": "politics/run_1a_dev.trec",
+      "line": 1529,
+      "qid": "87624_975",
+      "detail": "ranks 28 and 29 share score 0.4819444418; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "politics",
+      "file": "politics/run_1a_dev.trec",
+      "line": 1338,
+      "qid": "87918_970",
+      "detail": "ranks 37 and 38 share score 0.5097222924; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "politics",
+      "file": "politics/run_1a_dev.trec",
+      "line": 1195,
+      "qid": "88444_960",
+      "detail": "ranks 94 and 95 share score 0.4855902195; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "travel",
+      "file": "travel/run_1a_dev.trec",
+      "line": 2847,
+      "qid": "183966_1189",
+      "detail": "ranks 46 and 47 share score 0.4966450036; official tie-break uses document id"
+    },
+    {
+      "code": "SCORE_TIE",
+      "domain": "workplace",
+      "file": "workplace/run_1a_dev.trec",
+      "line": 267,
+      "qid": "191906_1200",
+      "detail": "ranks 66 and 67 share score 0.4748831987; official tie-break uses document id"
+    }
+  ],
+  "errors_truncated": false,
+  "warnings_truncated": false
+}

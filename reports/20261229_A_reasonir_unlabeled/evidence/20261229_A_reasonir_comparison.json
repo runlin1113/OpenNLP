@@ -1,0 +1,146 @@
+{
+  "reference_commit": "5fb710288e24951f399ef7b86dc344110faf3131",
+  "reference_config": "dev_q512_d512",
+  "domains": 13,
+  "queries": 519,
+  "rows": 51900,
+  "identical_queries": 519,
+  "identical_candidate_sets": 519,
+  "same_rank_documents": 51900,
+  "same_rank_scores": 51900,
+  "max_rank_score_difference": 0.0,
+  "differences": 0,
+  "status": "PASS",
+  "domain_results": [
+    {
+      "domain": "bitcoin",
+      "queries": 30,
+      "rows": 3000,
+      "identical_queries": 30,
+      "identical_candidate_sets": 30,
+      "same_rank_documents": 3000,
+      "same_rank_scores": 3000,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "cardano",
+      "queries": 15,
+      "rows": 1500,
+      "identical_queries": 15,
+      "identical_candidate_sets": 15,
+      "same_rank_documents": 1500,
+      "same_rank_scores": 1500,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "economics",
+      "queries": 25,
+      "rows": 2500,
+      "identical_queries": 25,
+      "identical_candidate_sets": 25,
+      "same_rank_documents": 2500,
+      "same_rank_scores": 2500,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "genealogy",
+      "queries": 35,
+      "rows": 3500,
+      "identical_queries": 35,
+      "identical_candidate_sets": 35,
+      "same_rank_documents": 3500,
+      "same_rank_scores": 3500,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "history",
+      "queries": 240,
+      "rows": 24000,
+      "identical_queries": 240,
+      "identical_candidate_sets": 240,
+      "same_rank_documents": 24000,
+      "same_rank_scores": 24000,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "hsm",
+      "queries": 45,
+      "rows": 4500,
+      "identical_queries": 45,
+      "identical_candidate_sets": 45,
+      "same_rank_documents": 4500,
+      "same_rank_scores": 4500,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "iota",
+      "queries": 3,
+      "rows": 300,
+      "identical_queries": 3,
+      "identical_candidate_sets": 3,
+      "same_rank_documents": 300,
+      "same_rank_scores": 300,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "law",
+      "queries": 11,
+      "rows": 1100,
+      "identical_queries": 11,
+      "identical_candidate_sets": 11,
+      "same_rank_documents": 1100,
+      "same_rank_scores": 1100,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "monero",
+      "queries": 19,
+      "rows": 1900,
+      "identical_queries": 19,
+      "identical_candidate_sets": 19,
+      "same_rank_documents": 1900,
+      "same_rank_scores": 1900,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "politics",
+      "queries": 45,
+      "rows": 4500,
+      "identical_queries": 45,
+      "identical_candidate_sets": 45,
+      "same_rank_documents": 4500,
+      "same_rank_scores": 4500,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "quant",
+      "queries": 10,
+      "rows": 1000,
+      "identical_queries": 10,
+      "identical_candidate_sets": 10,
+      "same_rank_documents": 1000,
+      "same_rank_scores": 1000,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "travel",
+      "queries": 30,
+      "rows": 3000,
+      "identical_queries": 30,
+      "identical_candidate_sets": 30,
+      "same_rank_documents": 3000,
+      "same_rank_scores": 3000,
+      "max_rank_score_difference": 0.0
+    },
+    {
+      "domain": "workplace",
+      "queries": 11,
+      "rows": 1100,
+      "identical_queries": 11,
+      "identical_candidate_sets": 11,
+      "same_rank_documents": 1100,
+      "same_rank_scores": 1100,
+      "max_rank_score_difference": 0.0
+    }
+  ]
+}

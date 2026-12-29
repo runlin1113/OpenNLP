@@ -1,0 +1,157 @@
+
+==========
+== vLLM ==
+==========
+
+NVIDIA Release 26.02 (build 270699521)
+vLLM Version 0.15.1+befbc472
+Container image Copyright (c) 2025, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+NOTE: CUDA Forward Compatibility mode ENABLED.
+  Using CUDA 13.1 driver version 590.48.01 with kernel driver version 580.178.04.
+  See https://docs.nvidia.com/deploy/cuda-compatibility/ for details.
+
+/usr/local/lib/python3.12/dist-packages/torchvision/io/image.py:14: UserWarning: Failed to load image Python extension: 'Could not load this library: /usr/local/lib/python3.12/dist-packages/torchvision/image.so'If you don't plan on using image functionality from `torchvision.io`, you can ignore this warning. Otherwise, there might be something wrong with your environment. Did you have `libjpeg` or `libpng` installed before building `torchvision` from source?
+  warn(
+Loading ReasonIR-8B...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 490.91it/s]
+Model loaded: 113.80s
+
+===== bitcoin =====
+Documents: 76706
+Queries: 30
+Progress: 10/30
+Progress: 20/30
+Progress: 30/30
+PASS: 3000 rows, 5.07s
+
+===== cardano =====
+Documents: 47509
+Queries: 15
+Progress: 10/15
+Progress: 15/15
+PASS: 1500 rows, 1.90s
+
+===== economics =====
+Documents: 74692
+Queries: 25
+Progress: 10/25
+Progress: 20/25
+Progress: 25/25
+PASS: 2500 rows, 3.82s
+
+===== genealogy =====
+Documents: 136101
+Queries: 35
+Progress: 10/35
+Progress: 20/35
+Progress: 30/35
+Progress: 35/35
+PASS: 3500 rows, 7.05s
+
+===== history =====
+Documents: 200252
+Queries: 240
+Progress: 10/240
+Progress: 20/240
+Progress: 30/240
+Progress: 40/240
+Progress: 50/240
+Progress: 60/240
+Progress: 70/240
+Progress: 80/240
+Progress: 90/240
+Progress: 100/240
+Progress: 110/240
+Progress: 120/240
+Progress: 130/240
+Progress: 140/240
+Progress: 150/240
+Progress: 160/240
+Progress: 170/240
+Progress: 180/240
+Progress: 190/240
+Progress: 200/240
+Progress: 210/240
+Progress: 220/240
+Progress: 230/240
+Progress: 240/240
+PASS: 24000 rows, 49.51s
+
+===== hsm =====
+Documents: 169552
+Queries: 45
+Progress: 10/45
+Progress: 20/45
+Progress: 30/45
+Progress: 40/45
+Progress: 45/45
+PASS: 4500 rows, 8.81s
+
+===== iota =====
+Documents: 9680
+Queries: 3
+Progress: 3/3
+PASS: 300 rows, 0.30s
+
+===== law =====
+Documents: 36110
+Queries: 11
+Progress: 10/11
+Progress: 11/11
+PASS: 1100 rows, 1.43s
+
+===== monero =====
+Documents: 53955
+Queries: 19
+Progress: 10/19
+Progress: 19/19
+PASS: 1900 rows, 2.52s
+
+===== politics =====
+Documents: 135207
+Queries: 45
+Progress: 10/45
+Progress: 20/45
+Progress: 30/45
+Progress: 40/45
+Progress: 45/45
+PASS: 4500 rows, 8.67s
+
+===== quant =====
+Documents: 25040
+Queries: 10
+Progress: 10/10
+PASS: 1000 rows, 1.30s
+
+===== travel =====
+Documents: 158771
+Queries: 30
+Progress: 10/30
+Progress: 20/30
+Progress: 30/30
+PASS: 3000 rows, 6.10s
+
+===== workplace =====
+Documents: 43584
+Queries: 11
+Progress: 10/11
+Progress: 11/11
+PASS: 1100 rows, 1.55s
+
+============================================================
+DOMAINS: 13
+DOCUMENTS: 1167159
+QUERIES: 519
+ROWS: 51900
+TOTAL SECONDS: 212.067
+PEAK GPU GiB: 14.106
+RESULT: PASS

@@ -1,0 +1,158 @@
+{
+  "method": "ReasonIR-8B",
+  "model_revision": "c3d0690370ff4a8c3d3882d8dfa85c43650034fa",
+  "dataset": "RETECO v1.1 Track 1a",
+  "dataset_revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
+  "reference_commit": "5fb710288e24951f399ef7b86dc344110faf3131",
+  "query_max_length": 512,
+  "document_max_length": 512,
+  "normalize_embeddings": true,
+  "similarity": "cosine",
+  "top_k": 100,
+  "seed": null,
+  "domains": [
+    {
+      "domain": "bitcoin",
+      "documents": 76706,
+      "queries": 30,
+      "sha256": {
+        "query": "c63a9070f5df7fa402aaceef77593866c7bad880fcdc51a95a548293442a1950",
+        "document_ids": "2815de3ced4e986855ab675670ed0c479b4879dade7ff269834c22c11f8e38d1",
+        "document_embeddings": "04b82edf58a591e0b294fbd12a5ce5702f819423a264b31c324b68f86f1ee5c8",
+        "run": "4f04f7b50e15bc646c99b85ab316a8e0b84a55685e15a5c6b306cf488a4f7166"
+      }
+    },
+    {
+      "domain": "cardano",
+      "documents": 47509,
+      "queries": 15,
+      "sha256": {
+        "query": "fdd8b7ca74352777a4ad2a37dfbcd2dfa97a398a1481bff4f43a52b84dfa9dbb",
+        "document_ids": "ef56077aa684e5f07c0352b8e3fab6542f9b8bb8e1db959a2e38dd9733b5b9cb",
+        "document_embeddings": "120abb149c65b8dafd21fc7b73bd3c53c49c79a1d400f7d3d75794e9da198359",
+        "run": "54b77dee14cea96081d2a7c35c5348ab04a446c814b72dfd2f4344088afa94a6"
+      }
+    },
+    {
+      "domain": "economics",
+      "documents": 74692,
+      "queries": 25,
+      "sha256": {
+        "query": "413c0f07252e7f7f3a02923cf83851a02638be7f3b2c1318eb291fdeae928225",
+        "document_ids": "3252e21852c5c254662023686a917f19427e31bc267b93ee4a4808d328e6b497",
+        "document_embeddings": "b1d1f96851078c43d0a3d5a041fce6d5548cbbc956e6a9f05a3ed410ca45f1bd",
+        "run": "ad81612635e3abe8f90ec88294e5b9265f04694dda62844a0d9996038f0369c3"
+      }
+    },
+    {
+      "domain": "genealogy",
+      "documents": 136101,
+      "queries": 35,
+      "sha256": {
+        "query": "24d050be0df70c5b66dce063ea1f1d2f591a7a7e832e3f10aaa2c83d6a9dc6d1",
+        "document_ids": "30d612d359d7f50fc4624d1daf56d0fdfe32029e8e632588df1a0a284f29d5ec",
+        "document_embeddings": "7641dedc65c520c6b8709b0444ceb99c2e75ee0fb3b0861fd226b4bd749959c2",
+        "run": "20bf7394bcaab5be3513cbb2506672b53e5fa4a2f16611e036518b4af52452bf"
+      }
+    },
+    {
+      "domain": "history",
+      "documents": 200252,
+      "queries": 240,
+      "sha256": {
+        "query": "0681a76acbc4cc65e29694322562c17bcb5b9ae4815150071afad853a64dedf7",
+        "document_ids": "0a4a0df496531d62499fdfad28a1d9231941bcccf18edb05645f9ad392dd1592",
+        "document_embeddings": "7514fcc20ab446d80f02549cc0a84d84c1e914689af2e6c922ed3353a7f3dc55",
+        "run": "ccd4965732659015db7b28b68c079a5e6952fc28c8fc832f9f4889c3faa2c67e"
+      }
+    },
+    {
+      "domain": "hsm",
+      "documents": 169552,
+      "queries": 45,
+      "sha256": {
+        "query": "de78c69ee06bd69dbae3bf04f25626cc968efcc0c9a888e05dbc2c01e97474f0",
+        "document_ids": "4a717657755432795d876525484d4d0860bd37315a5088973b26ac15d135a778",
+        "document_embeddings": "d806c227fecf8f07191f50256840008d3c96a191123ae65869c478d1cf165047",
+        "run": "ceb385e2198281dca15fe40dd9b523bbe9b2b24870f764d70d88a0cea6814fdd"
+      }
+    },
+    {
+      "domain": "iota",
+      "documents": 9680,
+      "queries": 3,
+      "sha256": {
+        "query": "48e857aaa33802d2250630425f6aa648be4338cb9d7026cd58a21aacf8c42fcc",
+        "document_ids": "c16b577482a886dee153d62171971cd392d050ff201e000928f65315bc4da7e7",
+        "document_embeddings": "4a2b72f43aa156e18100078c878c30e57bafdae7bded407b2c1dbe62aadfb136",
+        "run": "8f3bc7acea97fda6c441123ad9cd6c074740cb46cca7ecb86c73557e91a4eada"
+      }
+    },
+    {
+      "domain": "law",
+      "documents": 36110,
+      "queries": 11,
+      "sha256": {
+        "query": "79d0ddf488a436b54ce3fb735959de57d3452ce3db7817396f33036234cfdf5a",
+        "document_ids": "da704b3cb14835ee5e157b321cb6bd197463f57bec8b1f8dd878a641237a37cd",
+        "document_embeddings": "056cd9494eb1be8a7571682ab0065f0da653a2679ff73171760d86cbff682983",
+        "run": "850a184babf456f97fddc1c4a1ba877573310fa29c9b3eb8caba05362c01ed4c"
+      }
+    },
+    {
+      "domain": "monero",
+      "documents": 53955,
+      "queries": 19,
+      "sha256": {
+        "query": "2a4d8bd9bbd40239baa46576c21aaf3e6a8f82b74170cac7b88ad19c826f41dc",
+        "document_ids": "6eee25c61abb66fce8636ad5591406a69eee95f632918f04f05793315a928e42",
+        "document_embeddings": "6f163f2d7ff935d389ef826006fcb603e4a67415aea966565ba0745b46f23c77",
+        "run": "ea948e33407df8e57d2060a250e8587c1474825725368901a024b8d89e2a8256"
+      }
+    },
+    {
+      "domain": "politics",
+      "documents": 135207,
+      "queries": 45,
+      "sha256": {
+        "query": "6011ab8640a5753fd759f4ae689b0f6fb0fd4d39a59893213ff6a3c3caf0236f",
+        "document_ids": "b50c07bc02b8caec297f2c8fd61ce160dfaa6562ceb0e85b92a21aceab3e353f",
+        "document_embeddings": "1be78e0ec8198e18d30f7490f468ad42da3e643a6a0a5e49b291c6ee7daa27cf",
+        "run": "0b3bbd4f74b34214eacdc913fbf33185e52a665c769a85118293bdfecbfbf40f"
+      }
+    },
+    {
+      "domain": "quant",
+      "documents": 25040,
+      "queries": 10,
+      "sha256": {
+        "query": "1e39554f425c680a0997bf497ebf203a289e9bb56bd3bafda572e1bd4af09edf",
+        "document_ids": "ce28b9b4a71c7f81f9631055c1c74f51d8bf2d3c3587a6c6cabff2640c88f636",
+        "document_embeddings": "1c1f4aaca2be751be838ab7987bee8cd3d2721d5c63c54edd84a96a1ae0b02be",
+        "run": "b83bb6a182a0a05dbf71821f1ea862df6e50bbeda4b3633fb658c9aca5c036fd"
+      }
+    },
+    {
+      "domain": "travel",
+      "documents": 158771,
+      "queries": 30,
+      "sha256": {
+        "query": "7a2ebd8a47bbdfb8c9f88820c7a50c62a23888ea8eb9c275cc1482262c578bdc",
+        "document_ids": "61888760699ce4489eb470c8e3316abe0840a01efd4b2906d352ca12f29d847f",
+        "document_embeddings": "33d7c81ff1aa87f7ab3ec00f856ce806bb51ae77d9a5ec9ddfecd35c5db44a08",
+        "run": "cbc8915267d7cbe0e2dd64c06246a03b7c764ee92a0d932befd65cace5f1b337"
+      }
+    },
+    {
+      "domain": "workplace",
+      "documents": 43584,
+      "queries": 11,
+      "sha256": {
+        "query": "ba0b98d766f5f1e6c9b4f3a2e48274f55e5a7f9b393196b30572cc34bb8a93bb",
+        "document_ids": "5264e16bfef5c743d747324dba4c0a252812d438383f20ca236bf1e1f81c0e10",
+        "document_embeddings": "d8340a2dd003b3e5ed9b98b7596d3b1fef6d7411ba635231de3da648c9f765f9",
+        "run": "8e273fe2c486b12ce6dc46f33bde250711e196205a33b3dbd0457420e6aac053"
+      }
+    }
+  ]
+}
