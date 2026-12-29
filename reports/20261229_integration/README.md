@@ -28,7 +28,7 @@
 | 优先 | 事项 | 负责人 | 现状 | 完成判据 |
 |---|---|---|---|---|
 | P0 | **首阶段 ReasonIR 新查询召回实跑**（`retrieve.py --backend reasonir`，陌生分片名，不读 qrels） | B + 原 DGX 运行方 | **未运行**；本机无 8B 模型与文档向量索引，本轮未伪造 | 13 域候选、运行日志、资源记录；A 冻结 Primary |
-| P0 | 审核并合并 PR #7、本整合 PR | D（数字/验收）、B（接口）、C（模型行为） | 本 PR 待审；PR #7 无 reviewer | 至少 1 名非作者 approve 后合并；`TEAM_HANDOFF.csv` 验收状态由验收人更新 |
+| P0 | 审核并合并 PR #7、本整合 PR | D（数字/验收）、B（接口）、C（模型行为） | 整合 PR #8 已开（<https://github.com/runlin1113/OpenNLP/pull/8>，已请求 `shirako06`、`KalokLee1226` 审核）；PR #7 无 reviewer | 至少 1 名非作者 approve 后合并；`TEAM_HANDOFF.csv` 验收状态由验收人更新 |
 | P1 | 主备系统演练与冻结（C6） | A，B 协助 | Backup B（BM25 备用召回）B 已实跑 dev 519×100 且自检 ACCEPTED；**Backup A（同池固定融合备份）未演练** | `fallback.md` 三系统各行有实跑日志与放行；写明切换条件 |
 | P1 | P4 两个强对照在真实候选上重放（MMR、阈值降权） | C，D 评分 | 仅端点单测；缺 NoContext 折外分数与相似度矩阵落盘 | 各自 run、参数曲线、同池 nDCG 与重复正例损失 |
 | P1 | P5 新检验族统计（v2 配置的配对区间/置换/Holm） | D | 本轮未做 | 与官方评分一致，新检验族单列 |

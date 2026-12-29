@@ -4,6 +4,8 @@
 **目标**　把 PR #7、成员 B、成员 C 的交付合到一个可复核的候选版本，不改算法结论、不改发布模型与发布证据。
 **提交到**　`origin/integration/release-20261229`，PR 指向 `feat/main-reranker-release-20261223`，**待 B/C/D 审核，不直接合并**。
 
+**PR 状态**　PR #8 <https://github.com/runlin1113/OpenNLP/pull/8>（open，可合并，无冲突）；已请求 `shirako06`、`KalokLee1226` 审核。作者 `runlin1113` 不能自审，需至少 1 名非作者 approve 后再合并。
+
 ## 1 合并顺序与结果
 
 | 序 | 提交 | 内容 | 冲突 |
