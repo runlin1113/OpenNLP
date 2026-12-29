@@ -1,0 +1,2 @@
+domain,split,expected_queries,actual_queries,expected_rows,actual_rows,duplicate_docs,unknown_ids,bad_rank_queries,nonfinite_scores,nonmonotonic_queries,status,file,sha256
+iota,dev,3,3,300,300,0,0,0,0,0,OK,run_1a_dev.trec,79c6f0445033a56964e4b8d065318af012826fad98afed38ca41e47db64ed835

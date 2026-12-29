@@ -1,0 +1,144 @@
+{
+  "split": "dev",
+  "expected_depth": 100,
+  "summary": {
+    "domains": 13,
+    "expected_queries": 519,
+    "queries_present": 519,
+    "total_rows": 51900,
+    "errors": 0,
+    "warnings": 0
+  },
+  "domains": {
+    "bitcoin": {
+      "expected_queries": 30,
+      "queries_present": 30,
+      "rows": 3000,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "cardano": {
+      "expected_queries": 15,
+      "queries_present": 15,
+      "rows": 1500,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "economics": {
+      "expected_queries": 25,
+      "queries_present": 25,
+      "rows": 2500,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "genealogy": {
+      "expected_queries": 35,
+      "queries_present": 35,
+      "rows": 3500,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "history": {
+      "expected_queries": 240,
+      "queries_present": 240,
+      "rows": 24000,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "hsm": {
+      "expected_queries": 45,
+      "queries_present": 45,
+      "rows": 4500,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "iota": {
+      "expected_queries": 3,
+      "queries_present": 3,
+      "rows": 300,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "law": {
+      "expected_queries": 11,
+      "queries_present": 11,
+      "rows": 1100,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "monero": {
+      "expected_queries": 19,
+      "queries_present": 19,
+      "rows": 1900,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "politics": {
+      "expected_queries": 45,
+      "queries_present": 45,
+      "rows": 4500,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "quant": {
+      "expected_queries": 10,
+      "queries_present": 10,
+      "rows": 1000,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "travel": {
+      "expected_queries": 30,
+      "queries_present": 30,
+      "rows": 3000,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    },
+    "workplace": {
+      "expected_queries": 11,
+      "queries_present": 11,
+      "rows": 1100,
+      "missing_queries": 0,
+      "unknown_queries": 0,
+      "bad_ranks": 0,
+      "bad_scores": 0,
+      "score_order_violations": 0
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "protocol": "reports/20261229_p4_p5_controls/protocol_p4_p5.md",
+  "selection_metric": "train_fit OOF macro nDCG@10 (IDCG over all qrels_train positives)",
+  "bases": {
+    "nocontext_v2": {
+      "leaves": 5,
+      "rounds": 480,
+      "seeds": [
+        20261223,
+        20261224,
+        20261225
+      ],
+      "groups": "dense ce lexical form",
+      "oof_macro": 0.28698454015555624,
+      "train_val_macro": 0.3251406784490381,
+      "train_val_macro_raw_scores": 0.3251406784490381,
+      "dev_macro": 0.33718664567502366
+    },
+    "nocontext_pub": {
+      "leaves": 9,
+      "rounds": 160,
+      "seeds": [
+        20261223,
+        20261224,
+        20261225
+      ],
+      "groups": "dense ce lexical form",
+      "oof_macro": 0.288567778969672,
+      "train_val_macro": 0.33269756700187136,
+      "train_val_macro_raw_scores": 0.3327513663122489,
+      "dev_macro": 0.33437706255051974
+    }
+  },
+  "selected": {
+    "nocontext_v2|threshold_demote|contained": {
+      "run": "threshold_demote",
+      "similarity": "contained (four-token directional coverage)",
+      "params": {
+        "weight": "",
+        "sim_cutoff": "",
+        "threshold": 0.3,
+        "demotion": 0.25
+      },
+      "oof_macro": 0.31478153484416704,
+      "oof_base": 0.28698454015555624,
+      "oof_delta": 0.0277969946886108,
+      "is_endpoint": false,
+      "changed_queries_oof": 862,
+      "dev_macro": 0.3667875959273222,
+      "dev_delta": 0.02960095025229853,
+      "changed_queries_dev": 519,
+      "train_val_macro": 0.3483194439079078
+    },
+    "nocontext_v2|mmr|tfidf": {
+      "run": "mmr",
+      "similarity": "non-query TF-IDF cosine",
+      "params": {
+        "weight": 0.75,
+        "sim_cutoff": 0.2,
+        "threshold": "",
+        "demotion": ""
+      },
+      "oof_macro": 0.2930264512438551,
+      "oof_base": 0.28698454015555624,
+      "oof_delta": 0.006041911088298879,
+      "is_endpoint": false,
+      "changed_queries_oof": 863,
+      "dev_macro": 0.34571312304582136,
+      "dev_delta": 0.008526477370797703,
+      "changed_queries_dev": 519,
+      "train_val_macro": 0.3286028859169987
+    },
+    "nocontext_pub|threshold_demote|contained": {
+      "run": "threshold_demote_pub",
+      "similarity": "contained (four-token directional coverage)",
+      "params": {
+        "weight": "",
+        "sim_cutoff": "",
+        "threshold": 0.3,
+        "demotion": 0.25
+      },
+      "oof_macro": 0.3142990176018573,
+      "oof_base": 0.288567778969672,
+      "oof_delta": 0.025731238632185294,
+      "is_endpoint": false,
+      "changed_queries_oof": 862,
+      "dev_macro": 0.36857505896268017,
+      "dev_delta": 0.034197996412160425,
+      "changed_queries_dev": 519,
+      "train_val_macro": 0.3554843564426925
+    },
+    "nocontext_pub|mmr|tfidf": {
+      "run": "mmr_pub",
+      "similarity": "non-query TF-IDF cosine",
+      "params": {
+        "weight": 0.75,
+        "sim_cutoff": 0.2,
+        "threshold": "",
+        "demotion": ""
+      },
+      "oof_macro": 0.29427985602825746,
+      "oof_base": 0.288567778969672,
+      "oof_delta": 0.005712077058585452,
+      "is_endpoint": false,
+      "changed_queries_oof": 863,
+      "dev_macro": 0.3399497644511201,
+      "dev_delta": 0.00557270190060033,
+      "changed_queries_dev": 519,
+      "train_val_macro": 0.33641154044400967
+    },
+    "nocontext_v2|mmr|4gram": {
+      "run": "mmr_4gram",
+      "similarity": "four-token overlap coefficient",
+      "params": {
+        "weight": 0.5,
+        "sim_cutoff": 0.6,
+        "threshold": "",
+        "demotion": ""
+      },
+      "oof_macro": 0.2939643203854183,
+      "oof_base": 0.28698454015555624,
+      "oof_delta": 0.006979780229862065,
+      "is_endpoint": false,
+      "changed_queries_oof": 862,
+      "dev_macro": 0.3449711465522753,
+      "dev_delta": 0.007784500877251632,
+      "changed_queries_dev": 519,
+      "train_val_macro": 0.33144655107861304
+    }
+  },
+  "grid_sizes": {
+    "threshold_demote": 24,
+    "mmr": 20,
+    "selection_keys": 5
+  },
+  "seconds": 239.6
+}

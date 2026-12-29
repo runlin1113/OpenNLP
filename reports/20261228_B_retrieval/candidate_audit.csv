@@ -1,0 +1,14 @@
+domain,split,expected_queries,actual_queries,expected_rows,actual_rows,duplicate_docs,unknown_ids,bad_rank_queries,nonfinite_scores,nonmonotonic_queries,status,file,sha256
+bitcoin,dev,30,30,3000,3000,0,0,0,0,0,OK,run_1a_dev.trec,625f47084384c3fa3a0afa39293055d8020a726f159142a4f4096a02e6809845
+cardano,dev,15,15,1500,1500,0,0,0,0,0,OK,run_1a_dev.trec,788c0de87dec9f55b334477084986b8d03283105c7bd6c936e2bda457a49a58b
+economics,dev,25,25,2500,2500,0,0,0,0,0,OK,run_1a_dev.trec,196638e068a42cf00e324d91a02e02e3cfe610bb640be7461c859c5a8cb664ea
+genealogy,dev,35,35,3500,3500,0,0,0,0,0,OK,run_1a_dev.trec,df1c7c476bb437d8743d9854e26b4cff97d17b7dd8a51aadab4b1219236ed07c
+history,dev,240,240,24000,24000,0,0,0,0,0,OK,run_1a_dev.trec,013ab0ad89cb5b099408aa856030c17c29dc37fbdc80eb88f1048aae9cfd3593
+hsm,dev,45,45,4500,4500,0,0,0,0,0,OK,run_1a_dev.trec,31255c8923a1eb815c01122846b6bbf4ecd818d8796a4ed01754bd579d43c8eb
+iota,dev,3,3,300,300,0,0,0,0,0,OK,run_1a_dev.trec,79c6f0445033a56964e4b8d065318af012826fad98afed38ca41e47db64ed835
+law,dev,11,11,1100,1100,0,0,0,0,0,OK,run_1a_dev.trec,c5bf7f1b61f05e0909099ccddbed6bbbdb92be5e216963d3e324ccd73c7390d8
+monero,dev,19,19,1900,1900,0,0,0,0,0,OK,run_1a_dev.trec,50b3d20891bf2feb2e20ac84b0e3a7e8ded01505b8fd37c0d8ea7f4103eeb456
+politics,dev,45,45,4500,4500,0,0,0,0,0,OK,run_1a_dev.trec,675ae25b7bd2edb62e36a9ca6b1295accda03daf852278d1923f603d8dba6c18
+quant,dev,10,10,1000,1000,0,0,0,0,0,OK,run_1a_dev.trec,b10b570bc6bf3dc92d9a1bc8a6a0a03a7e35c68de64c915abe8c6b00171b7d55
+travel,dev,30,30,3000,3000,0,0,0,0,0,OK,run_1a_dev.trec,0d4f89c8e408bbd44837b914d60b4d88b8327865e97ff3498761efa053cc14d2
+workplace,dev,11,11,1100,1100,0,0,0,0,0,OK,run_1a_dev.trec,3415fab160dbb56403ae3803b5e73f7b09d3d714df3ad1ff82438cbee825d701

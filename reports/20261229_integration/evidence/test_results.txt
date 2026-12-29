@@ -1,0 +1,80 @@
+# 2026-12-29 integration branch test log
+# branch: integration/release-20261229
+# env: Python 3.13.14 numpy 2.3.5 scipy 1.17.1 lightgbm 4.7.0
+
+== [1] rerank unit tests ==
+test_frozen_models_and_scorer (rerank.test_release.ReleaseTests.test_frozen_models_and_scorer) ... ok
+test_published_tables (rerank.test_release.ReleaseTests.test_published_tables) ... ok
+test_asymmetric_overlap (rerank.test_system.FeatureTests.test_asymmetric_overlap) ... ok
+test_constant_and_empty (rerank.test_system.FeatureTests.test_constant_and_empty) ... ok
+test_remove_query_and_self (rerank.test_system.FeatureTests.test_remove_query_and_self) ... ok
+test_endpoint_report_covers_all_knobs (rerank.test_controls.ControlTests.test_endpoint_report_covers_all_knobs) ... ok
+test_minmax_constant (rerank.test_controls.ControlTests.test_minmax_constant) ... ok
+test_mmr_ties_are_stable (rerank.test_controls.ControlTests.test_mmr_ties_are_stable) ... ok
+test_mmr_weight_one_restores_source_order (rerank.test_controls.ControlTests.test_mmr_weight_one_restores_source_order) ... ok
+test_mmr_weight_zero_is_not_relevance (rerank.test_controls.ControlTests.test_mmr_weight_zero_is_not_relevance) ... ok
+test_sim_cutoff_and_validation (rerank.test_controls.ControlTests.test_sim_cutoff_and_validation) ... ok
+test_threshold_demote_endpoints_restore_order (rerank.test_controls.ControlTests.test_threshold_demote_endpoints_restore_order) ... ok
+test_feature_names_match_release (rerank.test_fair_protocol.FoldTests.test_feature_names_match_release) ... ok
+test_five_folds_are_stratified_and_stable (rerank.test_fair_protocol.FoldTests.test_five_folds_are_stratified_and_stable) ... ok
+test_default_matches_published_num_leaves (rerank.test_fair_protocol.ParameterizationTests.test_default_matches_published_num_leaves) ... ok
+test_invalid_num_leaves (rerank.test_fair_protocol.ParameterizationTests.test_invalid_num_leaves) ... ok
+test_num_leaves_changes_model_deterministically (rerank.test_fair_protocol.ParameterizationTests.test_num_leaves_changes_model_deterministically) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.108s
+
+OK
+
+== [2] member B retrieve tests ==
+test_resume_skips_completed_domain (test_retrieve.CandidateFormatTests.test_resume_skips_completed_domain) ... ok
+test_smoke_no_qrels_and_full_format (test_retrieve.CandidateFormatTests.test_smoke_no_qrels_and_full_format) ... ok
+test_duplicate_doc_id_clear_error (test_retrieve.UnlabeledPathTests.test_duplicate_doc_id_clear_error) ... ok
+test_missing_input_clear_error (test_retrieve.UnlabeledPathTests.test_missing_input_clear_error) ... ok
+test_reasonir_requires_model_and_index (test_retrieve.UnlabeledPathTests.test_reasonir_requires_model_and_index) ... ok
+test_whitelist_rejects_qrels (test_retrieve.UnlabeledPathTests.test_whitelist_rejects_qrels) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.415s
+
+OK
+
+== [3] member D validator tests ==
+test_duplicate_document_in_query_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_duplicate_document_in_query_is_rejected) ... ok
+test_duplicate_rank_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_duplicate_rank_is_rejected) ... ok
+test_expected_depth_is_enforced (reports.evaluation.test_validate_submission.ValidatorTests.test_expected_depth_is_enforced) ... ok
+test_increasing_scores_are_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_increasing_scores_are_rejected) ... ok
+test_infinite_score_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_infinite_score_is_rejected) ... ok
+test_malformed_line_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_malformed_line_is_rejected) ... ok
+test_missing_data_root_exits_with_input_error (reports.evaluation.test_validate_submission.ValidatorTests.test_missing_data_root_exits_with_input_error) ... ok
+test_missing_official_query_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_missing_official_query_is_rejected) ... ok
+test_missing_run_file_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_missing_run_file_is_rejected) ... ok
+test_nan_score_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_nan_score_is_rejected) ... ok
+test_non_contiguous_ranks_are_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_non_contiguous_ranks_are_rejected) ... ok
+test_score_tie_is_only_a_warning (reports.evaluation.test_validate_submission.ValidatorTests.test_score_tie_is_only_a_warning) ... ok
+test_unknown_domain_argument_exits_with_usage_error (reports.evaluation.test_validate_submission.ValidatorTests.test_unknown_domain_argument_exits_with_usage_error) ... ok
+test_unknown_query_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_unknown_query_is_rejected) ... ok
+test_unparsable_score_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_unparsable_score_is_rejected) ... ok
+test_valid_package_is_accepted (reports.evaluation.test_validate_submission.ValidatorTests.test_valid_package_is_accepted) ... ok
+test_wrong_domain_document_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_wrong_domain_document_is_rejected) ... ok
+test_zero_rank_is_rejected (reports.evaluation.test_validate_submission.ValidatorTests.test_zero_rank_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.782s
+
+OK
+
+== [4] member D independent replay ==
+[PASS] C01 dev_queries.csv has 519 rows, unique (domain, qid) keys and 13 domains -- rows=519 unique_keys=519 domains=13
+[PASS] C02 per-domain query counts match dev_domains.csv -- counts={'bitcoin': 30, 'cardano': 15, 'economics': 25, 'genealogy': 35, 'history': 240, 'hsm': 45, 'iota': 3, 'law': 11, 'monero': 19, 'politics': 45, 'quant': 10, 'travel': 30, 'workplace': 11}
+[PASS] C03 13-domain macro nDCG@10 recomputed from dev_queries.csv matches dev_summary.csv (Source, R3, NoContext, Main) -- Source=0.2996116854069724 (diff 0.0e+00), R3=0.3251953942741667 (diff 0.0e+00), NoContext=0.3343770625505197 (diff 5.6e-17), Main=0.4113007062372993 (diff 0.0e+00)
+[PASS] C04 metrics_dev.json macro block matches recomputation (macro, query mean, file-rank macro, 13 domains, 519 topics) -- macro=0.4113007062372993 metrics=0.4113007062372993 query_mean=0.419446669590832 file_rank=0.4113007062372993
+[PASS] C05 per-domain means (13 domains x 4 methods) match dev_domains.csv -- max diff 1.1e-16 at hsm.NoContext
+[PASS] C06 per-domain Main nDCG@10 matches metrics_dev.json per_domain -- max diff 0.0e+00 at bitcoin
+[PASS] C07 Source_recall == Main_recall on all 519 rows and macro Recall@100 matches dev_summary.csv and metrics_dev.json -- mismatched_rows=0 macro=0.7352085942490354 summary='0.7352085942490354' max_domain_diff=0.0e+00
+[PASS] C08 queries with a top-10 hit (nDCG@10 > 0) match dev_summary.csv hit10 -- Source=335, R3=350, NoContext=365, Main=395
+[PASS] C09 error categories are 45 recall failures / 79 ranking failures / 395 successes; +39 and -9 top-10 hits vs NoContext -- recall_fail=45 ranking_fail=79 ranking_success=395 gained=39 lost=9 net=30 hit10_delta=30
+[PASS] C10 official scorer diagnostics are all zero in all 13 domains (6 counters), coverage 1.0, no dropped unknown docids, file-rank diff 0 -- nonzero=[] bad_coverage=[] bad_topics=[] dropped=0 max_file_rank_diff=0.0
+[PASS] C11 recomputed paired bootstrap / sign-flip / Holm statistics match dev_pairs.csv on all 11 fields per control -- max_abs_diff={Source: 0.0e+00, R3: 0.0e+00, NoContext: 0.0e+00}; wins+ties+losses={'Source': 519, 'R3': 519, 'NoContext': 519}; holm_family=['Source', 'R3', 'NoContext']
+[PASS] C12 audit.json agrees with README 4.1 counts (45 empty pools; -1305 high-overlap positions; -7 high-overlap gold; +140 other gold; net +133 gold) -- empty=45 high_delta=1305 gold_delta=133 high_gold_delta=-7 other_gold_delta=140 same_text_queries=0
+RESULT: PASS (12/12 checks passed); tables written to C:\Users\Administrator\WorkBuddy\2026-12-29-15-39-34\OpenNLP\reports\evaluation

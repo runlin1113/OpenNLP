@@ -1,0 +1,41 @@
+{
+  "per_query_vs_release_evidence_max_abs_diff": {
+    "Main_pub": 0.0,
+    "NoContext_pub": 0.0,
+    "Source": 0.0
+  },
+  "per_query_macro_vs_official_scorer_max_abs_diff": {
+    "Source": 0.0,
+    "Main_pub": 0.0,
+    "Main_v2": 5.551115123125783e-17,
+    "NoContext_pub": 5.551115123125783e-17,
+    "NoContext_v2": 0.0,
+    "TD_v2": 5.551115123125783e-17,
+    "MMR_v2": 0.0,
+    "TD_pub": 1.1102230246251565e-16,
+    "MMR_pub": 0.0,
+    "MMR_4gram": 0.0
+  },
+  "zero_hit_queries_retained": 45,
+  "n_queries": 519,
+  "domains": [
+    "bitcoin",
+    "cardano",
+    "economics",
+    "genealogy",
+    "history",
+    "hsm",
+    "iota",
+    "law",
+    "monero",
+    "politics",
+    "quant",
+    "travel",
+    "workplace"
+  ],
+  "old_anchor_vs_published_paired_tests_max_abs_diff": {
+    "Main_pub_vs_Source": 0.0,
+    "Main_pub_vs_R3": 0.0,
+    "Main_pub_vs_NoContext_pub": 0.0
+  }
+}

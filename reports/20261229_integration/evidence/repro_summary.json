@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-29",
+  "target": "RETECO Track 1a official dev, frozen Main reranker",
+  "data": {
+    "version": "RETECO v1.1",
+    "revision": "c21e10ba8aa60eaa201f60fc4604364469c5ec17",
+    "files_verified": 156,
+    "files_total": 156
+  },
+  "source_pool": {
+    "commit": "5fb710288e24951f399ef7b86dc344110faf3131",
+    "branch": "feat/reasonir",
+    "path": "results/reasonir/supplement_20261210/dev_q512_d512",
+    "queries": 519,
+    "rows": 51900,
+    "source_macro_ndcg10": 0.2996116854069724,
+    "published_source": "0.2996116854069724"
+  },
+  "minilm": {
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "files_verified": 6
+  },
+  "result": {
+    "macro_ndcg10": 0.4113007062372993,
+    "published_macro": 0.4113007062372993,
+    "abs_diff": 0.0,
+    "max_domain_abs_diff": 1.1102230246251565e-16,
+    "per_query": {
+      "queries": 519,
+      "covered": 519,
+      "exact_within_1e_12": 519,
+      "max_abs_diff": 0.0,
+      "mismatches": []
+    },
+    "per_domain": {
+      "bitcoin": {
+        "repro": 0.28709363255590936,
+        "published": 0.28709363255590936,
+        "abs_diff": 0.0,
+        "topics": 30
+      },
+      "cardano": {
+        "repro": 0.26076707203109883,
+        "published": 0.26076707203109883,
+        "abs_diff": 0.0,
+        "topics": 15
+      },
+      "economics": {
+        "repro": 0.3638192161369058,
+        "published": 0.3638192161369058,
+        "abs_diff": 0.0,
+        "topics": 25
+      },
+      "genealogy": {
+        "repro": 0.28532701235459634,
+        "published": 0.2853270123545963,
+        "abs_diff": 5.551115123125783e-17,
+        "topics": 35
+      },
+      "history": {
+        "repro": 0.4800229459786477,
+        "published": 0.4800229459786477,
+        "abs_diff": 0.0,
+        "topics": 240
+      },
+      "hsm": {
+        "repro": 0.41068815248801427,
+        "published": 0.41068815248801427,
+        "abs_diff": 0.0,
+        "topics": 45
+      },
+      "iota": {
+        "repro": 0.8407141067681064,
+        "published": 0.8407141067681064,
+        "abs_diff": 0.0,
+        "topics": 3
+      },
+      "law": {
+        "repro": 0.46152572858101454,
+        "published": 0.46152572858101465,
+        "abs_diff": 1.1102230246251565e-16,
+        "topics": 11
+      },
+      "monero": {
+        "repro": 0.32410579537811274,
+        "published": 0.32410579537811274,
+        "abs_diff": 0.0,
+        "topics": 19
+      },
+      "politics": {
+        "repro": 0.4202156837224089,
+        "published": 0.4202156837224089,
+        "abs_diff": 0.0,
+        "topics": 45
+      },
+      "quant": {
+        "repro": 0.3592342208042357,
+        "published": 0.3592342208042357,
+        "abs_diff": 0.0,
+        "topics": 10
+      },
+      "travel": {
+        "repro": 0.3554616604344107,
+        "published": 0.3554616604344107,
+        "abs_diff": 0.0,
+        "topics": 30
+      },
+      "workplace": {
+        "repro": 0.4979339538514294,
+        "published": 0.4979339538514294,
+        "abs_diff": 0.0,
+        "topics": 11
+      }
+    }
+  },
+  "submission_format": {
+    "verdict": "ACCEPTED",
+    "domains": 13,
+    "expected_queries": 519,
+    "queries_present": 519,
+    "total_rows": 51900,
+    "errors": 0,
+    "warnings": 0
+  },
+  "timings": {
+    "neural_seconds": 184.65456139999878,
+    "features_seconds": 20.30224779999844,
+    "infer_seconds": 0.284,
+    "neural_peak_bytes": 670594560
+  },
+  "environment": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "machine": "AMD64",
+    "python": "3.13.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.1",
+    "lightgbm": "4.7.0",
+    "pytrec_eval": "0.5.11",
+    "torch": "2.14.1+cu126",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060"
+  }
+}

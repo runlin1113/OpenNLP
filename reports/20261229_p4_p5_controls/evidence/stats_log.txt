@@ -1,0 +1,18 @@
+queries=519 resamples=10000 seed=20261223
+old-family anchor max|diff|=0.00e+00; official-scorer consistency max|diff|=1.11e-16; zero-hit queries kept=45
+family       comparison                               delta_pp         95% CI(pp)         p      Holm        W/T/L  up/down
+---------------------------------------------------------------------------------------------------------------------------
+old_anchor   Main_pub_vs_Source                          11.17 [  8.57, 13.83]   0.00010   0.00030  303/135/ 81  13/0   
+old_anchor   Main_pub_vs_R3                               8.61 [  6.36, 10.90]   0.00010   0.00030  286/148/ 85  12/1   
+old_anchor   Main_pub_vs_NoContext_pub                    7.69 [  5.07, 10.43]   0.00010   0.00030  247/172/100  11/2   
+new          Main_v2_vs_NoContext_v2                      6.77 [  4.63,  8.90]   0.00010   0.00060  255/176/ 88  11/2   
+new          MMR_v2_vs_NoContext_v2                       0.85 [  0.17,  1.56]   0.02070   0.02070  143/321/ 55  10/3   
+new          TD_v2_vs_NoContext_v2                        2.96 [  1.48,  4.41]   0.00030   0.00090  192/251/ 76  10/3   
+new          Main_v2_vs_MMR_v2                            5.92 [  3.84,  8.01]   0.00010   0.00060  248/173/ 98  11/2   
+new          Main_v2_vs_TD_v2                             3.81 [  2.14,  5.53]   0.00020   0.00080  214/182/123  11/2   
+new          MMR_v2_vs_TD_v2                             -2.11 [ -3.39, -0.83]   0.00040   0.00090   72/246/201   3/10  
+sensitivity  MMR_pub_vs_NoContext_pub                     0.56 [ -0.11,  1.22]   0.11669         -  147/318/ 54  11/2   
+sensitivity  TD_pub_vs_NoContext_pub                      3.42 [  1.65,  5.27]   0.00010         -  200/250/ 69  11/2   
+sensitivity  Main_pub_vs_NoContext_pub_newpipe            7.69 [  5.07, 10.43]   0.00010         -  247/172/100  11/2   
+sensitivity  MMR_4gram_vs_NoContext_v2                    0.78 [ -0.02,  1.56]   0.08109         -  142/345/ 32   9/4   
+written paired.csv, domains.csv, leave_one_domain_out.csv, stats_summary.csv/.json, evidence/verification.json
