@@ -1,0 +1,23 @@
+{
+  "protocol": "protocol_v2.md",
+  "learning_rate": 0.06,
+  "seeds": [
+    20261223,
+    20261224,
+    20261225
+  ],
+  "selection_rule": "train_fit \u6298\u5916\u5b8f\u5e73\u5747 nDCG@10\uff1b\u8ddd\u6700\u4f18 0.003 \u5185\u5148\u5c11\u53f6\u3001\u518d\u5c11\u8f6e\u3001\u518d\u9ad8\u5206",
+  "per_method": {
+    "Main": {
+      "num_leaves": 5,
+      "rounds": 480,
+      "cv": 0.32761968184638796
+    },
+    "NoContext": {
+      "num_leaves": 5,
+      "rounds": 480,
+      "cv": 0.28698454015555624
+    }
+  },
+  "total_seconds": 192.958
+}

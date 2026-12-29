@@ -19,3 +19,4 @@
 
 [测试] python -m unittest -q rerank.test_controls rerank.test_fair_protocol rerank.test_release
        → Ran 14 tests, OK（无需语料、模型或 GPU）。
+fair search done: 18 configs, 192.961s
