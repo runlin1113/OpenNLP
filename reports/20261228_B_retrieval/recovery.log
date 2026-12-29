@@ -1,0 +1,15 @@
+[2026-12-28T15:36:17+00:00] START split=dev backend=bm25 domains=bitcoin cardano economics genealogy history hsm iota law monero politics quant travel workplace data=..\reteco_data\track1_tempo output=results\20261228_B_unlabeled_dev config_sha256=8946011b5dcd45b8055a943e09c3e946b862273f3f5ac9f526436d4652978f92
+[2026-12-28T15:36:37+00:00] OK bitcoin: 30 queries, 3000 rows, 19.813s, sha256=625f47084384c3fa
+[2026-12-28T15:36:48+00:00] OK cardano: 15 queries, 1500 rows, 10.616s, sha256=788c0de87dec9f55
+[2026-12-28T15:37:09+00:00] OK economics: 25 queries, 2500 rows, 21.254s, sha256=196638e068a42cf0
+[2026-12-28T15:37:56+00:00] OK genealogy: 35 queries, 3500 rows, 47.405s, sha256=df1c7c476bb437d8
+[2026-12-28T15:41:12+00:00] OK history: 240 queries, 24000 rows, 195.323s, sha256=013ab0ad89cb5b09
+[2026-12-28T15:42:15+00:00] OK hsm: 45 queries, 4500 rows, 63.356s, sha256=31255c8923a1eb81
+[2026-12-28T15:42:18+00:00] OK iota: 3 queries, 300 rows, 3.327s, sha256=79c6f0445033a569
+[2026-12-28T15:42:28+00:00] OK law: 11 queries, 1100 rows, 9.708s, sha256=c5bf7f1b61f05e09
+[2026-12-28T15:42:42+00:00] OK monero: 19 queries, 1900 rows, 14.348s, sha256=50b3d20891bf2feb
+[2026-12-28T15:43:34+00:00] OK politics: 45 queries, 4500 rows, 51.286s, sha256=675ae25b7bd2edb6
+[2026-12-28T15:43:40+00:00] OK quant: 10 queries, 1000 rows, 6.074s, sha256=b10b570bc6bf3dc9
+[2026-12-28T15:44:20+00:00] OK travel: 30 queries, 3000 rows, 40.344s, sha256=0d4f89c8e408bbd4
+[2026-12-28T15:44:29+00:00] OK workplace: 11 queries, 1100 rows, 9.028s, sha256=3415fab160dbb564
+[2026-12-28T15:44:29+00:00] DONE ok=13 failed=[] queries=519 rows=51900 seconds=491.988
