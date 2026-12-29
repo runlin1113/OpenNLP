@@ -1,0 +1,11 @@
+system,base,ndcg10,hit10_queries,pos_top10_total,neardup_pairs_top10_total,changed_top10_queries,lost_relevant_top10_total,gained_relevant_top10_total,demoted_in_top10_total
+Source,NoContext_pub,0.2996116854069724,335,576,784,518,172,75,
+NoContext_pub,NoContext_pub,0.33437706255051974,365,673,672,0,0,0,
+NoContext_v2,NoContext_v2,0.33718664567502366,365,676,666,0,0,0,
+Main_pub,NoContext_pub,0.4113007062372993,395,806,69,513,55,188,
+Main_v2,NoContext_v2,0.40489633312067586,394,810,87,516,53,187,
+TD_v2,NoContext_v2,0.3667875959273222,378,735,215,460,59,118,2084
+MMR_v2,NoContext_v2,0.34571312304582136,371,696,52,401,37,57,
+TD_pub,NoContext_pub,0.36857505896268017,382,738,252,460,54,119,2072
+MMR_pub,NoContext_pub,0.3399497644511201,371,702,75,401,35,64,
+MMR_4gram,NoContext_v2,0.3449711465522753,371,704,4,378,37,65,

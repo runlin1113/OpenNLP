@@ -1,0 +1,25 @@
+2026-12-29 P4/P5 落地后的回归（整合树工作区，.venv-rank）
+
+1) rerank 单测（原 17 项 + 新增 6 项）
+   python -m unittest -v rerank.test_release rerank.test_system.FeatureTests rerank.test_controls rerank.test_fair_protocol rerank.test_control_inputs
+   -> Ran 23 tests in 0.151s  OK
+
+2) 成员 B 召回单测
+   (cd reports/20261228_B_retrieval) python -m unittest -v test_retrieve.py
+   -> Ran 6 tests in 1.347s  OK
+
+3) 成员 D 提交包校验器单测
+   python -m unittest -v reports/evaluation/test_validate_submission.py
+   -> Ran 18 tests in 2.696s  OK
+
+4) 成员 D 旧检验族锚点脚本（未改动其实现）
+   python reports/evaluation/bootstrap.py
+   -> PASS: all 33 recomputed fields match dev_pairs.csv
+
+5) P4 驱动（预注册协议 9638956 之后运行；本日志目录下另有 run_log.txt）
+   python reports/20261229_p4_p5_controls/run_controls.py <.../track1_tempo>
+   -> exit 0；全量 1211+519 题矩阵校验 max|Δ|=0.0；所有锚点通过
+
+6) P5 统计（日志 stats_log.txt）
+   python reports/20261229_p4_p5_controls/stats_p5.py
+   -> exit 0；旧族复算差 0.0；与官方评分差 1.11e-16；45 零命中题保留

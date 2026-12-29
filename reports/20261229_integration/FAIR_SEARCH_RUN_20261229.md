@@ -41,7 +41,9 @@ python reports/20261228_C_reranking/run_fair_search.py
 | Main | 0.3707682492570641 | 0.3707682492570641 | 0 | 0.4113007062372993 | 0.4113007062372993 | 0 |
 | NoContext | 0.3327513663122489 | 0.33269756700187136 | 5.4e-5 | 0.3343770625505197 | 0.33437706255051974 | 5.6e-17 |
 
-Main 两个划分都逐位复现，说明缓存、重训与评分口径正确。NoContext 的 dev 也逐位一致，但历史 train_val 表与该配置重训差 5.4e-5（train_val 部分题目的极少名次差），来源未查明；不改变 dev 与选型结论，如实保留。
+Main 两个划分都逐位复现，说明缓存、重训与评分口径正确。NoContext 的 dev 也逐位一致，但历史 train_val 表与该配置重训差 5.4e-5，来源当时未查明。
+
+**12-29 晚已定位（P4/P5 复跑）**：差异来自**并列评分口径**，不是训练不可复现。LightGBM 原始分数存在并列（train_val 中 NoContext_pub 有 185/348 题至少一对同分）；pytrec_eval 对原始分数按 docid 降序破并列，而发布表按流水线约定（`argsort(kind='stable')` 后以 `101-rank` 写 run）的候选次序破并列。用排名编码评分得 `0.33269756700187136`，与历史发布值差 **0.0**。详见 `reports/20261229_p4_p5_controls/README.md` §2 与 `evidence/controls_selected.json`（同时保留 `train_val_macro` 与 `train_val_macro_raw_scores`）。dev 两口径一致（≤5.6e-17），不影响任何选型与 dev 结论。
 
 ## 4 选中配置在 train_val 与 official dev 上的表现
 

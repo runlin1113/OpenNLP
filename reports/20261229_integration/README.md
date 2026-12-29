@@ -15,6 +15,8 @@
 | `evidence/` | 小体积 JSON/TXT 证据（汇总、逐域、逐题、哈希、日志、测试输出） |
 | `tools/` | 只读校验与评估脚本（数据哈希、MiniLM 哈希、证据打包、v2 配置评估） |
 
+另见 `reports/20261229_p4_p5_controls/`：P4 两个强对照实跑（预注册协议、108 配置网格、选参、两个 dev run、指标）与 P5 新检验族统计（`paired.csv`、`domains.csv`、`leave_one_domain_out.csv`、`stats_summary.*`）。
+
 ## 2 本轮结论
 
 1. **仓库变化**：`main` 未动；12 月系统工作在 `feat/main-reranker-release-20261223`。PR #5、#6 已并入发布线，PR #7（文档核验，`e70acc1`）可合并但无人审核；B、C 两个分支 12-28 推送后没有 PR，二者都改了 `docs/TEAM_HANDOFF.csv` 导致合并冲突（已按行级并集解决）。
@@ -30,8 +32,8 @@
 | P0 | **首阶段 ReasonIR 新查询召回实跑**（`retrieve.py --backend reasonir`，陌生分片名，不读 qrels） | B + 原 DGX 运行方 | **未运行**；本机无 8B 模型与文档向量索引，本轮未伪造 | 13 域候选、运行日志、资源记录；A 冻结 Primary |
 | P0 | 审核并合并 PR #7、本整合 PR | D（数字/验收）、B（接口）、C（模型行为） | 整合 PR #8 已开（<https://github.com/runlin1113/OpenNLP/pull/8>，已请求 `shirako06`、`KalokLee1226` 审核）；PR #7 无 reviewer | 至少 1 名非作者 approve 后合并；`TEAM_HANDOFF.csv` 验收状态由验收人更新 |
 | P1 | 主备系统演练与冻结（C6） | A，B 协助 | Backup B（BM25 备用召回）B 已实跑 dev 519×100 且自检 ACCEPTED；**Backup A（同池固定融合备份）未演练** | `fallback.md` 三系统各行有实跑日志与放行；写明切换条件 |
-| P1 | P4 两个强对照在真实候选上重放（MMR、阈值降权） | C，D 评分 | 仅端点单测；缺 NoContext 折外分数与相似度矩阵落盘 | 各自 run、参数曲线、同池 nDCG 与重复正例损失 |
-| P1 | P5 新检验族统计（v2 配置的配对区间/置换/Holm） | D | 本轮未做 | 与官方评分一致，新检验族单列 |
+| P1 | P4 两个强对照在真实候选上重放（MMR、阈值降权） | C，D 评分 | **12-29 晚已完成**：预注册（`9638956`）后实跑；dev 阈值降权 0.366788（+2.96pp，Holm 0.0009）、MMR 0.345713（+0.85pp，Holm 0.0207）；Main_v2 仍领先两者 +3.81 / +5.92pp。见 `reports/20261229_p4_p5_controls/` | 已具备：各自 run（gzip）、参数曲线（OOF+dev）、同池 nDCG 与前十正例/重复损失；待 D 验收 |
+| P1 | P5 新检验族统计（v2 配置的配对区间/置换/Holm） | D | **12-29 晚已完成**：复用 `reports/evaluation/bootstrap.py`；旧族锚点差 0.0、与官方评分差 1.1e-16、45 零命中题保留；新族 6 比较 + 4 敏感性单列。见 `reports/20261229_p4_p5_controls/` | 已具备：`paired.csv`、`domains.csv`、`leave_one_domain_out.csv`、`stats_summary.csv/.json`；待 D 验收 |
 | P1 | 论文并入公平调参与对照结果，完成 dev 集稿（P9） | D 执笔，C 审方法，A 审主张 | 初稿 11 页围绕冻结 Main；未含 v2 | 每项主张有匹配对照；表格由脚本生成 |
 | P2 | Backup B 交付补齐（若作为正式备份） | B | 候选格式与验包已过；无独立复跑记录 | A 复跑一域并记录 |
 | 等官方 | 正式 test 规则、平台、限次、时区、论文截止 | A 跟踪 | 待定项见 `rules.md` §5 | 规则快照更新并重验 |

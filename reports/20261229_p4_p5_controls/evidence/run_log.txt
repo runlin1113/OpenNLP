@@ -1,0 +1,27 @@
+[18:06:38] nocontext_v2: OOF=0.286984540156 train_val=0.325140678449 dev=0.337186645675 (10.9s)
+[18:06:42] nocontext_pub: OOF=0.288567778970 train_val=0.332751366312 dev=0.334377062551 (4.7s)
+[18:06:45] Main_v2: train_val=0.369039485199
+[18:06:46] Main_pub: train_val=0.370768249257
+[18:07:16] matrices[train]: 1211 queries, max|Δpeers|=0.00e+00, max|Δcontained|=0.00e+00
+[18:07:33] matrices[dev]: 519 queries, max|Δpeers|=0.00e+00, max|Δcontained|=0.00e+00
+[18:07:34] grid nocontext_v2/threshold_demote/contained: 24 configs (1.0s)
+[18:08:01] grid nocontext_v2/mmr/tfidf: 20 configs (26.7s)
+[18:08:02] grid nocontext_pub/threshold_demote/contained: 24 configs (1.0s)
+[18:08:28] grid nocontext_pub/mmr/tfidf: 20 configs (26.7s)
+[18:08:55] grid nocontext_v2/mmr/4gram: 20 configs (26.8s)
+[18:08:55] selected nocontext_v2/threshold_demote/contained: {'params': {'weight': '', 'sim_cutoff': '', 'threshold': 0.3, 'demotion': 0.25}, 'oof_macro': 0.31478153484416704, 'oof_base': 0.28698454015555624, 'oof_delta': 0.0277969946886108, 'is_endpoint': False, 'changed_queries_oof': 862, 'dev_macro': 0.3667875959273222, 'dev_delta': 0.02960095025229853, 'changed_queries_dev': 519}
+[18:08:55] selected nocontext_v2/mmr/tfidf: {'params': {'weight': 0.75, 'sim_cutoff': 0.2, 'threshold': '', 'demotion': ''}, 'oof_macro': 0.2930264512438551, 'oof_base': 0.28698454015555624, 'oof_delta': 0.006041911088298879, 'is_endpoint': False, 'changed_queries_oof': 863, 'dev_macro': 0.34571312304582136, 'dev_delta': 0.008526477370797703, 'changed_queries_dev': 519}
+[18:08:55] selected nocontext_pub/threshold_demote/contained: {'params': {'weight': '', 'sim_cutoff': '', 'threshold': 0.3, 'demotion': 0.25}, 'oof_macro': 0.3142990176018573, 'oof_base': 0.288567778969672, 'oof_delta': 0.025731238632185294, 'is_endpoint': False, 'changed_queries_oof': 862, 'dev_macro': 0.36857505896268017, 'dev_delta': 0.034197996412160425, 'changed_queries_dev': 519}
+[18:08:55] selected nocontext_pub/mmr/tfidf: {'params': {'weight': 0.75, 'sim_cutoff': 0.2, 'threshold': '', 'demotion': ''}, 'oof_macro': 0.29427985602825746, 'oof_base': 0.288567778969672, 'oof_delta': 0.005712077058585452, 'is_endpoint': False, 'changed_queries_oof': 863, 'dev_macro': 0.3399497644511201, 'dev_delta': 0.00557270190060033, 'changed_queries_dev': 519}
+[18:08:55] selected nocontext_v2/mmr/4gram: {'params': {'weight': 0.5, 'sim_cutoff': 0.6, 'threshold': '', 'demotion': ''}, 'oof_macro': 0.2939643203854183, 'oof_base': 0.28698454015555624, 'oof_delta': 0.006979780229862065, 'is_endpoint': False, 'changed_queries_oof': 862, 'dev_macro': 0.3449711465522753, 'dev_delta': 0.007784500877251632, 'changed_queries_dev': 519}
+[18:09:07] official Source: 0.299611685407
+[18:09:16] official Main_pub: 0.411300706237
+[18:09:24] official Main_v2: 0.404896333121
+[18:09:33] official nocontext_v2: 0.337186645675
+[18:09:41] official nocontext_pub: 0.334377062551
+[18:09:52] official threshold_demote: 0.366787595927
+[18:10:00] official mmr: 0.345713123046
+[18:10:09] official threshold_demote_pub: 0.368575058963
+[18:10:17] official mmr_pub: 0.339949764451
+[18:10:25] official mmr_4gram: 0.344971146552
+[18:10:26] done in 239.8s; evidence -> C:\Users\Administrator\WorkBuddy\2026-12-29-15-39-34\OpenNLP\reports\20261229_p4_p5_controls\evidence
