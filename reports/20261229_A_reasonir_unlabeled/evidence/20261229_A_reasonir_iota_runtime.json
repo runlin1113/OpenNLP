@@ -1,0 +1,17 @@
+{
+  "domain": "iota",
+  "backend": "ReasonIR-8B",
+  "queries": 3,
+  "documents": 9680,
+  "rows": 300,
+  "top_k": 100,
+  "query_max_length": 512,
+  "document_max_length": 512,
+  "document_cache_reused": true,
+  "query_cache_reused": false,
+  "qrels_used": false,
+  "model_loading_and_setup_seconds": 92.59,
+  "retrieval_seconds": 0.956,
+  "total_seconds": 93.546,
+  "peak_gpu_allocated_gib": 14.038
+}
